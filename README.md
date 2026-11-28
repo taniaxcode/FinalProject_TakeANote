@@ -16,7 +16,7 @@ This repository contains a demo version with sample data and an isolated in-memo
 
 <img width="1919" height="892" alt="image" src="https://github.com/user-attachments/assets/13d5e428-a375-4034-9df2-247f517e40ef" />
 
-### 📖 Subject management
+### Subject management
 - Create, edit and organize subjects.
 - Keep tasks, notes and documents grouped by subject.
 - Access each subject through its own workspace.
