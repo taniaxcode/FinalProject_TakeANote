@@ -29,7 +29,7 @@ This repository contains a demo version with sample data and an isolated in-memo
 - Keep track of academic work.
 <img width="1920" height="1014" alt="image" src="https://github.com/user-attachments/assets/7095a4d5-1552-460d-9797-22f4bd33f533" />
 
-### 📝 Notes and documents
+### Notes and documents
 - Create and manage notes for each subject.
 - Upload and organize study documents.
 - Open and manage stored files.
