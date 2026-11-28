@@ -1,0 +1,274 @@
+/* =========================================================
+   AUTH BASE / LOGIN / REGISTER / FORGOT / VERIFY
+   ========================================================= */
+
+.auth-root {
+    -fx-background-color: black;
+}
+
+
+.auth-overlay {
+    -fx-background-color: transparent;
+}
+
+.auth-circle {
+    -fx-pref-width: 540;
+    -fx-pref-height: 540;
+    -fx-max-width: 540;
+    -fx-max-height: 540;
+
+    -fx-background-color: rgba(55, 40, 45, 0.26);
+    -fx-background-radius: 999;
+
+    -fx-border-color: rgba(255, 245, 235, 0.22);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 999;
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.18), 22, 0.18, 0, 6);
+}
+
+/* contenido */
+.auth-card {
+    -fx-background-color: transparent;
+    -fx-alignment: center;
+}
+
+.auth-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: 800;
+    -fx-text-fill: white;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+    -fx-wrap-text: false;
+    -fx-text-overrun: clip;
+    -fx-max-width: infinity;
+}
+
+.auth-input {
+    -fx-pref-width: 280;
+    -fx-max-width: 280;
+    -fx-min-height: 44;
+    -fx-pref-height: 44;
+    -fx-background-color: rgba(255,255,255,0.92);
+    -fx-background-radius: 12;
+    -fx-border-color: rgba(255,255,255,0.35);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+    -fx-font-size: 14px;
+    -fx-text-fill: #111111;
+    -fx-prompt-text-fill: #7a7a7a;
+    -fx-padding: 0 14 0 14;
+}
+
+.auth-input:focused {
+    -fx-border-color: #5cb7ff;
+    -fx-border-width: 1.4;
+    -fx-background-color: white;
+}
+
+.auth-primary-button {
+    -fx-min-width: 160;
+    -fx-pref-height: 42;
+    -fx-background-color: linear-gradient(to bottom right, #69b7ff, #4d8cff);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: 800;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: rgba(255,255,255,0.30);
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+}
+
+.auth-primary-button:hover {
+    -fx-opacity: 0.95;
+}
+
+.auth-forgot-link {
+    -fx-text-fill: #53c6ff;
+    -fx-font-size: 14px;
+    -fx-border-color: transparent;
+}
+
+.auth-forgot-link:hover {
+    -fx-text-fill: #7ad5ff;
+}
+
+.auth-footer-text {
+    -fx-text-fill: rgba(255,255,255,0.82);
+    -fx-font-size: 14px;
+}
+
+.auth-link-button {
+    -fx-background-color: rgba(255,255,255,0.16);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: rgba(255,255,255,0.20);
+    -fx-border-width: 1;
+    -fx-padding: 10 20 10 20;
+    -fx-cursor: hand;
+}
+
+.auth-link-button:hover {
+    -fx-background-color: rgba(255,255,255,0.24);
+}
+
+.auth-info {
+    -fx-text-fill: rgba(255,255,255,0.88);
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-alignment: center;
+}
+
+.auth-error {
+    -fx-text-fill: #ff8f8f;
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+}
+
+.auth-message {
+    -fx-text-fill: #ffb3b3;
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+}
+
+.auth-separator {
+    -fx-opacity: 0.28;
+}
+
+/*NIGHT*/
+.auth-root.theme-night {
+    -fx-background-color: black;
+}
+
+.theme-night .auth-overlay {
+    -fx-background-color: rgba(8, 14, 28, 0.42);
+}
+
+.theme-night .auth-circle {
+    -fx-background-color: rgba(10, 16, 32, 0.30);
+    -fx-border-color: rgba(255,255,255,0.16);
+}
+
+.theme-night .auth-primary-button {
+    -fx-background-color: linear-gradient(to bottom right, #69b7ff, #4d8cff);
+}
+
+.theme-night .auth-forgot-link {
+    -fx-text-fill: #53c6ff;
+}
+
+/*SUNSET*/
+.auth-root.theme-sunset {
+    -fx-background-color: #2b1f1c;
+}
+
+.theme-sunset .auth-overlay {
+    -fx-background-color: rgba(64, 36, 24, 0.34);
+}
+
+.theme-sunset .auth-circle {
+    -fx-background-color: rgba(255, 220, 190, 0.18);
+    -fx-border-color: rgba(255,245,235,0.22);
+}
+
+.theme-sunset .auth-primary-button {
+    -fx-background-color: linear-gradient(to bottom right, #f2a36b, #e07a5f);
+}
+
+.theme-sunset .auth-forgot-link {
+    -fx-text-fill: #ffd3a8;
+}
+
+/*Cozy*/
+
+.auth-root.theme-cozy {
+    -fx-background-color: #3a2f28;
+}
+
+.theme-cozy .auth-overlay {
+    -fx-background-color: rgba(72, 54, 42, 0.28);
+}
+
+.theme-cozy .auth-circle {
+    -fx-background-color: rgba(245, 235, 220, 0.16);
+    -fx-border-color: rgba(255,248,240,0.24);
+}
+
+.theme-cozy .auth-primary-button {
+    -fx-background-color: linear-gradient(to bottom right, #b98b73, #8fa27a);
+}
+
+.theme-cozy .auth-forgot-link {
+    -fx-text-fill: #d8c1a7;
+}
+
+.password-strength-bar {
+    -fx-pref-height: 8;
+    -fx-background-radius: 999;
+    -fx-border-radius: 999;
+}
+
+.password-strength-bar > .track {
+    -fx-background-color: rgba(255,255,255,0.22);
+    -fx-background-radius: 999;
+}
+
+.password-strength-bar > .bar {
+    -fx-background-radius: 999;
+    -fx-background-insets: 0;
+}
+
+.password-strength-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: 700;
+    -fx-text-fill: rgba(255,255,255,0.88);
+}
+
+.password-strength-bar.strength-weak > .bar {
+    -fx-background-color: #ff6b6b;
+}
+
+.password-strength-bar.strength-medium > .bar {
+    -fx-background-color: #f7b84b;
+}
+
+.password-strength-bar.strength-strong > .bar {
+    -fx-background-color: #5ec27f;
+}
+
+.password-strength-bar.strength-very-strong > .bar {
+    -fx-background-color: #4da3ff;
+}
+
+/* =========================================================
+   REMEMBER ME CHECKBOX
+   ========================================================= */
+
+.auth-remember-check {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+}
+
+.auth-remember-check .text {
+    -fx-fill: white;
+}
+
+.auth-remember-check .box {
+    -fx-background-color: rgba(255,255,255,0.18);
+    -fx-border-color: rgba(255,255,255,0.45);
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+.auth-remember-check:selected .mark {
+    -fx-background-color: white;
+}
+
+.auth-remember-check:hover {
+    -fx-opacity: 0.92;
+}

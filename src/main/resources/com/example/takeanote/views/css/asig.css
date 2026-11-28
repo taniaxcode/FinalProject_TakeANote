@@ -1,0 +1,1931 @@
+/* =========================================================
+   ASIGNATURAS - LAYOUT GLASS / CARDS GRANDES
+   Los colores finales los puede pisar themes.css
+   ========================================================= */
+
+
+/* =========================================================
+   01. BASE
+   ========================================================= */
+
+.subjects-root {
+    -fx-background-color: transparent;
+}
+
+.subjects-content {
+    -fx-background-color: transparent;
+    -fx-alignment: center;
+}
+
+.subjects-shell {
+    -fx-background-color: transparent;
+    -fx-alignment: top-center;
+    -fx-fill-width: true;
+
+    -fx-pref-width: 1360;
+    -fx-max-width: 1360;
+}
+
+
+/* =========================================================
+   02. PANEL PRINCIPAL
+   ========================================================= */
+
+.subjects-main-panel {
+    -fx-background-color: rgba(255, 255, 255, 0.42);
+    -fx-background-radius: 28;
+
+    -fx-border-color: rgba(255, 255, 255, 0.72);
+    -fx-border-width: 1.4;
+    -fx-border-radius: 28;
+
+    -fx-effect: dropshadow(gaussian, rgba(70, 85, 130, 0.16), 24, 0.18, 0, 8);
+
+    -fx-pref-width: 1080;
+    -fx-max-width: 1080;
+
+    -fx-min-height: 680;
+    -fx-pref-height: 680;
+}
+
+
+/* =========================================================
+   03. CABECERA
+   ========================================================= */
+
+.subjects-header {
+    -fx-background-color: transparent;
+    -fx-alignment: center-left;
+}
+
+.subjects-page-subtitle {
+    -fx-font-size: 15px;
+    -fx-font-weight: 500;
+    -fx-text-fill: #27324a;
+}
+
+.subjects-view-button {
+    -fx-min-height: 42;
+    -fx-pref-height: 42;
+
+    -fx-background-radius: 999;
+    -fx-border-radius: 999;
+    -fx-border-width: 1;
+
+    -fx-padding: 9 18 9 18;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 800;
+
+    -fx-cursor: hand;
+}
+
+.subjects-view-icon {
+    -fx-icon-size: 18px;
+}
+
+
+/* =========================================================
+   04. GRID
+   ========================================================= */
+
+.subjects-grid,
+.folders-grid {
+    -fx-background-color: transparent;
+    -fx-alignment: center;
+    -fx-hgap: 26;
+    -fx-vgap: 26;
+}
+
+
+/* =========================================================
+   05. TARJETAS DE ASIGNATURA
+   IMPORTANTE:
+   Estas clases deben usarse en las tarjetas creadas desde el controlador.
+   ========================================================= */
+
+.subject-card,
+.folder-card {
+    -fx-background-color: rgba(255, 255, 255, 0.58);
+    -fx-background-radius: 22;
+
+    -fx-border-color: rgba(255, 255, 255, 0.76);
+    -fx-border-width: 1.3;
+    -fx-border-radius: 22;
+
+    -fx-padding: 24 24 24 24;
+    -fx-spacing: 22;
+
+    -fx-min-width: 470;
+    -fx-pref-width: 470;
+    -fx-max-width: 470;
+
+    -fx-min-height: 170;
+    -fx-pref-height: 170;
+    -fx-max-height: 170;
+
+    -fx-alignment: center-left;
+    -fx-cursor: hand;
+
+    -fx-effect: dropshadow(gaussian, rgba(70, 85, 130, 0.12), 16, 0.14, 0, 5);
+}
+
+.subject-card:hover,
+.folder-card:hover {
+    -fx-translate-y: -2;
+    -fx-background-color: rgba(255, 255, 255, 0.72);
+    -fx-effect: dropshadow(gaussian, rgba(70, 85, 130, 0.20), 22, 0.18, 0, 8);
+}
+
+.subject-card-icon-box,
+.folder-card-icon-box {
+    -fx-min-width: 112;
+    -fx-pref-width: 112;
+    -fx-max-width: 112;
+
+    -fx-min-height: 112;
+    -fx-pref-height: 112;
+    -fx-max-height: 112;
+
+    -fx-background-radius: 18;
+    -fx-border-radius: 18;
+    -fx-border-width: 1.2;
+
+    -fx-alignment: center;
+}
+
+.subject-card-icon,
+.folder-card-icon {
+    -fx-icon-size: 64px;
+}
+
+.subject-card-body,
+.folder-card-body {
+    -fx-spacing: 10;
+    -fx-alignment: center-left;
+}
+
+.subject-card-title,
+.folder-card-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #111827;
+    -fx-wrap-text: true;
+}
+
+.subject-card-subtitle,
+.folder-card-subtitle {
+    -fx-font-size: 14px;
+    -fx-font-weight: 500;
+    -fx-text-fill: #374151;
+    -fx-wrap-text: true;
+}
+
+.subject-card-meta-row {
+    -fx-spacing: 8;
+    -fx-alignment: center-left;
+}
+
+.subject-card-meta-icon {
+    -fx-icon-size: 18px;
+}
+
+.subject-card-meta,
+.folder-card-subtitle {
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+}
+
+.subject-card-menu-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 4;
+    -fx-cursor: hand;
+}
+
+.subject-card-menu-icon {
+    -fx-icon-size: 22px;
+}
+
+
+/* =========================================================
+   06. BOTONES FLOTANTES
+   ========================================================= */
+
+.subjects-fab-rail {
+    -fx-background-color: transparent;
+    -fx-padding: 0 26 42 0;
+}
+
+.subjects-fab-circle,
+.fab-circle {
+    -fx-min-width: 56;
+    -fx-pref-width: 56;
+    -fx-max-width: 56;
+
+    -fx-min-height: 56;
+    -fx-pref-height: 56;
+    -fx-max-height: 56;
+
+    -fx-background-radius: 999;
+    -fx-border-radius: 999;
+    -fx-border-width: 1.2;
+
+    -fx-cursor: hand;
+
+    -fx-effect: dropshadow(gaussian, rgba(70, 85, 130, 0.20), 18, 0.18, 0, 6);
+}
+
+.subjects-fab-circle:hover,
+.fab-circle:hover {
+    -fx-translate-y: -2;
+    -fx-effect: dropshadow(gaussian, rgba(70, 85, 130, 0.28), 22, 0.20, 0, 8);
+}
+
+.subjects-fab-circle:pressed,
+.fab-circle:pressed {
+    -fx-translate-y: 0;
+    -fx-opacity: 0.90;
+}
+
+.subjects-fab-icon,
+.fab-ico {
+    -fx-icon-size: 26px;
+}
+
+
+/* =========================================================
+   07. CLASSIC PASTEL
+   ========================================================= */
+
+.theme-classic-pastel .subjects-main-panel {
+    -fx-background-color: rgba(255, 255, 255, 0.38);
+    -fx-border-color: rgba(255, 255, 255, 0.78);
+}
+
+.theme-classic-pastel .subjects-page-title {
+    -fx-text-fill: #111827;
+}
+
+.theme-classic-pastel .subjects-page-subtitle {
+    -fx-text-fill: #27324a;
+}
+
+.theme-classic-pastel .subjects-view-button {
+    -fx-background-color: rgba(223, 244, 255, 0.84);
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-text-fill: #2477c8;
+}
+
+.theme-classic-pastel .subjects-view-icon {
+    -fx-icon-color: #2477c8;
+}
+
+.theme-classic-pastel .subject-card,
+.theme-classic-pastel .folder-card {
+    -fx-background-color: rgba(255, 255, 255, 0.54);
+    -fx-border-color: rgba(255,255,255,0.82);
+}
+
+.theme-classic-pastel .subject-card-icon-box,
+.theme-classic-pastel .folder-card-icon-box {
+    -fx-background-color: rgba(223, 244, 255, 0.72);
+    -fx-border-color: rgba(189, 230, 247, 0.90);
+}
+
+.theme-classic-pastel .subject-card-icon,
+.theme-classic-pastel .folder-card-icon,
+.theme-classic-pastel .subject-card-meta-icon,
+.theme-classic-pastel .subject-card-menu-icon {
+    -fx-icon-color: #5f9ee8;
+}
+
+.theme-classic-pastel .subject-card-meta,
+.theme-classic-pastel .folder-card-subtitle {
+    -fx-text-fill: #2477c8;
+}
+
+.theme-classic-pastel .subjects-fab-circle,
+.theme-classic-pastel .fab-circle {
+    -fx-background-color: #6daeea;
+    -fx-border-color: rgba(255,255,255,0.85);
+}
+
+.theme-classic-pastel .subjects-fab-icon,
+.theme-classic-pastel .fab-ico {
+    -fx-icon-color: white;
+}
+
+
+/* =========================================================
+   08. SOFT ACADEMIC
+   ========================================================= */
+
+.theme-soft-academic .subjects-main-panel {
+    -fx-background-color: rgba(255, 250, 239, 0.58);
+    -fx-border-color: rgba(255,255,255,0.86);
+}
+
+.theme-soft-academic .subjects-page-title {
+    -fx-text-fill: #2b3047;
+}
+
+.theme-soft-academic .subjects-page-subtitle {
+    -fx-text-fill: #4c5268;
+}
+
+.theme-soft-academic .subjects-view-button {
+    -fx-background-color: rgba(240,236,255,0.92);
+    -fx-border-color: rgba(109,102,163,0.28);
+    -fx-text-fill: #6d66a3;
+}
+
+.theme-soft-academic .subjects-view-icon {
+    -fx-icon-color: #6d66a3;
+}
+
+.theme-soft-academic .subject-card,
+.theme-soft-academic .folder-card {
+    -fx-background-color: rgba(255, 250, 239, 0.70);
+    -fx-border-color: rgba(255,255,255,0.88);
+}
+
+.theme-soft-academic .subject-card-icon-box,
+.theme-soft-academic .folder-card-icon-box {
+    -fx-background-color: rgba(240,236,255,0.80);
+    -fx-border-color: rgba(109,102,163,0.28);
+}
+
+.theme-soft-academic .subject-card-icon,
+.theme-soft-academic .folder-card-icon,
+.theme-soft-academic .subject-card-meta-icon,
+.theme-soft-academic .subject-card-menu-icon {
+    -fx-icon-color: #6d66a3;
+}
+
+.theme-soft-academic .subject-card-meta,
+.theme-soft-academic .folder-card-subtitle {
+    -fx-text-fill: #6d66a3;
+}
+
+.theme-soft-academic .subjects-fab-circle,
+.theme-soft-academic .fab-circle {
+    -fx-background-color: rgba(240,236,255,0.96);
+    -fx-border-color: #6d66a3;
+}
+
+.theme-soft-academic .subjects-fab-icon,
+.theme-soft-academic .fab-ico {
+    -fx-icon-color: #2f3b59;
+}
+
+
+/* =========================================================
+   09. NIGHT STUDY
+   ========================================================= */
+
+.theme-night-study .subjects-main-panel {
+    -fx-background-color: rgba(10, 18, 38, 0.58);
+    -fx-border-color: rgba(190,205,255,0.20);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.32), 28, 0.20, 0, 8);
+}
+
+.theme-night-study .subjects-page-title {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .subjects-page-subtitle {
+    -fx-text-fill: #dfe7ff;
+}
+
+.theme-night-study .subjects-view-button {
+    -fx-background-color: rgba(255,255,255,0.08);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study .subjects-view-icon {
+    -fx-icon-color: #e5edff;
+}
+
+.theme-night-study .subject-card,
+.theme-night-study .folder-card {
+    -fx-background-color: rgba(10, 18, 38, 0.68);
+    -fx-border-color: rgba(190,205,255,0.18);
+}
+
+.theme-night-study .subject-card-title,
+.theme-night-study .folder-card-title {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .subject-card-subtitle,
+.theme-night-study .folder-card-subtitle {
+    -fx-text-fill: #b9c4e8;
+}
+
+.theme-night-study .subject-card-icon-box,
+.theme-night-study .folder-card-icon-box {
+    -fx-background-color: rgba(124,109,255,0.16);
+    -fx-border-color: rgba(142,167,255,0.32);
+}
+
+.theme-night-study .subject-card-icon,
+.theme-night-study .folder-card-icon,
+.theme-night-study .subject-card-meta-icon,
+.theme-night-study .subject-card-menu-icon {
+    -fx-icon-color: #8ea7ff;
+}
+
+.theme-night-study .subject-card-meta {
+    -fx-text-fill: #8ea7ff;
+}
+
+.theme-night-study .subjects-fab-circle,
+.theme-night-study .fab-circle {
+    -fx-background-color: rgba(124,109,255,0.28);
+    -fx-border-color: #8ea7ff;
+}
+
+.theme-night-study .subjects-fab-icon,
+.theme-night-study .fab-ico {
+    -fx-icon-color: #e5edff;
+}
+
+/* =========================================================
+   ASIGNATURAS - DETALLE / KANBAN MODERNO
+   ========================================================= */
+
+.subject-detail-root {
+    -fx-background-color: transparent;
+    -fx-alignment: top-center;
+}
+
+.subject-detail-shell {
+    -fx-background-color: rgba(255, 253, 248, 0.72);
+    -fx-background-radius: 28;
+
+    -fx-border-color: rgba(255,255,255,0.82);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 28;
+
+    -fx-padding: 30;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.16), 22, 0.18, 0, 6);
+
+    -fx-pref-width: 1320;
+    -fx-max-width: 1320;
+}
+
+.subject-detail-header {
+    -fx-background-color: transparent;
+    -fx-padding: 0 0 10 0;
+}
+
+.subject-back-btn {
+    -fx-min-width: 48;
+    -fx-pref-width: 48;
+    -fx-max-width: 48;
+
+    -fx-min-height: 48;
+    -fx-pref-height: 48;
+    -fx-max-height: 48;
+
+    -fx-background-color: rgba(255,255,255,0.72);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+
+    -fx-cursor: hand;
+}
+
+.subject-back-btn:hover {
+    -fx-background-color: rgba(255,255,255,0.92);
+}
+
+.subject-back-icon {
+    -fx-icon-size: 26px;
+    -fx-icon-color: #2477c8;
+}
+
+.subject-detail-title {
+    -fx-font-size: 34px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #111827;
+}
+
+.subject-detail-subtitle {
+    -fx-font-size: 15px;
+    -fx-font-weight: 500;
+    -fx-text-fill: #374151;
+}
+
+
+/* =========================================================
+   TABS MODERNOS
+   ========================================================= */
+
+.subject-modern-tabs {
+    -fx-background-color: transparent;
+    -fx-tab-min-height: 54;
+    -fx-tab-max-height: 54;
+}
+
+.subject-modern-tabs > .tab-header-area {
+    -fx-background-color: transparent;
+    -fx-padding: 0 0 0 0;
+}
+
+.subject-modern-tabs > .tab-header-area > .headers-region {
+    -fx-background-color: transparent;
+}
+
+.subject-modern-tabs > .tab-header-area > .tab-header-background {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent rgba(210,205,220,0.72) transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.subject-modern-tabs .tab {
+    -fx-background-color: transparent;
+    -fx-background-radius: 0;
+    -fx-border-color: transparent;
+    -fx-padding: 0 20 0 20;
+    -fx-cursor: hand;
+}
+
+.subject-modern-tabs .tab:selected {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #2477c8 transparent;
+    -fx-border-width: 0 0 3 0;
+}
+
+.subject-modern-tabs .tab .tab-label {
+    -fx-font-size: 15px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #4b5563;
+}
+
+.subject-modern-tabs .tab:selected .tab-label {
+    -fx-text-fill: #2477c8;
+}
+
+.subject-modern-tabs .tab:selected .subject-tab-icon {
+    -fx-icon-color: #2477c8;
+}
+
+.subject-tab-icon {
+    -fx-icon-size: 21px;
+    -fx-icon-color: #4b5563;
+}
+
+.subject-modern-tabs > .tab-content-area {
+    -fx-background-color: transparent;
+    -fx-padding: 24 0 0 0;
+}
+
+
+/* =========================================================
+   KANBAN CONTENEDOR
+   ========================================================= */
+
+.subject-board-shell {
+    -fx-background-color: transparent;
+}
+
+.subject-board-scroll,
+.subject-board-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+}
+
+.subject-board-scroll .scroll-bar:horizontal {
+    -fx-opacity: 0;
+    -fx-pref-height: 0;
+    -fx-max-height: 0;
+}
+
+.subject-kanban-board {
+    -fx-background-color: rgba(255,255,255,0.38);
+    -fx-background-radius: 24;
+
+    -fx-border-color: rgba(255,255,255,0.62);
+    -fx-border-width: 1;
+    -fx-border-radius: 24;
+
+    -fx-padding: 20;
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.08), 12, 0.12, 0, 3);
+}
+
+
+/* =========================================================
+   COLUMNAS KANBAN
+   ========================================================= */
+
+.subject-kanban-column {
+    -fx-background-color: transparent;
+    -fx-padding: 0 18 0 18;
+    -fx-border-color: transparent rgba(210,205,220,0.62) transparent transparent;
+    -fx-border-width: 0 1 0 0;
+}
+
+.subject-kanban-column:last-child {
+    -fx-border-width: 0;
+}
+
+.subject-kanban-column-header {
+    -fx-padding: 0 0 10 0;
+}
+
+.subject-kanban-column-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #111827;
+}
+
+.subject-kanban-count {
+    -fx-min-width: 26;
+    -fx-pref-width: 26;
+    -fx-max-width: 26;
+
+    -fx-min-height: 26;
+    -fx-pref-height: 26;
+    -fx-max-height: 26;
+
+    -fx-alignment: center;
+
+    -fx-background-color: rgba(224,238,255,0.92);
+    -fx-background-radius: 999;
+
+    -fx-text-fill: #2477c8;
+    -fx-font-size: 12px;
+    -fx-font-weight: 900;
+}
+
+.subject-kanban-menu-btn {
+    -fx-min-width: 32;
+    -fx-pref-width: 32;
+    -fx-max-width: 32;
+
+    -fx-min-height: 32;
+    -fx-pref-height: 32;
+    -fx-max-height: 32;
+
+    -fx-background-color: transparent;
+    -fx-background-radius: 999;
+    -fx-border-color: transparent;
+
+    -fx-cursor: hand;
+}
+
+.subject-kanban-menu-btn:hover {
+    -fx-background-color: rgba(223, 244, 255, 0.70);
+}
+
+.subject-kanban-menu-icon {
+    -fx-icon-size: 21px;
+    -fx-icon-color: #2477c8;
+}
+
+.subject-kanban-cards {
+    -fx-spacing: 14;
+}
+
+
+/* =========================================================
+   TARJETAS DE TAREA
+   ========================================================= */
+
+.subject-task-card {
+    -fx-background-color: rgba(255,255,255,0.74);
+    -fx-background-radius: 14;
+
+    -fx-border-color: rgba(210,205,220,0.60);
+    -fx-border-width: 1;
+    -fx-border-radius: 14;
+
+    -fx-padding: 16;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.09), 10, 0.12, 0, 3);
+}
+
+.subject-task-card:hover {
+    -fx-background-color: rgba(255,255,255,0.92);
+    -fx-border-color: rgba(109,102,163,0.32);
+}
+
+.subject-task-title {
+    -fx-font-size: 14.5px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #111827;
+}
+
+.subject-task-menu {
+    -fx-min-width: 28;
+    -fx-pref-width: 28;
+    -fx-max-width: 28;
+
+    -fx-min-height: 28;
+    -fx-pref-height: 28;
+    -fx-max-height: 28;
+
+    -fx-background-color: transparent;
+    -fx-background-radius: 999;
+    -fx-border-color: transparent;
+
+    -fx-cursor: hand;
+}
+
+.subject-task-menu:hover {
+    -fx-background-color: rgba(223,244,255,0.70);
+}
+
+.subject-task-menu-icon {
+    -fx-icon-size: 19px;
+    -fx-icon-color: #2477c8;
+}
+
+.subject-task-chip {
+    -fx-background-radius: 999;
+    -fx-padding: 5 10 5 10;
+
+    -fx-font-size: 11px;
+    -fx-font-weight: 800;
+}
+
+.subject-task-chip-purple {
+    -fx-background-color: rgba(238,232,255,0.92);
+    -fx-text-fill: #5f56b3;
+}
+
+.subject-task-chip-blue {
+    -fx-background-color: rgba(224,238,255,0.92);
+    -fx-text-fill: #2477c8;
+}
+
+.subject-task-chip-green {
+    -fx-background-color: rgba(231,248,236,0.94);
+    -fx-text-fill: #2f8352;
+}
+
+.subject-task-chip-orange {
+    -fx-background-color: rgba(255,240,210,0.92);
+    -fx-text-fill: #b86a1a;
+}
+
+.subject-task-date {
+    -fx-font-size: 11.5px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #6b7280;
+}
+
+.subject-kanban-add-btn {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+
+    -fx-text-fill: #2477c8;
+    -fx-font-size: 13px;
+    -fx-font-weight: 800;
+
+    -fx-padding: 12 8 12 8;
+    -fx-cursor: hand;
+}
+
+.subject-kanban-add-btn:hover {
+    -fx-background-color: rgba(223,244,255,0.42);
+    -fx-background-radius: 12;
+}
+
+
+/* =========================================================
+   DOCUMENTOS / APUNTES / IA BASE
+   ========================================================= */
+
+.subject-detail-root .scroll-pane,
+.subject-detail-root .scroll-pane > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.document-item {
+    -fx-background-color: rgba(255,255,255,0.74);
+    -fx-background-radius: 14;
+
+    -fx-border-color: rgba(210,205,220,0.60);
+    -fx-border-width: 1;
+    -fx-border-radius: 14;
+
+    -fx-cursor: hand;
+}
+
+.document-item:hover {
+    -fx-background-color: rgba(255,255,255,0.92);
+}
+
+.document-item-text {
+    -fx-font-size: 13px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #1d2a57;
+}
+
+.subject-notes-area {
+    -fx-background-color: rgba(255,255,255,0.78);
+    -fx-background-radius: 14;
+
+    -fx-border-color: rgba(210,205,220,0.62);
+    -fx-border-width: 1;
+    -fx-border-radius: 14;
+
+    -fx-padding: 12;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 500;
+    -fx-text-fill: #111827;
+    -fx-prompt-text-fill: #8b94aa;
+}
+
+.subject-notes-area .content {
+    -fx-background-color: transparent;
+}
+
+.subject-subtitle,
+.subject-status-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #5f6b8b;
+}
+
+
+/* =========================================================
+   NIGHT STUDY - DETALLE
+   ========================================================= */
+
+.theme-night-study .subject-detail-shell,
+.theme-night-study .subject-kanban-board {
+    -fx-background-color: rgba(10, 18, 38, 0.72);
+    -fx-border-color: rgba(190,205,255,0.18);
+}
+
+.theme-night-study .subject-detail-title,
+.theme-night-study .subject-kanban-column-title,
+.theme-night-study .subject-task-title {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .subject-detail-subtitle,
+.theme-night-study .subject-task-date,
+.theme-night-study .subject-subtitle,
+.theme-night-study .subject-status-label {
+    -fx-text-fill: #b9c4e8;
+}
+
+.theme-night-study .subject-modern-tabs > .tab-header-area > .tab-header-background {
+    -fx-border-color: transparent transparent rgba(190,205,255,0.18) transparent;
+}
+
+.theme-night-study .subject-modern-tabs .tab .tab-label {
+    -fx-text-fill: #b9c4e8;
+}
+
+.theme-night-study .subject-modern-tabs .tab:selected .tab-label {
+    -fx-text-fill: #8db7ff;
+}
+
+.theme-night-study .subject-tab-icon {
+    -fx-icon-color: #b9c4e8;
+}
+
+.theme-night-study .subject-modern-tabs .tab:selected .subject-tab-icon {
+    -fx-icon-color: #8db7ff;
+}
+
+.theme-night-study .subject-task-card,
+.theme-night-study .document-item,
+.theme-night-study .subject-notes-area {
+    -fx-background-color: rgba(255,255,255,0.06);
+    -fx-border-color: rgba(190,205,255,0.14);
+}
+
+.theme-night-study .subject-kanban-column {
+    -fx-border-color: transparent rgba(190,205,255,0.14) transparent transparent;
+}
+
+.theme-night-study .subject-back-btn {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.14);
+}
+
+.theme-night-study .subject-back-icon,
+.theme-night-study .subject-kanban-menu-icon,
+.theme-night-study .subject-task-menu-icon {
+    -fx-icon-color: #8db7ff;
+}
+
+/* =========================================================
+   RESUMEN IA LATERAL
+   ========================================================= */
+
+.resumen-ia-root {
+    -fx-spacing: 16;
+    -fx-background-color: transparent;
+}
+
+.resumen-scroll,
+.resumen-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+}
+
+.resumen-studio-layout {
+    -fx-spacing: 16;
+    -fx-alignment: top-left;
+}
+
+/* Panel izquierdo */
+.resumen-studio-side-panel {
+    -fx-background-color: rgba(255,253,248,0.78);
+    -fx-background-radius: 22;
+
+    -fx-border-color: rgba(255,255,255,0.88);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 22;
+
+    -fx-padding: 16;
+    -fx-spacing: 12;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.12), 14, 0.14, 0, 4);
+}
+
+.resumen-studio-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #111827;
+}
+
+.resumen-mode-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #64748b;
+    -fx-wrap-text: true;
+}
+
+.resumen-studio-options {
+    -fx-spacing: 10;
+}
+
+/* Botones del lateral */
+.resumen-studio-side-option {
+    -fx-background-color: rgba(255,255,255,0.64);
+    -fx-background-radius: 16;
+
+    -fx-border-color: rgba(210,205,220,0.62);
+    -fx-border-width: 1;
+    -fx-border-radius: 16;
+
+    -fx-padding: 10 12 10 12;
+
+    -fx-min-height: 58;
+    -fx-pref-height: 58;
+
+    -fx-cursor: hand;
+    -fx-alignment: center-left;
+}
+
+.resumen-studio-side-option:hover {
+    -fx-background-color: rgba(223,244,255,0.70);
+    -fx-border-color: #bde6f7;
+}
+
+.resumen-studio-side-option:selected {
+    -fx-background-color: rgba(224,238,255,0.92);
+    -fx-border-color: #73b4ff;
+    -fx-border-width: 1.4;
+    -fx-effect: dropshadow(gaussian, rgba(115,180,255,0.18), 10, 0.16, 0, 2);
+}
+
+.resumen-studio-side-content {
+    -fx-alignment: center-left;
+    -fx-spacing: 12;
+}
+
+/* Emoji real del lateral IA */
+/* Emoji / icono lateral IA - temas claros */
+.resumen-studio-emoji {
+    -fx-font-size: 22px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #2477c8;
+}
+
+/* Emoji / icono lateral IA seleccionado - temas claros */
+.resumen-studio-side-option:selected .resumen-studio-emoji {
+    -fx-text-fill: #1666d8;
+}
+
+/* Emoji / icono lateral IA - tema oscuro */
+.theme-night-study .resumen-studio-emoji {
+    -fx-text-fill: #f7f2ff;
+}
+
+/* Emoji / icono lateral IA seleccionado - tema oscuro */
+.theme-night-study .resumen-studio-side-option:selected .resumen-studio-emoji {
+    -fx-text-fill: #ffffff;
+}
+
+/* Texto lateral */
+.resumen-studio-text {
+    -fx-font-size: 14px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #475569;
+    -fx-wrap-text: true;
+}
+
+.resumen-studio-side-option:selected .resumen-studio-text {
+    -fx-text-fill: #1666d8;
+}
+
+/* Paneles derechos */
+.resumen-work-panel {
+    -fx-spacing: 16;
+}
+
+.resumen-card {
+    -fx-background-color: rgba(255,255,255,0.76);
+    -fx-background-radius: 20;
+
+    -fx-border-color: rgba(255,255,255,0.88);
+    -fx-border-width: 1;
+    -fx-border-radius: 20;
+
+    -fx-padding: 16;
+    -fx-spacing: 12;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.08), 10, 0.12, 0, 3);
+}
+
+.resumen-card-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #111827;
+}
+
+/* Checkboxes */
+.auth-check,
+.auth-check .text,
+.subject-check-black,
+.subject-check-black .text {
+    -fx-text-fill: #111827;
+    -fx-fill: #111827;
+}
+
+/* =========================================================
+   RESUMEN IA LATERAL - NIGHT STUDY
+   ========================================================= */
+
+.theme-night-study .resumen-studio-side-panel,
+.theme-night-study .resumen-card {
+    -fx-background-color: rgba(10,18,38,0.72);
+    -fx-border-color: rgba(190,205,255,0.18);
+}
+
+.theme-night-study .resumen-studio-title,
+.theme-night-study .resumen-card-title {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .resumen-mode-label,
+.theme-night-study .resumen-studio-text {
+    -fx-text-fill: #b9c4e8;
+}
+
+.theme-night-study .resumen-studio-side-option {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.14);
+}
+
+.theme-night-study .resumen-studio-side-option:hover {
+    -fx-background-color: rgba(124,109,255,0.16);
+    -fx-border-color: rgba(142,167,255,0.40);
+}
+
+.theme-night-study .resumen-studio-side-option:selected {
+    -fx-background-color: rgba(124,109,255,0.24);
+    -fx-border-color: #8ea7ff;
+}
+
+.theme-night-study .resumen-studio-side-option:selected .resumen-studio-text {
+    -fx-text-fill: #dfe7ff;
+}
+
+.theme-night-study .auth-check,
+.theme-night-study .auth-check .text,
+.theme-night-study .subject-check-black,
+.theme-night-study .subject-check-black .text {
+    -fx-text-fill: #f7f2ff;
+    -fx-fill: #f7f2ff;
+}
+
+.subjects-hero {
+    -fx-background-color: rgba(255,253,248,0.74);
+    -fx-background-radius: 22;
+
+    -fx-border-color: rgba(255,255,255,0.88);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 22;
+
+    -fx-padding: 24 30 24 30;
+
+    -fx-min-height: 126;
+    -fx-pref-height: 126;
+    -fx-max-height: 126;
+
+    -fx-pref-width: 1360;
+    -fx-max-width: 1360;
+
+    -fx-alignment: center-left;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.14), 18, 0.16, 0, 4);
+}
+
+.subjects-page-title {
+    -fx-font-size: 30px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #111827;
+}
+
+.subjects-page-subtitle {
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #475569;
+}
+.subjects-header-chip {
+    -fx-background-color: rgba(255,255,255,0.64);
+    -fx-background-radius: 10;
+
+    -fx-border-color: rgba(210,205,220,0.64);
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+
+    -fx-padding: 9 16 9 16;
+
+    -fx-text-fill: #2d4274;
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.subjects-header-chip:hover {
+    -fx-background-color: rgba(255,255,255,0.88);
+}
+
+/* =========================================================
+   ASIGNATURAS HERO - NIGHT STUDY
+   ========================================================= */
+
+.theme-night-study .subjects-hero {
+    -fx-background-color: rgba(10, 18, 38, 0.72);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.32), 24, 0.18, 0, 6);
+}
+
+.theme-night-study .subjects-page-title {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .subjects-page-subtitle {
+    -fx-text-fill: #dfe7ff;
+}
+
+.theme-night-study .subjects-header-chip {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study .subjects-header-chip:hover {
+    -fx-background-color: rgba(124,109,255,0.18);
+}
+
+/* =========================================================
+   DOCUMENTOS - NIGHT STUDY
+   ========================================================= */
+
+.theme-night-study .document-item-text {
+    -fx-text-fill: #dfe7ff;
+}
+
+.theme-night-study .document-item:hover .document-item-text {
+    -fx-text-fill: #ffffff;
+}
+
+.theme-night-study .document-item {
+    -fx-background-color: rgba(255,255,255,0.06);
+    -fx-border-color: rgba(190,205,255,0.18);
+}
+
+.theme-night-study .document-item:hover {
+    -fx-background-color: rgba(255,255,255,0.10);
+    -fx-border-color: rgba(142,167,255,0.36);
+}
+/* =========================================================
+   MODAL ASIGNATURA MODERNO
+   ========================================================= */
+
+.subject-modal-root {
+    -fx-background-color: rgba(255,253,248,0.96);
+    -fx-background-radius: 24;
+
+    -fx-border-color: rgba(255,255,255,0.88);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 24;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.22), 24, 0.18, 0, 8);
+}
+
+.subject-modal-title {
+    -fx-font-size: 26px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #111827;
+}
+
+.subject-modal-subtitle {
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #5f6b8b;
+}
+
+.subject-modal-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.subject-modal-field {
+    -fx-min-height: 44;
+    -fx-pref-height: 44;
+
+    -fx-background-color: rgba(255,255,255,0.88);
+    -fx-background-radius: 14;
+
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 14;
+
+    -fx-padding: 0 14 0 14;
+
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #111827;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+.subject-modal-field:focused {
+    -fx-background-color: rgba(255,255,255,0.98);
+    -fx-border-color: #6daeea;
+    -fx-effect: dropshadow(gaussian, rgba(109,174,234,0.28), 10, 0.20, 0, 0);
+}
+
+.subject-modal-primary-button,
+.subject-modal-secondary-button {
+    -fx-min-height: 42;
+    -fx-pref-height: 42;
+
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+
+    -fx-padding: 0 22 0 22;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.subject-modal-primary-button {
+    -fx-background-color: rgba(186,210,248,0.95);
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-border-width: 1.2;
+    -fx-text-fill: #1d2a57;
+}
+
+.subject-modal-primary-button:hover {
+    -fx-background-color: rgba(210,229,255,0.98);
+    -fx-border-color: #6daeea;
+}
+
+.subject-modal-primary-button:disabled {
+    -fx-opacity: 0.45;
+}
+
+.subject-modal-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.72);
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1.2;
+    -fx-text-fill: #1d2a57;
+}
+
+.subject-modal-secondary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.95);
+}
+
+/* =========================================================
+   OPCIONAL - ITEM ELIMINAR EN ROJO
+   Solo funciona si añades la clase subject-popup-danger-item en Java
+   ========================================================= */
+
+.subject-popup-menu .subject-popup-danger-item .label,
+.context-menu .subject-popup-danger-item .label {
+    -fx-text-fill: #ffb4b4;
+}
+
+.subject-popup-menu .subject-popup-danger-item:focused,
+.subject-popup-menu .subject-popup-danger-item:hover,
+.context-menu .subject-popup-danger-item:focused,
+.context-menu .subject-popup-danger-item:hover {
+    -fx-background-color: rgba(255, 110, 140, 0.18);
+}
+
+.subject-popup-menu .subject-popup-danger-item:focused .label,
+.subject-popup-menu .subject-popup-danger-item:hover .label,
+.context-menu .subject-popup-danger-item:focused .label,
+.context-menu .subject-popup-danger-item:hover .label {
+    -fx-text-fill: #ffffff;
+}
+
+/* =========================================================
+   MENÚ CONTEXTUAL ASIGNATURAS / TAREAS
+   ========================================================= */
+
+.subject-popup-menu {
+    -fx-background-color: rgba(15, 23, 42, 0.98);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(142, 167, 255, 0.35);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+
+    -fx-padding: 6;
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.34), 18, 0.18, 0, 6);
+}
+
+.subject-popup-menu .menu-item,
+.subject-popup-menu .menu {
+    -fx-background-color: transparent;
+    -fx-background-radius: 9;
+    -fx-padding: 8 14 8 14;
+    -fx-cursor: hand;
+}
+
+.subject-popup-menu .menu-item .label,
+.subject-popup-menu .menu .label {
+    -fx-text-fill: #f7f2ff;
+    -fx-font-size: 13px;
+    -fx-font-weight: 800;
+}
+
+.subject-popup-menu .menu-item:focused,
+.subject-popup-menu .menu-item:hover,
+.subject-popup-menu .menu:focused,
+.subject-popup-menu .menu:hover {
+    -fx-background-color: rgba(124, 109, 255, 0.28);
+}
+
+.subject-popup-menu .menu-item:focused .label,
+.subject-popup-menu .menu-item:hover .label,
+.subject-popup-menu .menu:focused .label,
+.subject-popup-menu .menu:hover .label {
+    -fx-text-fill: #ffffff;
+}
+
+.subject-popup-menu .menu .right-container .arrow {
+    -fx-background-color: #dfe7ff;
+}
+
+.subject-popup-menu .separator:horizontal .line {
+    -fx-border-color: rgba(190, 205, 255, 0.18);
+    -fx-border-width: 1 0 0 0;
+}
+
+.subject-popup-danger-item .label {
+    -fx-text-fill: #ffb4b4;
+}
+
+.subject-popup-danger-item:focused,
+.subject-popup-danger-item:hover {
+    -fx-background-color: rgba(255, 110, 140, 0.18);
+}
+
+.subject-popup-danger-item:focused .label,
+.subject-popup-danger-item:hover .label {
+    -fx-text-fill: #ffffff;
+}
+
+/* =========================================================
+   ALERTAS ASIGNATURA - LIMPIO Y COMPATIBLE CON TEMA
+   ========================================================= */
+
+.dialog-pane-custom {
+    -fx-background-color: rgba(255,253,248,0.98);
+    -fx-background-radius: 20;
+
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 20;
+
+    -fx-padding: 18;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.18), 20, 0.18, 0, 6);
+    -fx-font-family: "Segoe UI";
+}
+
+.dialog-pane-custom > .header-panel {
+    -fx-background-color: transparent;
+}
+
+.dialog-pane-custom > .header-panel .label,
+.dialog-pane-custom > .content.label,
+.dialog-pane-custom .content .label {
+    -fx-text-fill: #1d2a57;
+    -fx-font-size: 14px;
+    -fx-font-weight: 800;
+}
+
+.dialog-pane-custom .button-bar .button,
+.dialog-pane-custom .button {
+    -fx-min-height: 38;
+    -fx-pref-height: 38;
+
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+
+    -fx-padding: 0 20 0 20;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.dialog-pane-custom .button:default {
+    -fx-background-color: rgba(186,210,248,0.92);
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-text-fill: #1d2a57;
+}
+
+.dialog-pane-custom .button:cancel,
+.dialog-pane-custom .button:not(:default) {
+    -fx-background-color: rgba(255,255,255,0.72);
+    -fx-border-color: rgba(210,205,220,0.70);
+    -fx-text-fill: #2d4274;
+}
+
+/* Tema oscuro cuando el DialogPane tiene directamente theme-night-study */
+.theme-night-study.dialog-pane-custom {
+    -fx-background-color: rgba(10,18,38,0.98);
+    -fx-border-color: rgba(190,205,255,0.22);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.36), 22, 0.18, 0, 8);
+}
+
+.theme-night-study.dialog-pane-custom > .header-panel .label,
+.theme-night-study.dialog-pane-custom > .content.label,
+.theme-night-study.dialog-pane-custom .content .label {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study.dialog-pane-custom .button:default {
+    -fx-background-color: rgba(124,109,255,0.30);
+    -fx-border-color: #8ea7ff;
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study.dialog-pane-custom .button:cancel,
+.theme-night-study.dialog-pane-custom .button:not(:default) {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-text-fill: #e5edff;
+}
+
+/* =========================================================
+   FIX FINAL - MODALES ASIGNATURA CON THEME MANAGER
+   ========================================================= */
+
+/* Modal propio: cuando el root del Stage tiene theme-night-study */
+.subject-modal-root.theme-night-study {
+    -fx-background-color: rgba(10,18,38,0.98);
+    -fx-background-radius: 24;
+
+    -fx-border-color: rgba(190,205,255,0.22);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 24;
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.42), 28, 0.22, 0, 8);
+}
+
+.subject-modal-root.theme-night-study .subject-modal-title {
+    -fx-text-fill: #f7f2ff;
+    -fx-fill: #f7f2ff;
+}
+
+.subject-modal-root.theme-night-study .subject-modal-subtitle {
+    -fx-text-fill: #b9c4e8;
+    -fx-fill: #b9c4e8;
+}
+
+.subject-modal-root.theme-night-study .subject-modal-label {
+    -fx-text-fill: #dfe7ff;
+    -fx-fill: #dfe7ff;
+}
+
+.subject-modal-root.theme-night-study .subject-modal-field {
+    -fx-background-color: rgba(255,255,255,0.08);
+    -fx-background-radius: 14;
+
+    -fx-border-color: rgba(190,205,255,0.22);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 14;
+
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+.subject-modal-root.theme-night-study .subject-modal-field:focused {
+    -fx-background-color: rgba(255,255,255,0.11);
+    -fx-border-color: #8ea7ff;
+    -fx-effect: dropshadow(gaussian, rgba(142,167,255,0.28), 10, 0.20, 0, 0);
+}
+
+.subject-modal-root.theme-night-study .subject-modal-primary-button {
+    -fx-background-color: rgba(124,109,255,0.32);
+    -fx-border-color: #8ea7ff;
+    -fx-text-fill: #ffffff;
+}
+
+.subject-modal-root.theme-night-study .subject-modal-primary-button:hover {
+    -fx-background-color: rgba(124,109,255,0.44);
+}
+
+.subject-modal-root.theme-night-study .subject-modal-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-text-fill: #e5edff;
+}
+
+.subject-modal-root.theme-night-study .subject-modal-secondary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.12);
+    -fx-border-color: rgba(142,167,255,0.40);
+}
+
+
+/* =========================================================
+   FIX FINAL - ALERTAS / CONFIRMACIONES ASIGNATURA
+   ========================================================= */
+
+.dialog-pane-custom.theme-night-study {
+    -fx-background-color: rgba(10,18,38,0.98);
+    -fx-background-radius: 22;
+
+    -fx-border-color: rgba(190,205,255,0.22);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 22;
+
+    -fx-padding: 16;
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.42), 28, 0.22, 0, 8);
+}
+
+.dialog-pane-custom.theme-night-study > .header-panel {
+    -fx-background-color: transparent;
+}
+
+.dialog-pane-custom.theme-night-study > .header-panel .label {
+    -fx-text-fill: #f7f2ff;
+    -fx-font-size: 17px;
+    -fx-font-weight: 900;
+}
+
+.dialog-pane-custom.theme-night-study .content.label {
+    -fx-text-fill: #dfe7ff;
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+}
+
+.dialog-pane-custom.theme-night-study .button-bar {
+    -fx-background-color: transparent;
+}
+
+.dialog-pane-custom.theme-night-study .button-bar .button {
+    -fx-min-height: 42;
+    -fx-pref-height: 42;
+
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+
+    -fx-padding: 0 22 0 22;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+/* Botón principal: Delete / Accept / Save */
+.dialog-pane-custom.theme-night-study .button-bar .button.subject-dialog-primary-button {
+    -fx-background-color: rgba(124,109,255,0.32);
+    -fx-border-color: #8ea7ff;
+    -fx-border-width: 1.2;
+    -fx-text-fill: #ffffff;
+}
+
+/* Botón secundario: Cancel */
+.dialog-pane-custom.theme-night-study .button-bar .button.subject-dialog-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-border-width: 1.2;
+    -fx-text-fill: #e5edff;
+}
+
+.dialog-pane-custom.theme-night-study .button-bar .button.subject-dialog-primary-button:hover {
+    -fx-background-color: rgba(124,109,255,0.44);
+}
+
+.dialog-pane-custom.theme-night-study .button-bar .button.subject-dialog-secondary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.12);
+    -fx-border-color: rgba(142,167,255,0.40);
+}
+
+/* =========================================================
+   MENÚ CONTEXTUAL ASIGNATURAS / TAREAS - BASE CLARA
+   ========================================================= */
+
+.context-menu,
+.subject-popup-menu,
+.context-menu.subject-popup-menu {
+    -fx-background-color: rgba(255,253,248,0.98);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(210,205,220,0.75);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+
+    -fx-padding: 6;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.22), 18, 0.18, 0, 6);
+}
+
+.context-menu .menu-item,
+.subject-popup-menu .menu-item,
+.context-menu.subject-popup-menu .menu-item {
+    -fx-background-color: transparent;
+    -fx-background-radius: 9;
+    -fx-padding: 8 14 8 14;
+    -fx-cursor: hand;
+}
+
+.context-menu .menu-item .label,
+.context-menu .menu .label,
+.subject-popup-menu .menu-item .label,
+.subject-popup-menu .menu .label,
+.context-menu.subject-popup-menu .menu-item .label,
+.context-menu.subject-popup-menu .menu .label {
+    -fx-text-fill: #1d2a57;
+    -fx-font-size: 13px;
+    -fx-font-weight: 800;
+}
+
+.context-menu .menu-item:focused,
+.context-menu .menu-item:hover,
+.context-menu .menu:focused,
+.context-menu .menu:hover,
+.subject-popup-menu .menu-item:focused,
+.subject-popup-menu .menu-item:hover,
+.subject-popup-menu .menu:focused,
+.subject-popup-menu .menu:hover {
+    -fx-background-color: rgba(224,238,255,0.92);
+}
+
+.context-menu .menu-item:focused .label,
+.context-menu .menu-item:hover .label,
+.context-menu .menu:focused .label,
+.context-menu .menu:hover .label,
+.subject-popup-menu .menu-item:focused .label,
+.subject-popup-menu .menu-item:hover .label,
+.subject-popup-menu .menu:focused .label,
+.subject-popup-menu .menu:hover .label {
+    -fx-text-fill: #2477c8;
+}
+
+
+/* =========================================================
+   MENÚ CONTEXTUAL - NIGHT STUDY
+   ========================================================= */
+
+.theme-night-study .context-menu,
+.theme-night-study .subject-popup-menu,
+.theme-night-study .context-menu.subject-popup-menu,
+.context-menu.theme-night-study,
+.subject-popup-menu.theme-night-study {
+    -fx-background-color: rgba(15, 23, 42, 0.98);
+    -fx-border-color: rgba(142, 167, 255, 0.35);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.34), 18, 0.18, 0, 6);
+}
+
+.theme-night-study .context-menu .menu-item .label,
+.theme-night-study .context-menu .menu .label,
+.theme-night-study .subject-popup-menu .menu-item .label,
+.theme-night-study .subject-popup-menu .menu .label,
+.context-menu.theme-night-study .menu-item .label,
+.subject-popup-menu.theme-night-study .menu-item .label {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .context-menu .menu-item:focused,
+.theme-night-study .context-menu .menu-item:hover,
+.theme-night-study .context-menu .menu:focused,
+.theme-night-study .context-menu .menu:hover,
+.theme-night-study .subject-popup-menu .menu-item:focused,
+.theme-night-study .subject-popup-menu .menu-item:hover,
+.theme-night-study .subject-popup-menu .menu:focused,
+.theme-night-study .subject-popup-menu .menu:hover,
+.context-menu.theme-night-study .menu-item:focused,
+.context-menu.theme-night-study .menu-item:hover,
+.subject-popup-menu.theme-night-study .menu-item:focused,
+.subject-popup-menu.theme-night-study .menu-item:hover {
+    -fx-background-color: rgba(124, 109, 255, 0.28);
+}
+
+.theme-night-study .context-menu .menu-item:focused .label,
+.theme-night-study .context-menu .menu-item:hover .label,
+.theme-night-study .subject-popup-menu .menu-item:focused .label,
+.theme-night-study .subject-popup-menu .menu-item:hover .label,
+.context-menu.theme-night-study .menu-item:focused .label,
+.context-menu.theme-night-study .menu-item:hover .label,
+.subject-popup-menu.theme-night-study .menu-item:focused .label,
+.subject-popup-menu.theme-night-study .menu-item:hover .label {
+    -fx-text-fill: #ffffff;
+}
+
+/* =========================================================
+   FIX BOTÓN SECUNDARIO OSCURO EN DIÁLOGOS - TEMA CLARO
+   Pegar AL FINAL de asig.css
+   ========================================================= */
+
+.dialog-pane-custom .button:cancel,
+.dialog-pane-custom .button:not(:default),
+.dialog-pane-custom .subject-dialog-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.82);
+    -fx-background-radius: 14;
+
+    -fx-border-color: rgba(210,205,220,0.75);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 14;
+
+    -fx-text-fill: #1d2a57;
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.10), 8, 0.12, 0, 2);
+}
+
+.dialog-pane-custom .button:cancel:hover,
+.dialog-pane-custom .button:not(:default):hover,
+.dialog-pane-custom .subject-dialog-secondary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.96);
+    -fx-border-color: rgba(109,174,234,0.70);
+    -fx-text-fill: #2477c8;
+}
+
+
+/* Botón principal del diálogo en tema claro */
+.dialog-pane-custom .button:default,
+.dialog-pane-custom .subject-dialog-primary-button {
+    -fx-background-color: rgba(186,210,248,0.95);
+    -fx-background-radius: 14;
+
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 14;
+
+    -fx-text-fill: #1d2a57;
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+}
+
+.dialog-pane-custom .button:default:hover,
+.dialog-pane-custom .subject-dialog-primary-button:hover {
+    -fx-background-color: rgba(210,229,255,0.98);
+    -fx-border-color: #6daeea;
+}
+
+
+/* =========================================================
+   NIGHT STUDY: que siga oscuro, pero no negro pesado
+   ========================================================= */
+
+.theme-night-study.dialog-pane-custom .button:cancel,
+.theme-night-study.dialog-pane-custom .button:not(:default),
+.theme-night-study.dialog-pane-custom .subject-dialog-secondary-button,
+.dialog-pane-custom.theme-night-study .button:cancel,
+.dialog-pane-custom.theme-night-study .button:not(:default),
+.dialog-pane-custom.theme-night-study .subject-dialog-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-text-fill: #dfe7ff;
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.18), 10, 0.14, 0, 3);
+}
+
+.theme-night-study.dialog-pane-custom .button:cancel:hover,
+.theme-night-study.dialog-pane-custom .button:not(:default):hover,
+.theme-night-study.dialog-pane-custom .subject-dialog-secondary-button:hover,
+.dialog-pane-custom.theme-night-study .button:cancel:hover,
+.dialog-pane-custom.theme-night-study .button:not(:default):hover,
+.dialog-pane-custom.theme-night-study .subject-dialog-secondary-button:hover {
+    -fx-background-color: rgba(124,109,255,0.18);
+    -fx-border-color: rgba(142,167,255,0.40);
+    -fx-text-fill: #ffffff;
+}
+
+/* =========================================================
+   FIX FINAL - DATEPICKER Y BOTÓN + EN ASIGNATURAS
+   ========================================================= */
+
+/* DatePicker dentro de modales */
+.subject-modal-root .date-picker.subject-modal-field {
+    -fx-background-color: rgba(255,255,255,0.88);
+    -fx-background-radius: 14;
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 14;
+    -fx-padding: 0;
+}
+
+.subject-modal-root .date-picker.subject-modal-field > .text-field {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-text-fill: #111827;
+    -fx-prompt-text-fill: #94a3b8;
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+}
+
+.subject-modal-root .date-picker.subject-modal-field > .arrow-button {
+    -fx-background-color: rgba(255,255,255,0.70);
+    -fx-background-radius: 0 14 14 0;
+    -fx-border-color: transparent;
+}
+
+.subject-modal-root .date-picker.subject-modal-field > .arrow-button > .arrow {
+    -fx-background-color: #1d2a57;
+}
+
+/* DatePicker en Night Study */
+.theme-night-study.subject-modal-root .date-picker.subject-modal-field,
+.theme-night-study .subject-modal-root .date-picker.subject-modal-field {
+    -fx-background-color: rgba(255,255,255,0.08);
+    -fx-border-color: rgba(190,205,255,0.22);
+}
+
+.theme-night-study.subject-modal-root .date-picker.subject-modal-field > .text-field,
+.theme-night-study .subject-modal-root .date-picker.subject-modal-field > .text-field {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+.theme-night-study.subject-modal-root .date-picker.subject-modal-field > .arrow-button,
+.theme-night-study .subject-modal-root .date-picker.subject-modal-field > .arrow-button {
+    -fx-background-color: rgba(255,255,255,0.10);
+    -fx-background-radius: 0 14 14 0;
+}
+
+.theme-night-study.subject-modal-root .date-picker.subject-modal-field > .arrow-button > .arrow,
+.theme-night-study .subject-modal-root .date-picker.subject-modal-field > .arrow-button > .arrow {
+    -fx-background-color: #dfe7ff;
+}
+
+/* Botón flotante + */
+.fab-circle {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 22px;
+    -fx-font-weight: 900;
+}
+
+.fab-circle .text {
+    -fx-fill: #ffffff;
+}
+
+.theme-night-study .fab-circle {
+    -fx-text-fill: #ffffff;
+}
+
+.theme-night-study .fab-circle .text {
+    -fx-fill: #ffffff;
+}
+

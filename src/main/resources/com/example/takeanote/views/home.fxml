@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.web.WebView?>
+
+<ScrollPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.takeanote.controller.home.HomeController"
+            fitToWidth="true"
+            hbarPolicy="NEVER"
+            vbarPolicy="AS_NEEDED"
+            pannable="true">
+
+    <styleClass>
+        <String fx:value="home-scroll"/>
+    </styleClass>
+
+    <stylesheets>
+        <URL value="@css/home.css"/>
+    </stylesheets>
+
+    <content>
+        <VBox fx:id="homeRoot"
+              alignment="TOP_CENTER"
+              spacing="10">
+
+            <styleClass>
+                <String fx:value="home-root"/>
+            </styleClass>
+
+            <padding>
+                <Insets top="18" right="24" bottom="24" left="24"/>
+            </padding>
+
+            <VBox spacing="10"
+                  maxWidth="1.7976931348623157E308">
+
+                <styleClass>
+                    <String fx:value="home-shell"/>
+                </styleClass>
+
+                <!-- HERO -->
+                <HBox alignment="CENTER_LEFT" spacing="16">
+                    <styleClass>
+                        <String fx:value="dashboard-hero"/>
+                    </styleClass>
+
+                    <VBox spacing="5">
+                        <Label fx:id="welcomeLabel">
+                            <styleClass>
+                                <String fx:value="dashboard-title"/>
+                            </styleClass>
+                        </Label>
+
+                        <Label text="%home.hero.subtitle">
+                            <styleClass>
+                                <String fx:value="dashboard-subtitle"/>
+                            </styleClass>
+                        </Label>
+                    </VBox>
+
+                    <Region HBox.hgrow="ALWAYS"/>
+
+                    <Label text="%nav.home">
+                        <styleClass>
+                            <String fx:value="dashboard-hero-chip"/>
+                        </styleClass>
+                    </Label>
+                </HBox>
+
+                <!-- GRID PRINCIPAL - 4 COLUMNAS -->
+                <GridPane hgap="10" vgap="10">
+                    <styleClass>
+                        <String fx:value="dashboard-grid"/>
+                    </styleClass>
+
+                    <columnConstraints>
+                        <ColumnConstraints percentWidth="25"/>
+                        <ColumnConstraints percentWidth="25"/>
+                        <ColumnConstraints percentWidth="25"/>
+                        <ColumnConstraints percentWidth="25"/>
+                    </columnConstraints>
+
+                    <rowConstraints>
+                        <RowConstraints vgrow="NEVER"/>
+                        <RowConstraints vgrow="NEVER"/>
+                        <RowConstraints vgrow="NEVER"/>
+                    </rowConstraints>
+
+                    <!-- HORARIO -->
+                    <VBox spacing="14"
+                          GridPane.columnIndex="0"
+                          GridPane.rowIndex="0"
+                          GridPane.columnSpan="3">
+
+                        <styleClass>
+                            <String fx:value="section-card"/>
+                            <String fx:value="schedule-card"/>
+                        </styleClass>
+
+                        <Label text="%home.schedule.title">
+                            <styleClass>
+                                <String fx:value="section-title"/>
+                            </styleClass>
+                        </Label>
+
+                        <ScrollPane fitToWidth="true"
+                                    hbarPolicy="NEVER"
+                                    vbarPolicy="AS_NEEDED"
+                                    pannable="true"
+                                    VBox.vgrow="ALWAYS">
+                            <styleClass>
+                                <String fx:value="schedule-wrap"/>
+                            </styleClass>
+
+                            <content>
+                                <VBox>
+                                    <styleClass>
+                                        <String fx:value="schedule-scroll-content"/>
+                                    </styleClass>
+
+                                    <GridPane fx:id="scheduleGrid">
+                                        <styleClass>
+                                            <String fx:value="schedule-grid"/>
+                                        </styleClass>
+                                    </GridPane>
+                                </VBox>
+                            </content>
+                        </ScrollPane>
+                    </VBox>
+
+                    <!-- RECORDATORIOS DIARIOS -->
+                    <VBox spacing="14"
+                          GridPane.columnIndex="3"
+                          GridPane.rowIndex="0">
+
+                        <styleClass>
+                            <String fx:value="section-card-compact"/>
+                            <String fx:value="daily-reminders-card"/>
+                        </styleClass>
+
+                        <HBox alignment="CENTER_LEFT" spacing="10">
+                            <Label text="%home.reminders.title">
+                                <styleClass>
+                                    <String fx:value="section-title"/>
+                                </styleClass>
+                            </Label>
+
+                            <Label fx:id="todayDateLabel" text="%common.today">
+                                <styleClass>
+                                    <String fx:value="dashboard-date-label"/>
+                                </styleClass>
+                            </Label>
+
+                            <Region HBox.hgrow="ALWAYS"/>
+                        </HBox>
+
+                        <ScrollPane fitToWidth="true"
+                                    hbarPolicy="NEVER"
+                                    vbarPolicy="AS_NEEDED"
+                                    VBox.vgrow="ALWAYS">
+                            <styleClass>
+                                <String fx:value="daily-reminders-scroll"/>
+                            </styleClass>
+
+                            <content>
+                                <VBox fx:id="dailyRemindersList"
+                                      spacing="10"
+                                      maxWidth="1.7976931348623157E308"/>
+                            </content>
+                        </ScrollPane>
+                    </VBox>
+
+                    <!-- MENSAJES -->
+                    <VBox spacing="12"
+                          GridPane.columnIndex="0"
+                          GridPane.rowIndex="1">
+
+                        <styleClass>
+                            <String fx:value="section-card-compact"/>
+                            <String fx:value="messages-card"/>
+                        </styleClass>
+
+                        <HBox alignment="CENTER_LEFT" spacing="10">
+                            <Label text="%home.messages.title">
+                                <styleClass>
+                                    <String fx:value="section-title"/>
+                                </styleClass>
+                            </Label>
+
+                            <Region HBox.hgrow="ALWAYS"/>
+
+                            <Label fx:id="messagesCountBadge" text="0">
+                                <styleClass>
+                                    <String fx:value="notif-badge"/>
+                                </styleClass>
+                            </Label>
+                        </HBox>
+
+                        <Label fx:id="messagesCounterLabel" text="%home.messages.noUnread">
+                            <styleClass>
+                                <String fx:value="message-counter"/>
+                            </styleClass>
+                        </Label>
+
+                        <ScrollPane fitToWidth="true"
+                                    hbarPolicy="NEVER"
+                                    vbarPolicy="AS_NEEDED"
+                                    VBox.vgrow="ALWAYS">
+
+                            <styleClass>
+                                <String fx:value="messages-scroll"/>
+                            </styleClass>
+
+                            <content>
+                                <VBox fx:id="messagesList"
+                                      spacing="10"
+                                      maxWidth="1.7976931348623157E308">
+                                    <styleClass>
+                                        <String fx:value="messages-list"/>
+                                    </styleClass>
+                                </VBox>
+                            </content>
+                        </ScrollPane>
+
+                        <Button text="%home.messages.viewAll"
+                                onAction="#onOpenMessages"
+                                maxWidth="1.7976931348623157E308">
+                            <styleClass>
+                                <String fx:value="secondary-button"/>
+                            </styleClass>
+                        </Button>
+                    </VBox>
+
+                    <!-- ACCESO RÁPIDO -->
+                    <VBox spacing="14"
+                          GridPane.columnIndex="1"
+                          GridPane.rowIndex="1">
+
+                        <styleClass>
+                            <String fx:value="section-card-compact"/>
+                            <String fx:value="quick-access-card"/>
+                        </styleClass>
+
+                        <Label text="%home.quickAccess.title">
+                            <styleClass>
+                                <String fx:value="section-title"/>
+                            </styleClass>
+                        </Label>
+
+                        <ScrollPane fitToWidth="true"
+                                    hbarPolicy="NEVER"
+                                    vbarPolicy="AS_NEEDED"
+                                    VBox.vgrow="ALWAYS">
+                            <styleClass>
+                                <String fx:value="quick-access-scroll"/>
+                            </styleClass>
+
+                            <content>
+                                <FlowPane fx:id="resourcesFlow"
+                                          hgap="12"
+                                          vgap="12"
+                                          prefWrapLength="260"
+                                          maxWidth="1.7976931348623157E308"/>
+                            </content>
+                        </ScrollPane>
+                    </VBox>
+
+                    <!-- BIBLIOTECA DIGITAL -->
+                    <VBox spacing="14"
+                          GridPane.columnIndex="2"
+                          GridPane.rowIndex="1">
+
+                        <styleClass>
+                            <String fx:value="section-card-compact"/>
+                            <String fx:value="library-card"/>
+                        </styleClass>
+
+                        <Label text="%home.library.title">
+                            <styleClass>
+                                <String fx:value="section-title"/>
+                            </styleClass>
+                        </Label>
+
+                        <ScrollPane fitToWidth="true"
+                                    hbarPolicy="NEVER"
+                                    vbarPolicy="AS_NEEDED"
+                                    VBox.vgrow="ALWAYS">
+                            <styleClass>
+                                <String fx:value="library-scroll"/>
+                            </styleClass>
+
+                            <content>
+                                <GridPane fx:id="libraryGrid"
+                                          hgap="10"
+                                          vgap="10">
+                                    <styleClass>
+                                        <String fx:value="library-grid"/>
+                                    </styleClass>
+
+                                    <columnConstraints>
+                                        <ColumnConstraints percentWidth="50"/>
+                                        <ColumnConstraints percentWidth="50"/>
+                                    </columnConstraints>
+                                </GridPane>
+                            </content>
+                        </ScrollPane>
+                    </VBox>
+
+                    <!-- RESUMEN SEMANAL -->
+                    <VBox spacing="14"
+                          GridPane.columnIndex="3"
+                          GridPane.rowIndex="1"
+                          GridPane.rowSpan="2">
+
+                        <styleClass>
+                            <String fx:value="section-card-compact"/>
+                            <String fx:value="summary-card"/>
+                        </styleClass>
+
+                        <HBox alignment="CENTER_LEFT" spacing="10">
+                            <Label text="%home.summary.title">
+                                <styleClass>
+                                    <String fx:value="section-title"/>
+                                </styleClass>
+                            </Label>
+
+                            <Pane HBox.hgrow="ALWAYS"/>
+                        </HBox>
+
+                        <!-- LISTA REAL DE LA SEMANA -->
+                        <VBox spacing="8"
+                              VBox.vgrow="ALWAYS">
+                            <styleClass>
+                                <String fx:value="next-deliveries-box"/>
+                            </styleClass>
+
+                            <Label text="%home.summary.thisWeek">
+                                <styleClass>
+                                    <String fx:value="progress-title"/>
+                                </styleClass>
+                            </Label>
+
+                            <ScrollPane fitToWidth="true"
+                                        hbarPolicy="NEVER"
+                                        vbarPolicy="AS_NEEDED"
+                                        VBox.vgrow="ALWAYS">
+                                <styleClass>
+                                    <String fx:value="weekly-summary-scroll"/>
+                                </styleClass>
+
+                                <content>
+                                    <VBox fx:id="weeklySummaryList"
+                                          spacing="6"
+                                          maxWidth="1.7976931348623157E308"/>
+                                </content>
+                            </ScrollPane>
+                        </VBox>
+
+                        <!-- KPIs SEMANALES -->
+                        <HBox spacing="10">
+                            <VBox spacing="4" HBox.hgrow="ALWAYS">
+                                <styleClass>
+                                    <String fx:value="summary-kpi"/>
+                                </styleClass>
+
+                                <Label text="%home.summary.tasks">
+                                    <styleClass>
+                                        <String fx:value="kpi-label"/>
+                                    </styleClass>
+                                </Label>
+
+                                <Label fx:id="tasksCountLabel" text="0">
+                                    <styleClass>
+                                        <String fx:value="kpi-value"/>
+                                    </styleClass>
+                                </Label>
+                            </VBox>
+
+                            <VBox spacing="4" HBox.hgrow="ALWAYS">
+                                <styleClass>
+                                    <String fx:value="summary-kpi"/>
+                                </styleClass>
+
+                                <Label text="%home.summary.events">
+                                    <styleClass>
+                                        <String fx:value="kpi-label"/>
+                                    </styleClass>
+                                </Label>
+
+                                <Label fx:id="deliveriesCountLabel" text="0">
+                                    <styleClass>
+                                        <String fx:value="kpi-value"/>
+                                    </styleClass>
+                                </Label>
+                            </VBox>
+
+                            <VBox spacing="4" HBox.hgrow="ALWAYS">
+                                <styleClass>
+                                    <String fx:value="summary-kpi"/>
+                                </styleClass>
+
+                                <Label text="%home.summary.total">
+                                    <styleClass>
+                                        <String fx:value="kpi-label"/>
+                                    </styleClass>
+                                </Label>
+
+                                <Label fx:id="subjectsCountLabel" text="0">
+                                    <styleClass>
+                                        <String fx:value="kpi-value"/>
+                                    </styleClass>
+                                </Label>
+                            </VBox>
+                        </HBox>
+
+                        <!-- BOTONES -->
+                        <VBox spacing="8">
+
+                            <Button text="%home.task.createTitle"
+                                    onAction="#onCreateTask"
+                                    maxWidth="1.7976931348623157E308">
+                                <styleClass>
+                                    <String fx:value="secondary-button"/>
+                                </styleClass>
+                            </Button>
+
+                            <Button text="%home.event.createTitle"
+                                    onAction="#onCreateEvent"
+                                    maxWidth="1.7976931348623157E308">
+                                <styleClass>
+                                    <String fx:value="primary-button"/>
+                                </styleClass>
+                            </Button>
+                        </VBox>
+                    </VBox>
+
+                    <!-- MODO CONCENTRACIÓN -->
+                    <VBox spacing="10"
+                          GridPane.columnIndex="0"
+                          GridPane.rowIndex="2"
+                          GridPane.columnSpan="3">
+
+                        <styleClass>
+                            <String fx:value="section-card-compact"/>
+                            <String fx:value="spotify-card"/>
+                        </styleClass>
+
+                        <HBox alignment="CENTER_LEFT" spacing="14">
+                            <VBox spacing="4">
+                                <Label text="%home.focus.title">
+                                    <styleClass>
+                                        <String fx:value="section-title"/>
+                                    </styleClass>
+                                </Label>
+
+                                <Label text="%home.focus.subtitle"
+                                       wrapText="true">
+                                    <styleClass>
+                                        <String fx:value="dashboard-card-subtitle"/>
+                                    </styleClass>
+                                </Label>
+                            </VBox>
+
+                            <Region HBox.hgrow="ALWAYS"/>
+
+                            <WebView fx:id="spotifyWebView"
+                                     prefHeight="74"
+                                     minHeight="74"
+                                     maxHeight="74"
+                                     prefWidth="520"
+                                     minWidth="520"
+                                     VBox.vgrow="NEVER">
+                                <styleClass>
+                                    <String fx:value="spotify-webview"/>
+                                </styleClass>
+                            </WebView>
+                        </HBox>
+                    </VBox>
+
+                </GridPane>
+            </VBox>
+        </VBox>
+    </content>
+</ScrollPane>

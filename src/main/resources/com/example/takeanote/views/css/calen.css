@@ -1,0 +1,1364 @@
+/* =========================================================
+   CALENDARIO / AGENDA - CSS LIMPIO Y CORREGIDO
+   Compatible con:
+   - Classic Pastel
+   - Soft Academic
+   - Night Study
+   ========================================================= */
+
+
+/* =========================================================
+   01. BASE
+   ========================================================= */
+
+.calendar-root {
+    -fx-background-color: transparent;
+    -fx-font-family: "Segoe UI";
+}
+
+
+/* =========================================================
+   02. CABECERA
+   ========================================================= */
+
+.calendar-header {
+    -fx-background-color: rgba(255,253,248,0.88);
+    -fx-background-radius: 18;
+
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 18;
+
+    -fx-padding: 20 24 20 24;
+
+    -fx-min-height: 86;
+    -fx-pref-height: 86;
+    -fx-max-height: 86;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.13), 14, 0.14, 0, 4);
+}
+
+.calendar-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.calendar-nav-btn,
+.calendar-today-btn,
+.calendar-view-toggle-btn {
+    -fx-min-height: 36;
+    -fx-pref-height: 36;
+
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.calendar-nav-btn {
+    -fx-min-width: 42;
+    -fx-pref-width: 42;
+
+    -fx-background-color: rgba(255,255,255,0.72);
+    -fx-border-color: rgba(210,205,220,0.64);
+    -fx-text-fill: #2d4274;
+}
+
+.calendar-today-btn {
+    -fx-padding: 0 16 0 16;
+    -fx-background-color: rgba(255,255,255,0.72);
+    -fx-border-color: rgba(210,205,220,0.64);
+    -fx-text-fill: #2d4274;
+}
+
+.calendar-view-toggle-btn {
+    -fx-padding: 0 18 0 18;
+    -fx-background-color: rgba(186,210,248,0.82);
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-text-fill: #1d2a57;
+}
+
+.calendar-nav-btn:hover,
+.calendar-today-btn:hover,
+.calendar-view-toggle-btn:hover {
+    -fx-background-color: rgba(255,255,255,0.92);
+}
+
+
+/* =========================================================
+   03. VISTA MENSUAL
+   ========================================================= */
+
+.calendar-month-view {
+    -fx-background-color: rgba(255,253,248,0.78);
+    -fx-background-radius: 18;
+
+    -fx-border-color: rgba(255,255,255,0.88);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 18;
+
+    -fx-padding: 20 16 16 16;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.12), 14, 0.14, 0, 4);
+}
+
+.calendar-week-header {
+    -fx-background-color: transparent;
+}
+
+.calendar-weekday {
+    -fx-font-size: 12px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #5f6b8b;
+}
+
+.calendar-grid {
+    -fx-hgap: 8;
+    -fx-vgap: 8;
+}
+
+.calendar-cell {
+    -fx-background-color: rgba(255,255,255,0.70);
+    -fx-background-radius: 14;
+
+    -fx-border-color: rgba(210,205,220,0.58);
+    -fx-border-width: 1;
+    -fx-border-radius: 14;
+
+    -fx-padding: 10;
+
+    -fx-cursor: hand;
+}
+
+.calendar-cell:hover {
+    -fx-background-color: rgba(255,255,255,0.92);
+    -fx-border-color: rgba(109,102,163,0.34);
+}
+
+.calendar-cell-empty {
+    -fx-background-color: rgba(255,255,255,0.26);
+    -fx-border-color: rgba(255,255,255,0.32);
+    -fx-cursor: default;
+}
+
+.calendar-cell-today {
+    -fx-border-color: #6fc7ff;
+    -fx-border-width: 1.5;
+}
+
+.calendar-day-number {
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.calendar-day-today {
+    -fx-background-color: rgba(186,210,248,0.92);
+    -fx-background-radius: 999;
+
+    -fx-padding: 4 8 4 8;
+
+    -fx-text-fill: #1d2a57;
+}
+
+.calendar-event {
+    -fx-background-color: rgba(238,232,255,0.92);
+    -fx-background-radius: 9;
+
+    -fx-border-color: #cec4f4;
+    -fx-border-width: 1;
+    -fx-border-radius: 9;
+
+    -fx-padding: 5 7 5 7;
+
+    -fx-font-size: 10.5px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #5f56b3;
+}
+
+.calendar-more-events-label {
+    -fx-font-size: 10.5px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #5f6b8b;
+}
+
+
+/* =========================================================
+   04. VISTA AGENDA
+   ========================================================= */
+
+.calendar-agenda-scroll,
+.calendar-agenda-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+}
+
+.calendar-agenda-list {
+    -fx-padding: 22;
+    -fx-spacing: 14;
+}
+
+.calendar-agenda-day-block {
+    -fx-background-color: rgba(255,253,248,0.78);
+    -fx-background-radius: 18;
+
+    -fx-border-color: rgba(255,255,255,0.86);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 18;
+
+    -fx-padding: 16;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.10), 12, 0.12, 0, 3);
+}
+
+.calendar-agenda-day-number {
+    -fx-min-width: 42;
+    -fx-pref-width: 42;
+    -fx-max-width: 42;
+
+    -fx-min-height: 42;
+    -fx-pref-height: 42;
+    -fx-max-height: 42;
+
+    -fx-alignment: center;
+
+    -fx-background-color: rgba(186,210,248,0.82);
+    -fx-background-radius: 999;
+
+    -fx-border-color: rgba(255,255,255,0.92);
+    -fx-border-width: 1;
+    -fx-border-radius: 999;
+
+    -fx-font-size: 16px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.calendar-agenda-day-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.calendar-agenda-events-box {
+    -fx-spacing: 8;
+}
+
+.calendar-agenda-event-item {
+    -fx-background-color: rgba(255,255,255,0.76);
+    -fx-background-radius: 14;
+
+    -fx-border-color: rgba(210,205,220,0.62);
+    -fx-border-width: 1;
+    -fx-border-radius: 14;
+
+    -fx-padding: 12 14 12 14;
+
+    -fx-cursor: hand;
+}
+
+.calendar-agenda-event-item:hover {
+    -fx-background-color: rgba(255,255,255,0.92);
+    -fx-border-color: rgba(109,102,163,0.34);
+}
+
+.calendar-agenda-event-time {
+    -fx-min-width: 58;
+    -fx-pref-width: 58;
+    -fx-max-width: 58;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #5f56b3;
+}
+
+.calendar-agenda-event-title {
+    -fx-font-size: 13.5px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.calendar-agenda-event-description {
+    -fx-font-size: 12px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #5f6b8b;
+}
+
+
+/* =========================================================
+   05. BOTÓN DE TRES PUNTOS AGENDA
+   ========================================================= */
+
+.calendar-agenda-menu-btn {
+    -fx-min-width: 34;
+    -fx-pref-width: 34;
+    -fx-max-width: 34;
+
+    -fx-min-height: 34;
+    -fx-pref-height: 34;
+    -fx-max-height: 34;
+
+    -fx-background-color: transparent;
+    -fx-background-radius: 10;
+
+    -fx-border-color: transparent;
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+
+    -fx-text-fill: #2477c8;
+    -fx-font-size: 22px;
+    -fx-font-weight: 900;
+
+    -fx-padding: 0;
+    -fx-cursor: hand;
+    -fx-alignment: center;
+}
+
+.calendar-agenda-menu-btn:hover,
+.calendar-agenda-menu-btn:focused {
+    -fx-background-color: rgba(223,244,255,0.78);
+    -fx-border-color: #bde6f7;
+}
+
+
+/* =========================================================
+   06. AGENDA VACÍA
+   ========================================================= */
+
+.calendar-agenda-empty-card {
+    -fx-background-color: rgba(255,253,248,0.78);
+    -fx-background-radius: 18;
+
+    -fx-border-color: rgba(255,255,255,0.86);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 18;
+
+    -fx-padding: 36;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.10), 12, 0.12, 0, 3);
+}
+
+.calendar-agenda-empty-icon {
+    -fx-font-size: 42px;
+}
+
+.calendar-agenda-empty-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.calendar-agenda-empty-subtitle {
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #5f6b8b;
+    -fx-text-alignment: center;
+}
+
+.calendar-agenda-empty-button {
+    -fx-min-height: 38;
+    -fx-pref-height: 38;
+
+    -fx-background-color: rgba(186,210,248,0.82);
+    -fx-background-radius: 10;
+
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+
+    -fx-padding: 0 18 0 18;
+
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+
+    -fx-cursor: hand;
+}
+
+
+/* =========================================================
+   07. MODAL NUEVO / EDITAR EVENTO
+   ========================================================= */
+
+.custom-modal-root {
+    -fx-background-color: rgba(255,253,248,0.96);
+    -fx-background-radius: 22;
+
+    -fx-border-color: rgba(255,255,255,0.88);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 22;
+
+    -fx-padding: 24;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.18), 22, 0.18, 0, 6);
+    -fx-font-family: "Segoe UI";
+}
+
+.custom-modal-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.custom-modal-subtitle {
+    -fx-font-size: 13.5px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #5f6b8b;
+}
+
+.custom-modal-label {
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.custom-modal-field {
+    -fx-background-color: rgba(255,255,255,0.86);
+    -fx-background-radius: 11;
+
+    -fx-border-color: rgba(210,205,220,0.70);
+    -fx-border-width: 1.1;
+    -fx-border-radius: 11;
+
+    -fx-padding: 8 12 8 12;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #1d2a57;
+    -fx-prompt-text-fill: #9aa3b8;
+
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.custom-modal-field:focused {
+    -fx-background-color: rgba(255,255,255,0.96);
+    -fx-border-color: #6fc7ff;
+    -fx-effect: dropshadow(gaussian, rgba(111,199,255,0.22), 10, 0.16, 0, 0);
+}
+
+.custom-modal-combo {
+    -fx-background-color: rgba(255,255,255,0.86);
+    -fx-background-radius: 11;
+
+    -fx-border-color: rgba(210,205,220,0.70);
+    -fx-border-width: 1.1;
+    -fx-border-radius: 11;
+}
+
+.custom-modal-combo > .list-cell {
+    -fx-text-fill: #1d2a57;
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+}
+
+.custom-modal-combo > .arrow-button > .arrow {
+    -fx-background-color: #5f56b3;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: rgba(255,253,248,0.98);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(210,205,220,0.70);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+}
+
+.combo-box-popup .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #1d2a57;
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+    -fx-padding: 8 12 8 12;
+}
+
+.combo-box-popup .list-cell:hover,
+.combo-box-popup .list-cell:filled:selected,
+.combo-box-popup .list-cell:filled:selected:hover {
+    -fx-background-color: rgba(238,232,255,0.92);
+    -fx-text-fill: #1d2a57;
+}
+
+.custom-modal-area {
+    -fx-min-height: 105;
+    -fx-pref-height: 105;
+
+    -fx-background-color: rgba(255,255,255,0.86);
+    -fx-background-radius: 11;
+
+    -fx-border-color: rgba(210,205,220,0.70);
+    -fx-border-width: 1.1;
+    -fx-border-radius: 11;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #1d2a57;
+    -fx-prompt-text-fill: #9aa3b8;
+}
+
+.custom-modal-area .content {
+    -fx-background-color: transparent;
+    -fx-background-radius: 11;
+}
+
+.custom-modal-primary-button,
+.custom-modal-secondary-button {
+    -fx-min-height: 38;
+    -fx-pref-height: 38;
+
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+
+    -fx-padding: 0 18 0 18;
+
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.custom-modal-primary-button {
+    -fx-background-color: rgba(186,210,248,0.92);
+    -fx-border-color: rgba(255,255,255,0.88);
+    -fx-text-fill: #1d2a57;
+}
+
+.custom-modal-primary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.92);
+    -fx-border-color: #6fc7ff;
+}
+
+.custom-modal-primary-button:disabled {
+    -fx-opacity: 0.45;
+    -fx-cursor: default;
+}
+
+.custom-modal-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.62);
+    -fx-border-color: rgba(210,205,220,0.64);
+    -fx-text-fill: #2f3b59;
+}
+
+.custom-modal-secondary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.88);
+    -fx-border-color: rgba(109,102,163,0.34);
+}
+
+
+/* =========================================================
+   08. CONTEXT MENU / DESPLEGABLES
+   Importante: se estiliza también .context-menu nativo
+   ========================================================= */
+
+.context-menu,
+.calendar-context-menu {
+    -fx-background-color: rgba(255,253,248,0.98);
+    -fx-background-radius: 14;
+
+    -fx-border-color: rgba(210,205,220,0.78);
+    -fx-border-width: 1;
+    -fx-border-radius: 14;
+
+    -fx-padding: 6;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.18), 16, 0.16, 0, 4);
+}
+
+.context-menu .menu-item,
+.calendar-context-menu .menu-item {
+    -fx-background-color: transparent;
+    -fx-background-radius: 10;
+    -fx-padding: 9 16 9 16;
+}
+
+.context-menu .menu-item:focused,
+.context-menu .menu-item:hover,
+.calendar-context-menu .menu-item:focused,
+.calendar-context-menu .menu-item:hover {
+    -fx-background-color: rgba(223,244,255,0.78);
+}
+
+.context-menu .menu-item .label,
+.calendar-context-menu .menu-item .label {
+    -fx-font-size: 13px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #1d2a57;
+}
+
+.context-menu .menu-item:focused .label,
+.context-menu .menu-item:hover .label,
+.calendar-context-menu .menu-item:focused .label,
+.calendar-context-menu .menu-item:hover .label {
+    -fx-text-fill: #2477c8;
+}
+
+.context-menu .menu > .right-container > .arrow,
+.calendar-context-menu .menu > .right-container > .arrow {
+    -fx-background-color: #2477c8;
+}
+
+.context-menu .separator:horizontal .line,
+.calendar-context-menu .separator:horizontal .line {
+    -fx-border-color: rgba(210,205,220,0.62);
+    -fx-border-width: 1 0 0 0;
+}
+
+
+/* =========================================================
+   09. ALERT / CONFIRMACIÓN
+   ========================================================= */
+
+.calendar-alert-dialog {
+    -fx-background-color: rgba(255,253,248,0.98);
+    -fx-background-radius: 20;
+
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 20;
+}
+
+.calendar-alert-dialog:header .header-panel {
+    -fx-background-color: transparent;
+    -fx-padding: 22 22 10 22;
+}
+
+.calendar-alert-dialog:header .header-panel .label {
+    -fx-font-size: 22px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.calendar-alert-dialog .content.label {
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #475569;
+    -fx-padding: 6 22 4 22;
+}
+
+.calendar-alert-dialog > *.button-bar > *.container {
+    -fx-padding: 14 22 22 22;
+    -fx-spacing: 10;
+}
+
+.calendar-alert-dialog .button {
+    -fx-min-height: 40;
+    -fx-pref-height: 40;
+
+    -fx-background-color: rgba(255,255,255,0.78);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(210,205,220,0.64);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #2d4274;
+
+    -fx-cursor: hand;
+}
+
+.calendar-alert-dialog .button:default {
+    -fx-background-color: rgba(186,210,248,0.82);
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-text-fill: #1d2a57;
+}
+
+
+/* =========================================================
+   10. NIGHT STUDY
+   ========================================================= */
+
+.theme-night-study .calendar-header,
+.theme-night-study .calendar-month-view,
+.theme-night-study .calendar-agenda-day-block,
+.theme-night-study .calendar-agenda-empty-card {
+    -fx-background-color: rgba(10,18,38,0.72);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.32), 24, 0.18, 0, 6);
+}
+
+.theme-night-study .calendar-title,
+.theme-night-study .calendar-day-number,
+.theme-night-study .calendar-agenda-day-title,
+.theme-night-study .calendar-agenda-event-title,
+.theme-night-study .calendar-agenda-empty-title {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .calendar-weekday,
+.theme-night-study .calendar-agenda-event-description,
+.theme-night-study .calendar-agenda-empty-subtitle,
+.theme-night-study .calendar-more-events-label {
+    -fx-text-fill: #b9c4e8;
+}
+
+.theme-night-study .calendar-cell,
+.theme-night-study .calendar-agenda-event-item {
+    -fx-background-color: rgba(255,255,255,0.06);
+    -fx-border-color: rgba(190,205,255,0.14);
+}
+
+.theme-night-study .calendar-cell:hover,
+.theme-night-study .calendar-agenda-event-item:hover {
+    -fx-background-color: rgba(255,255,255,0.09);
+    -fx-border-color: rgba(142,167,255,0.40);
+}
+
+.theme-night-study .calendar-cell-empty {
+    -fx-background-color: rgba(255,255,255,0.03);
+    -fx-border-color: rgba(190,205,255,0.08);
+}
+
+.theme-night-study .calendar-event {
+    -fx-background-color: rgba(124,109,255,0.24);
+    -fx-border-color: rgba(142,167,255,0.40);
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study .calendar-nav-btn,
+.theme-night-study .calendar-today-btn,
+.theme-night-study .calendar-view-toggle-btn,
+.theme-night-study .calendar-agenda-empty-button {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.14);
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study .calendar-agenda-day-number {
+    -fx-background-color: rgba(124,109,255,0.24);
+    -fx-border-color: #8ea7ff;
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .calendar-agenda-event-time {
+    -fx-text-fill: #8ea7ff;
+}
+
+.theme-night-study .calendar-agenda-menu-btn {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .calendar-agenda-menu-btn:hover,
+.theme-night-study .calendar-agenda-menu-btn:focused {
+    -fx-background-color: rgba(124,109,255,0.18);
+    -fx-border-color: rgba(142,167,255,0.40);
+}
+
+
+/* Modal Night Study */
+
+.theme-night-study .custom-modal-root {
+    -fx-background-color: rgba(10,18,38,0.96);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.36), 24, 0.18, 0, 6);
+}
+
+.theme-night-study .custom-modal-title,
+.theme-night-study .custom-modal-label {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .custom-modal-subtitle {
+    -fx-text-fill: #b9c4e8;
+}
+
+.theme-night-study .custom-modal-field,
+.theme-night-study .custom-modal-combo,
+.theme-night-study .custom-modal-area {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.14);
+    -fx-text-fill: #f7f2ff;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+.theme-night-study .custom-modal-field:focused {
+    -fx-border-color: #8ea7ff;
+    -fx-effect: dropshadow(gaussian, rgba(124,109,255,0.24), 10, 0.16, 0, 0);
+}
+
+.theme-night-study .custom-modal-combo > .list-cell {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .custom-modal-combo > .arrow-button > .arrow {
+    -fx-background-color: #dfe7ff;
+}
+
+.theme-night-study .combo-box-popup .list-view {
+    -fx-background-color: #101a33;
+    -fx-border-color: rgba(190,205,255,0.18);
+}
+
+.theme-night-study .combo-box-popup .list-cell {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .combo-box-popup .list-cell:hover,
+.theme-night-study .combo-box-popup .list-cell:filled:selected,
+.theme-night-study .combo-box-popup .list-cell:filled:selected:hover {
+    -fx-background-color: rgba(124,109,255,0.24);
+    -fx-text-fill: #ffffff;
+}
+
+.theme-night-study .custom-modal-primary-button {
+    -fx-background-color: rgba(124,109,255,0.24);
+    -fx-border-color: #8ea7ff;
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study .custom-modal-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.14);
+    -fx-text-fill: #e5edff;
+}
+
+
+/* Context Menu Night Study */
+
+.theme-night-study .context-menu,
+.theme-night-study .calendar-context-menu {
+    -fx-background-color: rgba(10,18,38,0.98);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.34), 18, 0.18, 0, 5);
+}
+
+.theme-night-study .context-menu .menu-item,
+.theme-night-study .calendar-context-menu .menu-item {
+    -fx-background-color: transparent;
+}
+
+.theme-night-study .context-menu .menu-item:focused,
+.theme-night-study .context-menu .menu-item:hover,
+.theme-night-study .calendar-context-menu .menu-item:focused,
+.theme-night-study .calendar-context-menu .menu-item:hover {
+    -fx-background-color: rgba(124,109,255,0.24);
+}
+
+.theme-night-study .context-menu .menu-item .label,
+.theme-night-study .calendar-context-menu .menu-item .label {
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study .context-menu .menu-item:focused .label,
+.theme-night-study .context-menu .menu-item:hover .label,
+.theme-night-study .calendar-context-menu .menu-item:focused .label,
+.theme-night-study .calendar-context-menu .menu-item:hover .label {
+    -fx-text-fill: #ffffff;
+}
+
+.theme-night-study .context-menu .menu > .right-container > .arrow,
+.theme-night-study .calendar-context-menu .menu > .right-container > .arrow {
+    -fx-background-color: #8ea7ff;
+}
+
+.theme-night-study .context-menu .separator:horizontal .line,
+.theme-night-study .calendar-context-menu .separator:horizontal .line {
+    -fx-border-color: rgba(190,205,255,0.18);
+}
+
+
+/* Alert Night Study */
+
+.theme-night-study .calendar-alert-dialog {
+    -fx-background-color: rgba(10,18,38,0.98);
+    -fx-border-color: rgba(190,205,255,0.18);
+}
+
+.theme-night-study .calendar-alert-dialog:header .header-panel .label {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .calendar-alert-dialog .content.label {
+    -fx-text-fill: #b9c4e8;
+}
+
+.theme-night-study .calendar-alert-dialog .button {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.14);
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study .calendar-alert-dialog .button:default {
+    -fx-background-color: rgba(124,109,255,0.24);
+    -fx-border-color: #8ea7ff;
+    -fx-text-fill: #f7f2ff;
+}
+
+/* =========================================================
+   FIX MODAL CALENDARIO - FORZADO
+   ========================================================= */
+
+.custom-modal-root {
+    -fx-background-color: rgba(255,253,248,0.98);
+    -fx-background-radius: 22;
+
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 22;
+
+    -fx-padding: 24;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.20), 24, 0.18, 0, 8);
+    -fx-font-family: "Segoe UI";
+}
+
+.custom-modal-title {
+    -fx-font-size: 26px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.custom-modal-subtitle {
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #5f6b8b;
+}
+
+.custom-modal-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.custom-modal-field,
+.custom-modal-combo,
+.custom-modal-area {
+    -fx-background-color: rgba(255,255,255,0.92);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(210,205,220,0.78);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 12;
+
+    -fx-padding: 9 12 9 12;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #1d2a57;
+    -fx-prompt-text-fill: #9aa3b8;
+
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.custom-modal-field:focused,
+.custom-modal-combo:focused,
+.custom-modal-area:focused {
+    -fx-border-color: #6fc7ff;
+    -fx-effect: dropshadow(gaussian, rgba(111,199,255,0.24), 10, 0.16, 0, 0);
+}
+
+.custom-modal-area .content {
+    -fx-background-color: transparent;
+    -fx-background-radius: 12;
+}
+
+.custom-modal-combo > .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #1d2a57;
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+}
+
+.custom-modal-combo > .arrow-button > .arrow {
+    -fx-background-color: #5f56b3;
+}
+
+.custom-modal-primary-button,
+.custom-modal-secondary-button {
+    -fx-min-height: 40;
+    -fx-pref-height: 40;
+
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+
+    -fx-padding: 0 20 0 20;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.custom-modal-primary-button {
+    -fx-background-color: rgba(186,210,248,0.92);
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-text-fill: #1d2a57;
+}
+
+.custom-modal-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.78);
+    -fx-border-color: rgba(210,205,220,0.70);
+    -fx-text-fill: #2d4274;
+}
+
+.custom-modal-primary-button:hover,
+.custom-modal-secondary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.96);
+    -fx-border-color: #6fc7ff;
+}
+
+/* Night Study */
+.theme-night-study.custom-modal-root,
+.theme-night-study .custom-modal-root {
+    -fx-background-color: rgba(10,18,38,0.98);
+    -fx-border-color: rgba(190,205,255,0.18);
+}
+
+.theme-night-study .custom-modal-title,
+.theme-night-study .custom-modal-label {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .custom-modal-subtitle {
+    -fx-text-fill: #b9c4e8;
+}
+
+.theme-night-study .custom-modal-field,
+.theme-night-study .custom-modal-combo,
+.theme-night-study .custom-modal-area {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.16);
+    -fx-text-fill: #f7f2ff;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+.theme-night-study .custom-modal-combo > .list-cell {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .custom-modal-primary-button {
+    -fx-background-color: rgba(124,109,255,0.26);
+    -fx-border-color: #8ea7ff;
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .custom-modal-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.16);
+    -fx-text-fill: #e5edff;
+}
+
+/* =========================================================
+   FORMULARIO NUEVO EVENTO - DIALOG
+   ========================================================= */
+
+.calendar-event-dialog {
+    -fx-background-color: rgba(255,253,248,0.98);
+    -fx-background-radius: 22;
+
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 22;
+
+    -fx-padding: 22;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.18), 22, 0.18, 0, 6);
+    -fx-font-family: "Segoe UI";
+}
+
+.calendar-event-dialog > .content {
+    -fx-padding: 12 0 10 0;
+}
+
+.calendar-event-dialog .header-panel {
+    -fx-background-color: transparent;
+    -fx-padding: 0 0 10 0;
+}
+
+.calendar-event-dialog .header-panel .label {
+    -fx-font-size: 22px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.calendar-event-dialog .content.label {
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #5f6b8b;
+}
+
+.calendar-event-dialog .label {
+    -fx-font-size: 13px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #1d2a57;
+}
+
+.calendar-event-dialog .text-field,
+.calendar-event-dialog .combo-box,
+.calendar-event-dialog .text-area {
+    -fx-background-color: rgba(255,255,255,0.92);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(210,205,220,0.78);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 12;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #1d2a57;
+    -fx-prompt-text-fill: #9aa3b8;
+
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.calendar-event-dialog .text-field {
+    -fx-padding: 8 12 8 12;
+}
+
+.calendar-event-dialog .text-field:focused,
+.calendar-event-dialog .combo-box:focused,
+.calendar-event-dialog .text-area:focused {
+    -fx-border-color: #6fc7ff;
+    -fx-effect: dropshadow(gaussian, rgba(111,199,255,0.24), 10, 0.16, 0, 0);
+}
+
+.calendar-event-dialog .text-area {
+    -fx-min-height: 105;
+    -fx-pref-height: 105;
+}
+
+.calendar-event-dialog .text-area .content {
+    -fx-background-color: transparent;
+    -fx-background-radius: 12;
+}
+
+.calendar-event-dialog .button-bar {
+    -fx-padding: 14 0 0 0;
+}
+
+.calendar-event-dialog .button {
+    -fx-min-height: 38;
+    -fx-pref-height: 38;
+
+    -fx-background-radius: 11;
+    -fx-border-radius: 11;
+    -fx-border-width: 1;
+
+    -fx-padding: 0 18 0 18;
+
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.calendar-event-dialog .button:default {
+    -fx-background-color: rgba(186,210,248,0.92);
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-text-fill: #1d2a57;
+}
+
+.calendar-event-dialog .button:cancel {
+    -fx-background-color: rgba(255,255,255,0.78);
+    -fx-border-color: rgba(210,205,220,0.70);
+    -fx-text-fill: #2d4274;
+}
+
+/* =========================================================
+   ALERTAS CALENDARIO - CONFIRMACIÓN / ELIMINAR
+   ========================================================= */
+
+.calendar-alert-dialog {
+    -fx-background-color: rgba(255,253,248,0.98);
+    -fx-background-radius: 18;
+
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 18;
+
+    -fx-padding: 0;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.20), 20, 0.18, 0, 6);
+    -fx-font-family: "Segoe UI";
+}
+
+.calendar-alert-dialog > .content {
+    -fx-padding: 8 24 8 24;
+}
+
+.calendar-alert-dialog:header .header-panel {
+    -fx-background-color: transparent;
+    -fx-padding: 24 24 10 24;
+}
+
+.calendar-alert-dialog:header .header-panel .label {
+    -fx-font-size: 18px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.calendar-alert-dialog .content.label {
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #5f6b8b;
+    -fx-padding: 4 24 8 24;
+}
+
+.calendar-alert-dialog > *.button-bar > *.container {
+    -fx-padding: 14 24 22 24;
+    -fx-spacing: 10;
+}
+
+.calendar-alert-dialog .button {
+    -fx-min-height: 38;
+    -fx-pref-height: 38;
+
+    -fx-background-radius: 11;
+    -fx-border-radius: 11;
+    -fx-border-width: 1;
+
+    -fx-padding: 0 18 0 18;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.calendar-alert-cancel-button {
+    -fx-background-color: rgba(255,255,255,0.86);
+    -fx-border-color: rgba(210,205,220,0.75);
+    -fx-text-fill: #2d4274;
+}
+
+.calendar-alert-cancel-button:hover {
+    -fx-background-color: rgba(255,255,255,0.98);
+    -fx-border-color: #6fc7ff;
+}
+
+.calendar-alert-danger-button {
+    -fx-background-color: rgba(255,226,226,0.96);
+    -fx-border-color: rgba(239,68,68,0.35);
+    -fx-text-fill: #b91c1c;
+}
+
+.calendar-alert-danger-button:hover {
+    -fx-background-color: rgba(254,202,202,0.98);
+    -fx-border-color: rgba(220,38,38,0.55);
+}
+
+/* =========================================================
+   MODAL CALENDARIO - TEMA OSCURO
+   ========================================================= */
+
+.theme-night-study.custom-modal-root {
+    -fx-background-color: rgba(15, 23, 42, 0.98);
+    -fx-background-radius: 22;
+
+    -fx-border-color: rgba(148, 163, 184, 0.28);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 22;
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.42), 24, 0.20, 0, 8);
+}
+
+.theme-night-study.custom-modal-root .custom-modal-title,
+.theme-night-study.custom-modal-root .custom-modal-label {
+    -fx-text-fill: #f8fafc;
+}
+
+.theme-night-study.custom-modal-root .custom-modal-subtitle {
+    -fx-text-fill: #cbd5e1;
+}
+
+.theme-night-study.custom-modal-root .custom-modal-field,
+.theme-night-study.custom-modal-root .custom-modal-combo,
+.theme-night-study.custom-modal-root .custom-modal-area {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(148, 163, 184, 0.26);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 12;
+
+    -fx-text-fill: #f8fafc;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+.theme-night-study.custom-modal-root .custom-modal-field:focused,
+.theme-night-study.custom-modal-root .custom-modal-combo:focused,
+.theme-night-study.custom-modal-root .custom-modal-area:focused {
+    -fx-border-color: #8ea7ff;
+    -fx-effect: dropshadow(gaussian, rgba(142,167,255,0.26), 10, 0.16, 0, 0);
+}
+
+.theme-night-study.custom-modal-root .custom-modal-area .content {
+    -fx-background-color: transparent;
+    -fx-background-radius: 12;
+}
+
+.theme-night-study.custom-modal-root .custom-modal-combo > .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f8fafc;
+}
+
+.theme-night-study.custom-modal-root .custom-modal-combo > .arrow-button > .arrow {
+    -fx-background-color: #cbd5e1;
+}
+
+.theme-night-study.custom-modal-root .custom-modal-primary-button {
+    -fx-background-color: rgba(142,167,255,0.28);
+    -fx-border-color: rgba(142,167,255,0.55);
+    -fx-text-fill: #f8fafc;
+}
+
+.theme-night-study.custom-modal-root .custom-modal-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(148, 163, 184, 0.26);
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study.custom-modal-root .custom-modal-primary-button:hover,
+.theme-night-study.custom-modal-root .custom-modal-secondary-button:hover {
+    -fx-background-color: rgba(142,167,255,0.20);
+    -fx-border-color: #8ea7ff;
+}
+
+/* =========================================================
+   ALERTAS CALENDARIO - TEMA OSCURO
+   ========================================================= */
+
+.theme-night-study.calendar-alert-dialog {
+    -fx-background-color: rgba(15, 23, 42, 0.98);
+    -fx-background-radius: 18;
+
+    -fx-border-color: rgba(148, 163, 184, 0.28);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 18;
+}
+
+.theme-night-study.calendar-alert-dialog:header .header-panel {
+    -fx-background-color: transparent;
+}
+
+.theme-night-study.calendar-alert-dialog:header .header-panel .label {
+    -fx-text-fill: #f8fafc;
+}
+
+.theme-night-study.calendar-alert-dialog .content.label {
+    -fx-text-fill: #cbd5e1;
+}
+
+.theme-night-study.calendar-alert-dialog .button {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(148, 163, 184, 0.26);
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study.calendar-alert-dialog .button:default {
+    -fx-background-color: rgba(142,167,255,0.28);
+    -fx-border-color: rgba(142,167,255,0.55);
+    -fx-text-fill: #f8fafc;
+}

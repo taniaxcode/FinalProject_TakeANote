@@ -1,0 +1,859 @@
+/* =========================================================
+   CALCULADORA - TAKE A NOTE
+   Compatible con:
+   - theme-classic-pastel
+   - theme-soft-academic
+   - theme-night-study
+   ========================================================= */
+
+
+/* =========================================================
+   01. BASE / LAYOUT
+   ========================================================= */
+
+.calculator-root {
+    -fx-background-color: transparent;
+    -fx-font-family: "Segoe UI";
+    -fx-alignment: center;
+}
+
+.calculator-left-panel {
+    -fx-background-color: transparent;
+    -fx-fill-width: true;
+}
+
+
+/* =========================================================
+   02. CABECERA IZQUIERDA
+   ========================================================= */
+
+.calculator-header-card {
+    -fx-background-color: rgba(255,253,248,0.74);
+    -fx-background-radius: 22;
+
+    -fx-border-color: rgba(255,255,255,0.86);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 22;
+
+    -fx-padding: 22 24 22 24;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.14), 18, 0.16, 0, 4);
+}
+
+.calculator-page-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.calculator-page-subtitle {
+    -fx-font-size: 13.5px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #5f6b8b;
+}
+
+
+/* =========================================================
+   03. TARJETA PRINCIPAL DE NOTAS
+   ========================================================= */
+
+.calculator-main-card {
+    -fx-background-color: rgba(255,253,248,0.74);
+    -fx-background-radius: 22;
+
+    -fx-border-color: rgba(255,255,255,0.86);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 22;
+
+    -fx-padding: 18;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.13), 16, 0.14, 0, 4);
+}
+
+.calculator-section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.calculator-subjects-row {
+    -fx-background-color: rgba(255,255,255,0.48);
+    -fx-background-radius: 16;
+
+    -fx-border-color: rgba(210,205,220,0.58);
+    -fx-border-width: 1;
+    -fx-border-radius: 16;
+
+    -fx-padding: 12;
+}
+
+.calculator-subjects-flow {
+    -fx-background-color: transparent;
+}
+
+.calculator-status-label {
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #5f6b8b;
+}
+
+
+/* =========================================================
+   04. BOTONES DE ASIGNATURAS
+   Si desde el controlador creas botones dinámicos,
+   añade la clase "calculator-subject-chip".
+   ========================================================= */
+
+.calculator-subject-chip {
+    -fx-min-height: 34;
+    -fx-pref-height: 34;
+
+    -fx-background-color: rgba(238,232,255,0.92);
+    -fx-background-radius: 11;
+
+    -fx-border-color: #cec4f4;
+    -fx-border-width: 1;
+    -fx-border-radius: 11;
+
+    -fx-padding: 0 14 0 14;
+
+    -fx-font-size: 12px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #5f56b3;
+
+    -fx-cursor: hand;
+}
+
+.calculator-subject-chip:hover {
+    -fx-background-color: rgba(255,255,255,0.88);
+    -fx-border-color: rgba(109,102,163,0.34);
+}
+
+.calculator-subject-chip:selected,
+.calculator-subject-chip.active {
+    -fx-background-color: rgba(186,210,248,0.92);
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-text-fill: #1d2a57;
+}
+
+
+/* =========================================================
+   05. TABLA DE NOTAS
+   ========================================================= */
+
+.calculator-table {
+    -fx-background-color: rgba(255,255,255,0.60);
+    -fx-background-radius: 16;
+
+    -fx-border-color: rgba(210,205,220,0.58);
+    -fx-border-width: 1;
+    -fx-border-radius: 16;
+
+    -fx-padding: 6;
+
+    -fx-table-cell-border-color: transparent;
+}
+
+.calculator-table .column-header-background {
+    -fx-background-color: rgba(223,244,255,0.58);
+    -fx-background-radius: 14 14 0 0;
+}
+
+.calculator-table .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 10 8 10 8;
+}
+
+.calculator-table .column-header .label {
+    -fx-font-size: 12px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+    -fx-alignment: center-left;
+}
+
+.calculator-table .table-row-cell {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 2;
+}
+
+.calculator-table .table-row-cell:filled {
+    -fx-background-color: rgba(255,255,255,0.52);
+    -fx-background-radius: 10;
+}
+
+.calculator-table .table-row-cell:filled:hover {
+    -fx-background-color: rgba(255,255,255,0.82);
+}
+
+.calculator-table .table-row-cell:filled:selected {
+    -fx-background-color: rgba(224,238,255,0.88);
+}
+
+.calculator-table .table-cell {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+
+    -fx-padding: 9 8 9 8;
+
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #1d2a57;
+}
+
+.calculator-table .placeholder .label {
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #8b94aa;
+}
+
+.calculator-table .scroll-bar:vertical,
+.calculator-table .scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+
+.calculator-table .scroll-bar:vertical .thumb,
+.calculator-table .scroll-bar:horizontal .thumb {
+    -fx-background-color: rgba(88,108,160,0.28);
+    -fx-background-radius: 999;
+}
+
+.calculator-table .scroll-bar:vertical .track,
+.calculator-table .scroll-bar:horizontal .track {
+    -fx-background-color: transparent;
+}
+
+
+/* =========================================================
+   06. BOTÓN AÑADIR RA
+   ========================================================= */
+
+.calculator-primary-btn {
+    -fx-min-height: 38;
+    -fx-pref-height: 38;
+
+    -fx-background-color: rgba(186,210,248,0.92);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(255,255,255,0.88);
+    -fx-border-width: 1.1;
+    -fx-border-radius: 12;
+
+    -fx-padding: 0 18 0 18;
+
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+
+    -fx-cursor: hand;
+}
+
+.calculator-primary-btn:hover {
+    -fx-background-color: rgba(255,255,255,0.86);
+    -fx-border-color: #6fc7ff;
+}
+
+.calculator-primary-btn:pressed {
+    -fx-opacity: 0.88;
+}
+
+
+/* =========================================================
+   07. TARJETA DERECHA / CALCULADORA
+   ========================================================= */
+
+.calculator-side-card {
+    -fx-background-color: rgba(255,253,248,0.74);
+    -fx-background-radius: 22;
+
+    -fx-border-color: rgba(255,255,255,0.86);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 22;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.13), 16, 0.14, 0, 4);
+}
+
+.calculator-side-header {
+    -fx-background-color: rgba(186,210,248,0.74);
+    -fx-background-radius: 22 22 0 0;
+
+    -fx-border-color: transparent transparent rgba(255,255,255,0.70) transparent;
+    -fx-border-width: 0 0 1 0;
+
+    -fx-padding: 0 18 0 18;
+}
+
+.calculator-side-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.calculator-side-body {
+    -fx-background-color: transparent;
+}
+
+
+/* =========================================================
+   08. DISPLAY DE LA CALCULADORA
+   ========================================================= */
+
+.calculator-display {
+    -fx-min-height: 58;
+    -fx-pref-height: 58;
+
+    -fx-background-color: rgba(255,255,255,0.82);
+    -fx-background-radius: 14;
+
+    -fx-border-color: rgba(210,205,220,0.65);
+    -fx-border-width: 1;
+    -fx-border-radius: 14;
+
+    -fx-padding: 0 14 0 14;
+
+    -fx-font-size: 24px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+    -fx-prompt-text-fill: #8b94aa;
+}
+
+.calculator-display:focused {
+    -fx-border-color: #6d66a3;
+    -fx-effect: dropshadow(gaussian, rgba(109,102,163,0.18), 8, 0.16, 0, 0);
+}
+
+
+/* =========================================================
+   09. TECLADO
+   ========================================================= */
+
+.calculator-keypad {
+    -fx-background-color: rgba(255,255,255,0.38);
+    -fx-background-radius: 18;
+
+    -fx-border-color: rgba(255,255,255,0.72);
+    -fx-border-width: 1;
+    -fx-border-radius: 18;
+
+    -fx-padding: 12;
+}
+
+.calculator-key,
+.calculator-op-key,
+.calculator-clear-key {
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+    -fx-border-width: 1;
+
+    -fx-font-size: 17px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.08), 8, 0.10, 0, 2);
+}
+
+.calculator-key {
+    -fx-background-color: rgba(255,255,255,0.78);
+    -fx-border-color: rgba(210,205,220,0.62);
+    -fx-text-fill: #1d2a57;
+}
+
+.calculator-key:hover {
+    -fx-background-color: rgba(255,255,255,0.94);
+}
+
+.calculator-op-key {
+    -fx-background-color: rgba(224,238,255,0.92);
+    -fx-border-color: #bde6f7;
+    -fx-text-fill: #2477c8;
+}
+
+.calculator-op-key:hover {
+    -fx-background-color: rgba(223,244,255,0.98);
+}
+
+.calculator-clear-key {
+    -fx-background-color: rgba(255,219,230,0.92);
+    -fx-border-color: rgba(255,255,255,0.82);
+    -fx-text-fill: #c8435d;
+}
+
+.calculator-clear-key:hover {
+    -fx-background-color: rgba(255,235,240,0.98);
+}
+
+.calculator-key:pressed,
+.calculator-op-key:pressed,
+.calculator-clear-key:pressed {
+    -fx-opacity: 0.86;
+    -fx-translate-y: 1;
+}
+
+
+/* =========================================================
+   10. TEMA CLASSIC PASTEL
+   ========================================================= */
+
+.theme-classic-pastel .calculator-header-card,
+.theme-classic-pastel .calculator-main-card,
+.theme-classic-pastel .calculator-side-card {
+    -fx-background-color: rgba(255,253,248,0.74);
+    -fx-border-color: rgba(255,255,255,0.86);
+}
+
+.theme-classic-pastel .calculator-side-header {
+    -fx-background-color: rgba(186,210,248,0.74);
+}
+
+.theme-classic-pastel .calculator-page-title,
+.theme-classic-pastel .calculator-section-title,
+.theme-classic-pastel .calculator-side-title,
+.theme-classic-pastel .calculator-display,
+.theme-classic-pastel .calculator-table .column-header .label,
+.theme-classic-pastel .calculator-table .table-cell {
+    -fx-text-fill: #1d2a57;
+}
+
+.theme-classic-pastel .calculator-page-subtitle,
+.theme-classic-pastel .calculator-status-label {
+    -fx-text-fill: #5f6b8b;
+}
+
+
+/* =========================================================
+   11. TEMA SOFT ACADEMIC
+   ========================================================= */
+
+.theme-soft-academic .calculator-header-card,
+.theme-soft-academic .calculator-main-card,
+.theme-soft-academic .calculator-side-card {
+    -fx-background-color: rgba(255,250,239,0.76);
+    -fx-border-color: rgba(255,255,255,0.88);
+}
+
+.theme-soft-academic .calculator-side-header {
+    -fx-background-color: rgba(240,236,255,0.80);
+}
+
+.theme-soft-academic .calculator-page-title,
+.theme-soft-academic .calculator-section-title,
+.theme-soft-academic .calculator-side-title,
+.theme-soft-academic .calculator-display,
+.theme-soft-academic .calculator-table .column-header .label,
+.theme-soft-academic .calculator-table .table-cell {
+    -fx-text-fill: #2b3047;
+}
+
+.theme-soft-academic .calculator-page-subtitle,
+.theme-soft-academic .calculator-status-label {
+    -fx-text-fill: #6b6258;
+}
+
+.theme-soft-academic .calculator-primary-btn,
+.theme-soft-academic .calculator-subject-chip:selected,
+.theme-soft-academic .calculator-subject-chip.active {
+    -fx-background-color: rgba(240,236,255,0.92);
+    -fx-border-color: #6d66a3;
+    -fx-text-fill: #2f3b59;
+}
+
+.theme-soft-academic .calculator-op-key {
+    -fx-background-color: rgba(240,236,255,0.92);
+    -fx-border-color: rgba(109,102,163,0.28);
+    -fx-text-fill: #6d66a3;
+}
+
+
+/* =========================================================
+   12. TEMA NIGHT STUDY
+   ========================================================= */
+
+.theme-night-study .calculator-header-card,
+.theme-night-study .calculator-main-card,
+.theme-night-study .calculator-side-card,
+.theme-night-study .calculator-subjects-row,
+.theme-night-study .calculator-keypad {
+    -fx-background-color: rgba(10,18,38,0.72);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.32), 24, 0.18, 0, 6);
+}
+
+.theme-night-study .calculator-side-header {
+    -fx-background-color: rgba(124,109,255,0.16);
+    -fx-border-color: transparent transparent rgba(190,205,255,0.18) transparent;
+}
+
+.theme-night-study .calculator-page-title,
+.theme-night-study .calculator-section-title,
+.theme-night-study .calculator-side-title,
+.theme-night-study .calculator-table .column-header .label,
+.theme-night-study .calculator-table .table-cell {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .calculator-page-subtitle,
+.theme-night-study .calculator-status-label {
+    -fx-text-fill: #b9c4e8;
+}
+
+.theme-night-study .calculator-display,
+.theme-night-study .calculator-key,
+.theme-night-study .calculator-table,
+.theme-night-study .calculator-table .table-row-cell:filled {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.14);
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .calculator-display {
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+.theme-night-study .calculator-table .column-header-background {
+    -fx-background-color: rgba(124,109,255,0.16);
+}
+
+.theme-night-study .calculator-table .table-row-cell:filled:hover {
+    -fx-background-color: rgba(255,255,255,0.10);
+}
+
+.theme-night-study .calculator-table .table-row-cell:filled:selected {
+    -fx-background-color: rgba(124,109,255,0.24);
+}
+
+.theme-night-study .calculator-key {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .calculator-op-key,
+.theme-night-study .calculator-primary-btn,
+.theme-night-study .calculator-subject-chip:selected,
+.theme-night-study .calculator-subject-chip.active {
+    -fx-background-color: rgba(124,109,255,0.24);
+    -fx-border-color: #8ea7ff;
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study .calculator-clear-key {
+    -fx-background-color: rgba(255,110,140,0.16);
+    -fx-border-color: rgba(255,110,140,0.28);
+    -fx-text-fill: #ffb4b4;
+}
+
+.theme-night-study .calculator-subject-chip {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.14);
+    -fx-text-fill: #e5edff;
+}
+
+/* =========================================================
+   RESULTADO TOTAL Y ACCIONES RA
+   ========================================================= */
+
+.calculator-total-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.calculator-danger-btn {
+    -fx-min-height: 30;
+    -fx-pref-height: 30;
+
+    -fx-background-color: rgba(255,219,230,0.92);
+    -fx-background-radius: 10;
+
+    -fx-border-color: rgba(255,255,255,0.82);
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+
+    -fx-padding: 0 12 0 12;
+
+    -fx-font-size: 11.5px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #c8435d;
+
+    -fx-cursor: hand;
+}
+
+.calculator-danger-btn:hover {
+    -fx-background-color: rgba(255,235,240,0.98);
+}
+
+.theme-night-study .calculator-total-label {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .calculator-danger-btn {
+    -fx-background-color: rgba(255,110,140,0.16);
+    -fx-border-color: rgba(255,110,140,0.28);
+    -fx-text-fill: #ffb4b4;
+}
+
+.theme-night-study .calculator-danger-btn:hover {
+    -fx-background-color: rgba(255,110,140,0.26);
+}
+
+
+
+/* =========================================================
+   CALCULADORA - ACCIONES TABLA RA
+   ========================================================= */
+
+.calculator-actions-column {
+    -fx-alignment: center;
+}
+
+.calculator-action-cell {
+    -fx-alignment: center;
+    -fx-spacing: 8;
+}
+
+.calculator-action-button {
+    -fx-min-width: 34;
+    -fx-pref-width: 34;
+    -fx-max-width: 34;
+
+    -fx-min-height: 30;
+    -fx-pref-height: 30;
+    -fx-max-height: 30;
+
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-width: 1.2;
+
+    -fx-padding: 0;
+
+    -fx-cursor: hand;
+}
+
+.calculator-action-edit-button {
+    -fx-background-color: rgba(224,238,255,0.94);
+    -fx-border-color: #8bbcff;
+}
+
+.calculator-action-edit-button:hover {
+    -fx-background-color: rgba(210,229,255,1);
+}
+
+.calculator-action-delete-button {
+    -fx-background-color: rgba(255,224,232,0.94);
+    -fx-border-color: rgba(220,80,110,0.45);
+}
+
+.calculator-action-delete-button:hover {
+    -fx-background-color: rgba(255,205,218,1);
+}
+
+.calculator-action-edit-icon {
+    -fx-icon-size: 17px;
+    -fx-icon-color: #1d5fbf;
+}
+
+.calculator-action-delete-icon {
+    -fx-icon-size: 17px;
+    -fx-icon-color: #c8435d;
+}
+
+.theme-night-study .calculator-action-edit-button {
+    -fx-background-color: rgba(124,109,255,0.24);
+    -fx-border-color: #8ea7ff;
+}
+
+.theme-night-study .calculator-action-edit-button:hover {
+    -fx-background-color: rgba(124,109,255,0.38);
+}
+
+.theme-night-study .calculator-action-delete-button {
+    -fx-background-color: rgba(255,110,140,0.16);
+    -fx-border-color: rgba(255,110,140,0.42);
+}
+
+.theme-night-study .calculator-action-delete-button:hover {
+    -fx-background-color: rgba(255,110,140,0.26);
+}
+
+.theme-night-study .calculator-action-edit-icon {
+    -fx-icon-color: #ffffff;
+}
+
+.theme-night-study .calculator-action-delete-icon {
+    -fx-icon-color: #ffb4b4;
+}
+
+
+/* =========================================================
+   CALCULADORA - DIÁLOGOS MODERNOS
+   ========================================================= */
+
+.calculator-dialog-pane {
+    -fx-background-color: rgba(255,253,248,0.98);
+    -fx-background-radius: 22;
+
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 22;
+
+    -fx-padding: 8;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.24), 24, 0.18, 0, 8);
+    -fx-font-family: "Segoe UI";
+}
+
+.calculator-dialog-pane > .header-panel {
+    -fx-background-color: transparent;
+    -fx-padding: 16 20 8 20;
+}
+
+.calculator-dialog-pane > .header-panel .label {
+    -fx-text-fill: #1d2a57;
+    -fx-font-size: 18px;
+    -fx-font-weight: 900;
+}
+
+.calculator-dialog-pane .content.label {
+    -fx-text-fill: #1d2a57;
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+    -fx-wrap-text: true;
+}
+
+.calculator-dialog-pane .label {
+    -fx-text-fill: #1d2a57;
+    -fx-font-size: 13px;
+    -fx-font-weight: 800;
+}
+
+.calculator-dialog-pane .text-field {
+    -fx-min-height: 38;
+    -fx-pref-height: 38;
+
+    -fx-background-color: rgba(255,255,255,0.92);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 12;
+
+    -fx-padding: 0 12 0 12;
+
+    -fx-text-fill: #1d2a57;
+    -fx-prompt-text-fill: #94a3b8;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+}
+
+.calculator-dialog-pane .text-field:focused {
+    -fx-border-color: #6daeea;
+    -fx-effect: dropshadow(gaussian, rgba(109,174,234,0.26), 10, 0.20, 0, 0);
+}
+
+.calculator-dialog-pane .button-bar .button,
+.calculator-dialog-pane .button {
+    -fx-min-height: 40;
+    -fx-pref-height: 40;
+
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-width: 1.2;
+
+    -fx-padding: 0 20 0 20;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.calculator-dialog-primary-button {
+    -fx-background-color: rgba(186,210,248,0.96);
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-text-fill: #1d2a57;
+}
+
+.calculator-dialog-primary-button:hover {
+    -fx-background-color: rgba(210,229,255,1);
+    -fx-border-color: #6daeea;
+}
+
+.calculator-dialog-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.84);
+    -fx-border-color: rgba(210,205,220,0.76);
+    -fx-text-fill: #1d2a57;
+}
+
+.calculator-dialog-secondary-button:hover {
+    -fx-background-color: rgba(255,255,255,1);
+}
+
+.calculator-dialog-danger-button {
+    -fx-background-color: rgba(255,224,232,0.96);
+    -fx-border-color: rgba(220,80,110,0.45);
+    -fx-text-fill: #b42345;
+}
+
+.calculator-dialog-danger-button:hover {
+    -fx-background-color: rgba(255,205,218,1);
+}
+
+
+/* =========================================================
+   CALCULADORA - DIÁLOGOS NIGHT STUDY
+   ========================================================= */
+
+.calculator-dialog-pane.theme-night-study {
+    -fx-background-color: rgba(10,18,38,0.98);
+    -fx-border-color: rgba(190,205,255,0.22);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.42), 28, 0.22, 0, 8);
+}
+
+.calculator-dialog-pane.theme-night-study > .header-panel .label,
+.calculator-dialog-pane.theme-night-study .content.label,
+.calculator-dialog-pane.theme-night-study .label {
+    -fx-text-fill: #f7f2ff;
+}
+
+.calculator-dialog-pane.theme-night-study .text-field {
+    -fx-background-color: rgba(255,255,255,0.08);
+    -fx-border-color: rgba(190,205,255,0.22);
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+.calculator-dialog-pane.theme-night-study .text-field:focused {
+    -fx-border-color: #8ea7ff;
+    -fx-effect: dropshadow(gaussian, rgba(142,167,255,0.28), 10, 0.20, 0, 0);
+}
+
+.calculator-dialog-pane.theme-night-study .calculator-dialog-primary-button {
+    -fx-background-color: rgba(124,109,255,0.30);
+    -fx-border-color: #8ea7ff;
+    -fx-text-fill: #ffffff;
+}
+
+.calculator-dialog-pane.theme-night-study .calculator-dialog-primary-button:hover {
+    -fx-background-color: rgba(124,109,255,0.42);
+}
+
+.calculator-dialog-pane.theme-night-study .calculator-dialog-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-text-fill: #dfe7ff;
+}
+
+.calculator-dialog-pane.theme-night-study .calculator-dialog-secondary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.12);
+}
+
+.calculator-dialog-pane.theme-night-study .calculator-dialog-danger-button {
+    -fx-background-color: rgba(255,110,140,0.18);
+    -fx-border-color: rgba(255,110,140,0.42);
+    -fx-text-fill: #ffb4b4;
+}
+
+.calculator-dialog-pane.theme-night-study .calculator-dialog-danger-button:hover {
+    -fx-background-color: rgba(255,110,140,0.28);
+}

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<?import java.net.URL?>
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.takeanote.controller.LayoutController"
+            fx:id="rootLayout">
+
+    <stylesheets>
+        <URL value="@css/app.css"/>
+        <URL value="@css/themes.css"/>
+        <URL value="@css/layout.css"/>
+    </stylesheets>
+
+    <left>
+        <HBox spacing="0" BorderPane.alignment="CENTER_LEFT">
+
+            <VBox fx:id="sidebar"
+                  spacing="10"
+                  prefWidth="84"
+                  minWidth="84"
+                  maxWidth="84">
+                <styleClass>
+                    <String fx:value="sidebar"/>
+                </styleClass>
+
+                <padding>
+                    <Insets top="18" right="12" bottom="18" left="12"/>
+                </padding>
+
+                <Label fx:id="sidebarTitle"
+                       text="Take a Note"
+                       visible="false"
+                       managed="false">
+                    <styleClass>
+                        <String fx:value="sidebar-title"/>
+                    </styleClass>
+                </Label>
+
+                <Button text="Inicio" onAction="#goHome">
+                    <styleClass>
+                        <String fx:value="nav-btn"/>
+                        <String fx:value="nav-btn-wide"/>
+                    </styleClass>
+                    <graphic>
+                        <FontIcon iconLiteral="mdi2h-home-outline" styleClass="nav-ico"/>
+                    </graphic>
+                </Button>
+
+                <Button text="Asignaturas" onAction="#goNotes">
+                    <styleClass>
+                        <String fx:value="nav-btn"/>
+                        <String fx:value="nav-btn-wide"/>
+                    </styleClass>
+                    <graphic>
+                        <FontIcon iconLiteral="mdi2n-notebook-outline" styleClass="nav-ico"/>
+                    </graphic>
+                </Button>
+
+                <Button text="Calendario" onAction="#goCalendar">
+                    <styleClass>
+                        <String fx:value="nav-btn"/>
+                        <String fx:value="nav-btn-wide"/>
+                    </styleClass>
+                    <graphic>
+                        <FontIcon iconLiteral="mdi2c-calendar-month-outline" styleClass="nav-ico"/>
+                    </graphic>
+                </Button>
+
+                <Button text="Salas" onAction="#goRooms">
+                    <styleClass>
+                        <String fx:value="nav-btn"/>
+                        <String fx:value="nav-btn-wide"/>
+                    </styleClass>
+                    <graphic>
+                        <FontIcon iconLiteral="mdi2a-account-group-outline" styleClass="nav-ico"/>
+                    </graphic>
+                </Button>
+
+                <Button text="Calculadora" onAction="#goCalculadora">
+                    <styleClass>
+                        <String fx:value="nav-btn"/>
+                        <String fx:value="nav-btn-wide"/>
+                    </styleClass>
+                    <graphic>
+                        <FontIcon iconLiteral="mdi2c-calculator-variant-outline" styleClass="nav-ico"/>
+                    </graphic>
+                </Button>
+
+                <Button text="Ajustes" onAction="#goSettings">
+                    <styleClass>
+                        <String fx:value="nav-btn"/>
+                        <String fx:value="nav-btn-wide"/>
+                    </styleClass>
+                    <graphic>
+                        <FontIcon iconLiteral="mdi2c-cog-outline" styleClass="nav-ico"/>
+                    </graphic>
+                </Button>
+
+                <Region VBox.vgrow="ALWAYS"/>
+
+                <Button text="Cerrar sesión" onAction="#handleLogout">
+                    <styleClass>
+                        <String fx:value="nav-btn"/>
+                        <String fx:value="nav-btn-wide"/>
+                        <String fx:value="logout-btn"/>
+                    </styleClass>
+                    <graphic>
+                        <FontIcon iconLiteral="mdi2l-logout-variant" styleClass="nav-ico"/>
+                    </graphic>
+                </Button>
+            </VBox>
+
+            <StackPane styleClass="sidebar-toggle-wrap">
+                <Button onAction="#toggleSidebar" styleClass="sidebar-toggle">
+                    <graphic>
+                        <FontIcon fx:id="toggleSidebarIcon"
+                                  iconLiteral="mdi2c-chevron-right"
+                                  styleClass="sidebar-toggle-ico"/>
+                    </graphic>
+                </Button>
+            </StackPane>
+
+        </HBox>
+    </left>
+
+    <center>
+        <VBox spacing="16" styleClass="main">
+            <padding>
+                <Insets top="18" right="18" bottom="18" left="18"/>
+            </padding>
+
+            <Label fx:id="demoNoticeLabel"
+                   text="%demo.sessionNotice"
+                   wrapText="true"
+                   styleClass="demo-session-notice"
+                   managed="false"
+                   visible="false"/>
+
+            <StackPane fx:id="content" styleClass="content-area"/>
+        </VBox>
+    </center>
+
+</BorderPane>

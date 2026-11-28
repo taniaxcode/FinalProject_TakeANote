@@ -1,0 +1,1441 @@
+/* =========================================================
+   CHAT / SALAS DE ESTUDIO - CSS MODERNO
+   Compatible con:
+   - theme-classic-pastel
+   - theme-soft-academic
+   - theme-night-study
+   ========================================================= */
+
+
+/* =========================================================
+   01. BASE GENERAL
+   ========================================================= */
+
+.app-root,
+.rooms-root {
+    -fx-background-color: transparent;
+    -fx-font-family: "Segoe UI";
+}
+
+.rooms-root {
+    -fx-background-color: transparent;
+}
+
+.rooms-scroll,
+.rooms-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+}
+
+.rooms-scroll .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 8;
+}
+
+.rooms-scroll .scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+.rooms-scroll .scroll-bar:vertical .thumb {
+    -fx-background-color: rgba(88,108,160,0.28);
+    -fx-background-radius: 999;
+}
+
+.rooms-container {
+    -fx-background-color: transparent;
+    -fx-padding: 4 4 20 4;
+}
+
+
+/* =========================================================
+   02. CABECERA DE SALAS
+   ========================================================= */
+
+.rooms-header {
+    -fx-background-color: rgba(255,253,248,0.74);
+    -fx-background-radius: 22;
+
+    -fx-border-color: rgba(255,255,255,0.86);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 22;
+
+    -fx-padding: 22 24 22 24;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.14), 18, 0.16, 0, 4);
+}
+
+.rooms-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.rooms-subtitle {
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #5f6b8b;
+}
+
+.rooms-toolbar {
+    -fx-background-color: rgba(255,255,255,0.54);
+    -fx-background-radius: 16;
+
+    -fx-border-color: rgba(210,205,220,0.58);
+    -fx-border-width: 1;
+    -fx-border-radius: 16;
+
+    -fx-padding: 12;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.08), 10, 0.10, 0, 2);
+}
+
+
+/* =========================================================
+   03. BUSCADOR / FILTRO / CREAR SALA
+   ========================================================= */
+
+.rooms-search,
+.rooms-filter {
+    -fx-min-height: 40;
+    -fx-pref-height: 40;
+
+    -fx-background-color: rgba(255,255,255,0.82);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(210,205,220,0.65);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+
+    -fx-padding: 0 12 0 12;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #1d2a57;
+    -fx-prompt-text-fill: #8b94aa;
+}
+
+.rooms-search:focused,
+.rooms-filter:focused {
+    -fx-background-color: rgba(255,255,255,0.96);
+    -fx-border-color: #6d66a3;
+    -fx-effect: dropshadow(gaussian, rgba(109,102,163,0.18), 8, 0.16, 0, 0);
+}
+
+.rooms-filter > .label {
+    -fx-text-fill: #1d2a57;
+    -fx-font-weight: 700;
+}
+
+.rooms-filter .open-button .arrow {
+    -fx-background-color: #5f56b3;
+}
+
+.rooms-create-btn {
+    -fx-min-height: 40;
+    -fx-pref-height: 40;
+
+    -fx-background-color: rgba(186,210,248,0.92);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(255,255,255,0.88);
+    -fx-border-width: 1.1;
+    -fx-border-radius: 12;
+
+    -fx-padding: 0 18 0 18;
+
+    -fx-text-fill: #1d2a57;
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.rooms-create-btn:hover {
+    -fx-background-color: rgba(255,255,255,0.86);
+    -fx-border-color: #6fc7ff;
+}
+
+.rooms-create-btn:pressed {
+    -fx-opacity: 0.88;
+}
+
+
+/* =========================================================
+   04. TARJETAS DE SALAS
+   ========================================================= */
+
+.room-card {
+    -fx-background-color: rgba(255,253,248,0.74);
+    -fx-background-radius: 20;
+
+    -fx-border-color: rgba(255,255,255,0.86);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 20;
+
+    -fx-padding: 18;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.13), 14, 0.14, 0, 4);
+}
+
+.room-card:hover {
+    -fx-background-color: rgba(255,255,255,0.88);
+    -fx-border-color: rgba(109,102,163,0.28);
+}
+
+.room-card-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.room-card-subtitle {
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #5f6b8b;
+}
+
+.room-title-arrow {
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #111827;
+}
+.room-online-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #2f8352;
+}
+
+
+/* =========================================================
+   05. SALA DE CHAT - ESTRUCTURA
+   ========================================================= */
+
+.chat-main-card {
+    -fx-background-color: rgba(255,253,248,0.74);
+    -fx-background-radius: 20;
+
+    -fx-border-color: rgba(255,255,255,0.86);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 20;
+
+    -fx-padding: 16;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.13), 14, 0.14, 0, 4);
+}
+
+.chat-header {
+    -fx-background-color: rgba(255,255,255,0.60);
+    -fx-background-radius: 16;
+
+    -fx-border-color: rgba(210,205,220,0.58);
+    -fx-border-width: 1;
+    -fx-border-radius: 16;
+
+    -fx-padding: 12 14 12 14;
+}
+
+.chat-title {
+    -fx-font-size: 17px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.chat-subtitle {
+    -fx-font-size: 12px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #5f6b8b;
+}
+
+
+/* =========================================================
+   06. LISTA DE MENSAJES
+   ========================================================= */
+
+.chat-list-wrap {
+    -fx-background-color: rgba(255,255,255,0.54);
+    -fx-background-radius: 16;
+
+    -fx-border-color: rgba(210,205,220,0.58);
+    -fx-border-width: 1;
+    -fx-border-radius: 16;
+
+    -fx-padding: 10;
+}
+
+.chat-list {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+}
+
+.chat-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-background-radius: 12;
+
+    -fx-padding: 10 12 10 12;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #1d2a57;
+}
+
+.chat-list .list-cell:filled:hover {
+    -fx-background-color: rgba(223,244,255,0.48);
+}
+
+.chat-list .list-cell:filled:selected,
+.chat-list .list-cell:filled:selected:focused {
+    -fx-background-color: rgba(224,238,255,0.82);
+    -fx-background-radius: 12;
+    -fx-text-fill: #1d2a57;
+}
+
+.chat-list .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 8;
+}
+
+.chat-list .scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+.chat-list .scroll-bar:vertical .thumb {
+    -fx-background-color: rgba(88,108,160,0.28);
+    -fx-background-radius: 999;
+}
+
+
+/* =========================================================
+   07. INPUT DE CHAT
+   ========================================================= */
+
+.chat-input-wrap {
+    -fx-background-color: rgba(255,255,255,0.62);
+    -fx-background-radius: 16;
+
+    -fx-border-color: rgba(210,205,220,0.58);
+    -fx-border-width: 1;
+    -fx-border-radius: 16;
+
+    -fx-padding: 10;
+}
+
+.chat-input {
+    -fx-min-height: 40;
+    -fx-pref-height: 40;
+
+    -fx-background-color: rgba(255,255,255,0.86);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(210,205,220,0.65);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+
+    -fx-padding: 0 12 0 12;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #1d2a57;
+    -fx-prompt-text-fill: #8b94aa;
+}
+
+.chat-input:focused {
+    -fx-background-color: rgba(255,255,255,0.96);
+    -fx-border-color: #6d66a3;
+    -fx-effect: dropshadow(gaussian, rgba(109,102,163,0.18), 8, 0.16, 0, 0);
+}
+
+.chat-send-btn {
+    -fx-min-height: 40;
+    -fx-pref-height: 40;
+
+    -fx-background-color: rgba(186,210,248,0.92);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(255,255,255,0.88);
+    -fx-border-width: 1.1;
+    -fx-border-radius: 12;
+
+    -fx-padding: 0 18 0 18;
+
+    -fx-text-fill: #1d2a57;
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.chat-send-btn:hover {
+    -fx-background-color: rgba(255,255,255,0.86);
+    -fx-border-color: #6fc7ff;
+}
+
+.chat-send-btn:pressed {
+    -fx-opacity: 0.88;
+}
+
+
+/* =========================================================
+   08. BOTONES DEL CHAT
+   ========================================================= */
+
+.calendar-nav-btn,
+.chat-video-btn,
+.glass-btn-round {
+    -fx-min-height: 38;
+    -fx-pref-height: 38;
+
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.calendar-nav-btn {
+    -fx-min-width: 42;
+    -fx-pref-width: 42;
+
+    -fx-background-color: rgba(255,255,255,0.64);
+    -fx-border-color: rgba(210,205,220,0.62);
+    -fx-text-fill: #2d4274;
+}
+
+.chat-video-btn {
+    -fx-min-width: 42;
+    -fx-pref-width: 42;
+
+    -fx-background-color: rgba(238,232,255,0.78);
+    -fx-border-color: #cec4f4;
+    -fx-text-fill: #5f56b3;
+}
+
+.glass-btn-round {
+    -fx-min-width: 38;
+    -fx-pref-width: 38;
+
+    -fx-background-color: rgba(223,244,255,0.82);
+    -fx-border-color: #bde6f7;
+    -fx-text-fill: #2477c8;
+}
+
+.calendar-nav-btn:hover,
+.chat-video-btn:hover,
+.glass-btn-round:hover {
+    -fx-background-color: rgba(255,255,255,0.88);
+}
+
+
+/* =========================================================
+   09. ARCHIVOS COMPARTIDOS
+   ========================================================= */
+
+.file-chip {
+    -fx-background-color: rgba(255,255,255,0.68);
+    -fx-background-radius: 14;
+
+    -fx-border-color: rgba(210,205,220,0.58);
+    -fx-border-width: 1;
+    -fx-border-radius: 14;
+
+    -fx-padding: 12;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.08), 8, 0.10, 0, 2);
+}
+
+.file-chip:hover {
+    -fx-background-color: rgba(255,255,255,0.88);
+}
+
+.file-icon {
+    -fx-font-size: 24px;
+    -fx-text-fill: #5f56b3;
+}
+
+.file-name-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #1d2a57;
+}
+
+.btn-delete-file {
+    -fx-background-color: rgba(255,219,230,0.88);
+    -fx-background-radius: 999;
+
+    -fx-border-color: rgba(255,255,255,0.80);
+    -fx-border-width: 1;
+    -fx-border-radius: 999;
+
+    -fx-text-fill: #c8435d;
+    -fx-font-size: 12px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+
+/* =========================================================
+   10. PANEL DERECHO / POMODORO / VIDEO
+   ========================================================= */
+
+.tools-panel {
+    -fx-spacing: 12;
+}
+
+.tools-panel-header,
+.video-panel,
+.pomodoro-panel {
+    -fx-background-color: rgba(255,253,248,0.74);
+    -fx-background-radius: 16;
+
+    -fx-border-color: rgba(255,255,255,0.86);
+    -fx-border-width: 1;
+    -fx-border-radius: 16;
+
+    -fx-padding: 12;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.10), 10, 0.12, 0, 3);
+}
+
+.tools-panel-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.tools-section-title {
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.tools-tab-btn {
+    -fx-background-color: rgba(255,255,255,0.64);
+    -fx-background-radius: 999;
+
+    -fx-border-color: rgba(210,205,220,0.62);
+    -fx-border-width: 1;
+    -fx-border-radius: 999;
+
+    -fx-text-fill: #2d4274;
+    -fx-font-size: 12px;
+    -fx-font-weight: 900;
+
+    -fx-padding: 7 12 7 12;
+    -fx-cursor: hand;
+}
+
+.tools-tab-btn:hover {
+    -fx-background-color: rgba(255,255,255,0.88);
+}
+
+.tools-tab-btn-active {
+    -fx-background-color: rgba(186,210,248,0.92);
+    -fx-border-color: rgba(255,255,255,0.88);
+    -fx-text-fill: #1d2a57;
+}
+
+.video-webview,
+.spotify-webview {
+    -fx-background-color: rgba(255,255,255,0.62);
+    -fx-background-radius: 14;
+
+    -fx-border-color: rgba(210,205,220,0.58);
+    -fx-border-width: 1;
+    -fx-border-radius: 14;
+}
+
+.video-close-btn {
+    -fx-min-width: 28;
+    -fx-pref-width: 28;
+    -fx-max-width: 28;
+
+    -fx-min-height: 28;
+    -fx-pref-height: 28;
+    -fx-max-height: 28;
+
+    -fx-background-color: rgba(255,219,230,0.88);
+    -fx-background-radius: 999;
+
+    -fx-border-color: rgba(255,255,255,0.80);
+    -fx-border-width: 1;
+    -fx-border-radius: 999;
+
+    -fx-text-fill: #c8435d;
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+
+/* =========================================================
+   11. TEMA CLASSIC PASTEL
+   ========================================================= */
+
+.theme-classic-pastel .rooms-header,
+.theme-classic-pastel .rooms-toolbar,
+.theme-classic-pastel .room-card,
+.theme-classic-pastel .chat-main-card,
+.theme-classic-pastel .chat-header,
+.theme-classic-pastel .chat-list-wrap,
+.theme-classic-pastel .chat-input-wrap,
+.theme-classic-pastel .file-chip,
+.theme-classic-pastel .tools-panel-header,
+.theme-classic-pastel .video-panel,
+.theme-classic-pastel .pomodoro-panel,
+.theme-classic-pastel .video-webview,
+.theme-classic-pastel .spotify-webview {
+    -fx-background-color: rgba(255,253,248,0.74);
+    -fx-border-color: rgba(255,255,255,0.86);
+}
+
+.theme-classic-pastel .rooms-title,
+.theme-classic-pastel .chat-title,
+.theme-classic-pastel .file-name-label,
+.theme-classic-pastel .room-card-title,
+.theme-classic-pastel .tools-panel-title,
+.theme-classic-pastel .tools-section-title {
+    -fx-text-fill: #1d2a57;
+}
+
+.theme-classic-pastel .rooms-subtitle,
+.theme-classic-pastel .chat-subtitle,
+.theme-classic-pastel .room-card-subtitle {
+    -fx-text-fill: #5f6b8b;
+}
+
+.theme-classic-pastel .room-title-arrow,
+.theme-classic-pastel .file-icon {
+    -fx-text-fill: #5f56b3;
+}
+
+.theme-classic-pastel .room-online-label {
+    -fx-text-fill: #2f8352;
+}
+
+
+/* =========================================================
+   12. TEMA SOFT ACADEMIC
+   ========================================================= */
+
+.theme-soft-academic .rooms-header,
+.theme-soft-academic .rooms-toolbar,
+.theme-soft-academic .room-card,
+.theme-soft-academic .chat-main-card,
+.theme-soft-academic .chat-header,
+.theme-soft-academic .chat-list-wrap,
+.theme-soft-academic .chat-input-wrap,
+.theme-soft-academic .file-chip,
+.theme-soft-academic .tools-panel-header,
+.theme-soft-academic .video-panel,
+.theme-soft-academic .pomodoro-panel,
+.theme-soft-academic .video-webview,
+.theme-soft-academic .spotify-webview {
+    -fx-background-color: rgba(255,250,239,0.76);
+    -fx-border-color: rgba(255,255,255,0.88);
+}
+
+.theme-soft-academic .rooms-title,
+.theme-soft-academic .chat-title,
+.theme-soft-academic .file-name-label,
+.theme-soft-academic .room-card-title,
+.theme-soft-academic .tools-panel-title,
+.theme-soft-academic .tools-section-title {
+    -fx-text-fill: #2b3047;
+}
+
+.theme-soft-academic .rooms-subtitle,
+.theme-soft-academic .chat-subtitle,
+.theme-soft-academic .room-card-subtitle {
+    -fx-text-fill: #6b6258;
+}
+
+.theme-soft-academic .room-title-arrow,
+.theme-soft-academic .file-icon {
+    -fx-text-fill: #6d66a3;
+}
+
+.theme-soft-academic .room-online-label {
+    -fx-text-fill: #416b45;
+}
+
+.theme-soft-academic .rooms-create-btn,
+.theme-soft-academic .chat-send-btn,
+.theme-soft-academic .tools-tab-btn-active {
+    -fx-background-color: rgba(240,236,255,0.92);
+    -fx-border-color: #6d66a3;
+    -fx-text-fill: #2f3b59;
+}
+
+.theme-soft-academic .chat-video-btn {
+    -fx-background-color: rgba(240,236,255,0.80);
+    -fx-border-color: rgba(109,102,163,0.28);
+    -fx-text-fill: #6d66a3;
+}
+
+
+/* =========================================================
+   13. TEMA NIGHT STUDY
+   ========================================================= */
+
+.theme-night-study .rooms-header,
+.theme-night-study .rooms-toolbar,
+.theme-night-study .room-card,
+.theme-night-study .chat-main-card,
+.theme-night-study .chat-header,
+.theme-night-study .chat-list-wrap,
+.theme-night-study .chat-input-wrap,
+.theme-night-study .file-chip,
+.theme-night-study .tools-panel-header,
+.theme-night-study .video-panel,
+.theme-night-study .pomodoro-panel,
+.theme-night-study .video-webview,
+.theme-night-study .spotify-webview {
+    -fx-background-color: rgba(10,18,38,0.72);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.32), 24, 0.18, 0, 6);
+}
+
+.theme-night-study .rooms-title,
+.theme-night-study .chat-title,
+.theme-night-study .file-name-label,
+.theme-night-study .room-card-title,
+.theme-night-study .tools-panel-title,
+.theme-night-study .tools-section-title {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .rooms-subtitle,
+.theme-night-study .chat-subtitle,
+.theme-night-study .room-card-subtitle {
+    -fx-text-fill: #b9c4e8;
+}
+
+.theme-night-study .room-title-arrow,
+.theme-night-study .file-icon {
+    -fx-text-fill: #8ea7ff;
+}
+
+.theme-night-study .room-online-label {
+    -fx-text-fill: #5ee2a0;
+}
+
+.theme-night-study .rooms-search,
+.theme-night-study .rooms-filter,
+.theme-night-study .chat-input {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.14);
+    -fx-text-fill: #f7f2ff;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+.theme-night-study .rooms-filter > .label {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .rooms-filter .open-button .arrow {
+    -fx-background-color: #dfe7ff;
+}
+
+.theme-night-study .calendar-nav-btn,
+.theme-night-study .chat-video-btn,
+.theme-night-study .glass-btn-round,
+.theme-night-study .rooms-create-btn,
+.theme-night-study .chat-send-btn,
+.theme-night-study .tools-tab-btn,
+.theme-night-study .tools-tab-btn-active {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.14);
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study .rooms-create-btn:hover,
+.theme-night-study .chat-send-btn:hover,
+.theme-night-study .calendar-nav-btn:hover,
+.theme-night-study .chat-video-btn:hover,
+.theme-night-study .glass-btn-round:hover,
+.theme-night-study .tools-tab-btn:hover {
+    -fx-background-color: rgba(124,109,255,0.18);
+    -fx-border-color: rgba(142,167,255,0.40);
+}
+
+.theme-night-study .chat-list .list-cell {
+    -fx-text-fill: #dfe7ff;
+}
+
+.theme-night-study .chat-list .list-cell:filled:hover {
+    -fx-background-color: rgba(124,109,255,0.14);
+}
+
+.theme-night-study .chat-list .list-cell:filled:selected,
+.theme-night-study .chat-list .list-cell:filled:selected:focused {
+    -fx-background-color: rgba(124,109,255,0.24);
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .btn-delete-file {
+    -fx-background-color: rgba(255,110,140,0.16);
+    -fx-border-color: rgba(255,110,140,0.28);
+    -fx-text-fill: #ffb4b4;
+}
+
+/* =========================================================
+   FIX ENTRAR EN TARJETAS DE SALA
+   ========================================================= */
+
+/* Botón/label Entrar - tema claro por defecto */
+.room-enter-btn {
+    -fx-background-color: transparent;
+    -fx-background-radius: 10;
+
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+
+    -fx-padding: 6 10 6 10;
+
+    -fx-text-fill: #111827;
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.room-enter-btn:hover {
+    -fx-text-fill: #5f56b3;
+}
+
+/* Por si Entrar usa Label interno */
+.room-enter-btn .text {
+    -fx-fill: #111827;
+}
+
+/* Por si Entrar está usando la clase antigua room-title-arrow */
+.room-title-arrow {
+    -fx-text-fill: #111827;
+}
+
+.room-title-arrow .text {
+    -fx-fill: #111827;
+}
+
+/* Classic Pastel */
+.theme-classic-pastel .room-enter-btn,
+.theme-classic-pastel .room-title-arrow {
+    -fx-text-fill: #111827;
+}
+
+.theme-classic-pastel .room-enter-btn .text,
+.theme-classic-pastel .room-title-arrow .text {
+    -fx-fill: #111827;
+}
+
+/* Soft Academic */
+.theme-soft-academic .room-enter-btn,
+.theme-soft-academic .room-title-arrow {
+    -fx-text-fill: #111827;
+}
+
+.theme-soft-academic .room-enter-btn .text,
+.theme-soft-academic .room-title-arrow .text {
+    -fx-fill: #111827;
+}
+
+/* Night Study */
+.theme-night-study .room-enter-btn,
+.theme-night-study .room-title-arrow {
+    -fx-text-fill: #ffffff;
+}
+
+.theme-night-study .room-enter-btn .text,
+.theme-night-study .room-title-arrow .text {
+    -fx-fill: #ffffff;
+}
+
+.theme-night-study .room-enter-btn:hover,
+.theme-night-study .room-title-arrow:hover {
+    -fx-text-fill: #8ea7ff;
+}
+
+.theme-night-study .room-enter-btn:hover .text,
+.theme-night-study .room-title-arrow:hover .text {
+    -fx-fill: #8ea7ff;
+}
+
+/* =========================================================
+   SALAS DE ESTUDIO - ROOT / FIX FINAL
+   ========================================================= */
+
+.rooms-root {
+    -fx-background-color: transparent;
+    -fx-font-family: "Segoe UI";
+}
+
+/* =========================================================
+   BOTONES SECUNDARIOS EN TARJETAS
+   ========================================================= */
+
+.room-secondary-btn {
+    -fx-min-height: 34;
+    -fx-pref-height: 34;
+
+    -fx-background-color: rgba(255,255,255,0.62);
+    -fx-background-radius: 10;
+
+    -fx-border-color: rgba(210,205,220,0.65);
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+
+    -fx-padding: 0 14 0 14;
+
+    -fx-text-fill: #2d4274;
+    -fx-font-size: 12px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.room-secondary-btn:hover {
+    -fx-background-color: rgba(255,255,255,0.88);
+    -fx-border-color: #6fc7ff;
+}
+
+/* =========================================================
+   CHOICEBOX POPUP
+   ========================================================= */
+
+.rooms-filter .context-menu {
+    -fx-background-color: rgba(255,253,248,0.98);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(210,205,220,0.70);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+
+    -fx-padding: 4;
+}
+
+.rooms-filter .menu-item {
+    -fx-background-color: transparent;
+    -fx-background-radius: 8;
+}
+
+.rooms-filter .menu-item .label {
+    -fx-text-fill: #1d2a57;
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+}
+
+.rooms-filter .menu-item:focused {
+    -fx-background-color: rgba(238,232,255,0.92);
+}
+
+.rooms-filter .menu-item:focused .label {
+    -fx-text-fill: #1d2a57;
+}
+
+/* =========================================================
+   DIÁLOGOS DE SALAS
+   ========================================================= */
+
+.rooms-dialog-pane {
+    -fx-background-color: rgba(255,253,248,0.98);
+    -fx-background-radius: 20;
+
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 20;
+
+    -fx-padding: 18;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.18), 20, 0.18, 0, 6);
+    -fx-font-family: "Segoe UI";
+}
+
+.rooms-dialog-pane .header-panel {
+    -fx-background-color: transparent;
+}
+
+.rooms-dialog-pane .content {
+    -fx-padding: 10 0 8 0;
+}
+
+.rooms-dialog-pane .label {
+    -fx-text-fill: #1d2a57;
+}
+
+.rooms-modal-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.rooms-modal-subtitle {
+    -fx-font-size: 13.5px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #5f6b8b;
+}
+
+.rooms-modal-field {
+    -fx-min-height: 42;
+    -fx-pref-height: 42;
+
+    -fx-background-color: rgba(255,255,255,0.92);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1.1;
+    -fx-border-radius: 12;
+
+    -fx-padding: 0 12 0 12;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #1d2a57;
+    -fx-prompt-text-fill: #9aa3b8;
+
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.rooms-modal-field:focused {
+    -fx-background-color: rgba(255,255,255,0.98);
+    -fx-border-color: #6fc7ff;
+    -fx-effect: dropshadow(gaussian, rgba(111,199,255,0.24), 10, 0.16, 0, 0);
+}
+
+.rooms-dialog-primary-button,
+.rooms-dialog-secondary-button {
+    -fx-min-height: 38;
+    -fx-pref-height: 38;
+
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+
+    -fx-padding: 0 18 0 18;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.rooms-dialog-primary-button {
+    -fx-background-color: rgba(186,210,248,0.92);
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-text-fill: #1d2a57;
+}
+
+.rooms-dialog-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.72);
+    -fx-border-color: rgba(210,205,220,0.70);
+    -fx-text-fill: #2d4274;
+}
+
+.rooms-dialog-primary-button:hover,
+.rooms-dialog-secondary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.96);
+    -fx-border-color: #6fc7ff;
+}
+
+/* =========================================================
+   NIGHT STUDY - FIX FINAL SALAS
+   ========================================================= */
+
+.theme-night-study .rooms-dialog-pane {
+    -fx-background-color: rgba(10,18,38,0.98);
+    -fx-border-color: rgba(190,205,255,0.22);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.36), 22, 0.18, 0, 8);
+}
+
+.theme-night-study .rooms-dialog-pane .label,
+.theme-night-study .rooms-modal-title {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .rooms-modal-subtitle {
+    -fx-text-fill: #b9c4e8;
+}
+
+.theme-night-study .rooms-modal-field {
+    -fx-background-color: rgba(255,255,255,0.08);
+    -fx-border-color: rgba(190,205,255,0.22);
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #aab4cf;
+}
+
+.theme-night-study .rooms-modal-field:focused {
+    -fx-background-color: rgba(255,255,255,0.10);
+    -fx-border-color: #8ea7ff;
+    -fx-effect: dropshadow(gaussian, rgba(124,109,255,0.24), 10, 0.16, 0, 0);
+}
+
+.theme-night-study .room-secondary-btn {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.16);
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study .room-secondary-btn:hover {
+    -fx-background-color: rgba(124,109,255,0.18);
+    -fx-border-color: rgba(142,167,255,0.40);
+}
+
+.theme-night-study .rooms-dialog-primary-button {
+    -fx-background-color: rgba(124,109,255,0.30);
+    -fx-border-color: #8ea7ff;
+    -fx-text-fill: #ffffff;
+}
+
+.theme-night-study .rooms-dialog-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.16);
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study .rooms-dialog-primary-button:hover,
+.theme-night-study .rooms-dialog-secondary-button:hover {
+    -fx-background-color: rgba(124,109,255,0.18);
+    -fx-border-color: rgba(142,167,255,0.40);
+}
+
+.theme-night-study .rooms-filter .context-menu {
+    -fx-background-color: #101a33;
+    -fx-border-color: rgba(190,205,255,0.18);
+}
+
+.theme-night-study .rooms-filter .menu-item .label {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .rooms-filter .menu-item:focused {
+    -fx-background-color: rgba(124,109,255,0.24);
+}
+
+.theme-night-study .rooms-filter .menu-item:focused .label {
+    -fx-text-fill: #ffffff;
+}
+
+/* =========================================================
+   SOFT ACADEMIC / CLASSIC PASTEL - AJUSTE DE BOTÓN SECUNDARIO
+   ========================================================= */
+
+.theme-soft-academic .room-secondary-btn {
+    -fx-background-color: rgba(255,250,239,0.90);
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-text-fill: #2f3b59;
+}
+
+.theme-soft-academic .room-secondary-btn:hover {
+    -fx-background-color: rgba(255,255,255,0.94);
+}
+
+.theme-classic-pastel .room-secondary-btn {
+    -fx-background-color: rgba(255,255,255,0.52);
+    -fx-border-color: rgba(210,205,220,0.58);
+    -fx-text-fill: #2f3b59;
+}
+
+.theme-classic-pastel .room-secondary-btn:hover {
+    -fx-background-color: rgba(255,255,255,0.78);
+}
+
+/* =========================================================
+   SALAS DE ESTUDIO - BOTÓN ELIMINAR SALA
+   ========================================================= */
+
+.room-danger-btn {
+    -fx-min-height: 34;
+    -fx-pref-height: 34;
+
+    -fx-background-color: rgba(255,219,230,0.88);
+    -fx-background-radius: 10;
+
+    -fx-border-color: rgba(255,255,255,0.80);
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+
+    -fx-padding: 0 14 0 14;
+
+    -fx-text-fill: #c8435d;
+    -fx-font-size: 12px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.room-danger-btn:hover {
+    -fx-background-color: rgba(255,200,215,0.96);
+    -fx-border-color: rgba(200,67,93,0.32);
+}
+
+.room-danger-btn:pressed {
+    -fx-opacity: 0.88;
+}
+
+/* Botón peligro dentro de diálogos */
+.rooms-dialog-danger-button {
+    -fx-min-height: 38;
+    -fx-pref-height: 38;
+
+    -fx-background-color: rgba(255,219,230,0.92);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(200,67,93,0.25);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+
+    -fx-padding: 0 18 0 18;
+
+    -fx-text-fill: #c8435d;
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.rooms-dialog-danger-button:hover {
+    -fx-background-color: rgba(255,200,215,0.96);
+    -fx-border-color: rgba(200,67,93,0.38);
+}
+
+/* Night Study */
+.theme-night-study .room-danger-btn {
+    -fx-background-color: rgba(255,110,140,0.16);
+    -fx-border-color: rgba(255,110,140,0.28);
+    -fx-text-fill: #ffb4c4;
+}
+
+.theme-night-study .room-danger-btn:hover {
+    -fx-background-color: rgba(255,110,140,0.24);
+    -fx-border-color: rgba(255,179,196,0.45);
+}
+
+.theme-night-study .rooms-dialog-danger-button {
+    -fx-background-color: rgba(255,110,140,0.18);
+    -fx-border-color: rgba(255,110,140,0.36);
+    -fx-text-fill: #ffb4c4;
+}
+
+.theme-night-study .rooms-dialog-danger-button:hover {
+    -fx-background-color: rgba(255,110,140,0.26);
+    -fx-border-color: rgba(255,179,196,0.50);
+}
+
+/* =========================================================
+   SALAS - FIX DEFINITIVO DIÁLOGOS / ALERTAS / TEMA OSCURO
+   Debe ir al final de chat.css
+   ========================================================= */
+
+.rooms-dialog-pane {
+    -fx-background-color: rgba(255,253,248,0.98);
+    -fx-background-radius: 22;
+
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 22;
+
+    -fx-padding: 18;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.18), 22, 0.18, 0, 6);
+    -fx-font-family: "Segoe UI";
+}
+
+.rooms-dialog-pane > .content,
+.rooms-dialog-pane > .button-bar > .container,
+.rooms-dialog-pane .header-panel {
+    -fx-background-color: transparent;
+}
+
+.rooms-dialog-pane .label,
+.rooms-dialog-pane > .content.label {
+    -fx-text-fill: #1d2a57;
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+}
+
+.rooms-dialog-pane .header-panel .label {
+    -fx-text-fill: #1d2a57;
+    -fx-font-size: 16px;
+    -fx-font-weight: 900;
+}
+
+.rooms-modal-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.rooms-modal-subtitle {
+    -fx-font-size: 13.5px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #5f6b8b;
+}
+
+.rooms-modal-field {
+    -fx-min-height: 42;
+    -fx-pref-height: 42;
+
+    -fx-background-color: rgba(255,255,255,0.92);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1.1;
+    -fx-border-radius: 12;
+
+    -fx-padding: 0 12 0 12;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #1d2a57;
+    -fx-prompt-text-fill: #9aa3b8;
+
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.rooms-modal-field:focused {
+    -fx-background-color: rgba(255,255,255,0.98);
+    -fx-border-color: #6fc7ff;
+    -fx-effect: dropshadow(gaussian, rgba(111,199,255,0.24), 10, 0.16, 0, 0);
+}
+
+.rooms-dialog-primary-button,
+.rooms-dialog-secondary-button,
+.rooms-dialog-danger-button {
+    -fx-min-height: 38;
+    -fx-pref-height: 38;
+
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+
+    -fx-padding: 0 18 0 18;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.rooms-dialog-primary-button {
+    -fx-background-color: rgba(186,210,248,0.92);
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-text-fill: #1d2a57;
+}
+
+.rooms-dialog-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.72);
+    -fx-border-color: rgba(210,205,220,0.70);
+    -fx-text-fill: #2d4274;
+}
+
+.rooms-dialog-danger-button {
+    -fx-background-color: rgba(255,219,230,0.92);
+    -fx-border-color: rgba(200,67,93,0.25);
+    -fx-text-fill: #c8435d;
+}
+
+.rooms-dialog-primary-button:hover,
+.rooms-dialog-secondary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.96);
+    -fx-border-color: #6fc7ff;
+}
+
+.rooms-dialog-danger-button:hover {
+    -fx-background-color: rgba(255,200,215,0.96);
+    -fx-border-color: rgba(200,67,93,0.38);
+}
+
+.rooms-dialog-primary-button:disabled,
+.rooms-dialog-secondary-button:disabled,
+.rooms-dialog-danger-button:disabled {
+    -fx-opacity: 0.55;
+}
+
+
+/* =========================================================
+   NIGHT STUDY - MISMO NODO: theme-night-study + rooms-dialog-pane
+   ========================================================= */
+
+.theme-night-study.rooms-dialog-pane {
+    -fx-background-color: rgba(10,18,38,0.98);
+    -fx-background-radius: 22;
+
+    -fx-border-color: rgba(190,205,255,0.22);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 22;
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.40), 24, 0.20, 0, 8);
+}
+
+.theme-night-study.rooms-dialog-pane > .content,
+.theme-night-study.rooms-dialog-pane > .button-bar > .container,
+.theme-night-study.rooms-dialog-pane .header-panel {
+    -fx-background-color: transparent;
+}
+
+.theme-night-study.rooms-dialog-pane .label,
+.theme-night-study.rooms-dialog-pane > .content.label,
+.theme-night-study.rooms-dialog-pane .header-panel .label,
+.theme-night-study.rooms-dialog-pane .rooms-modal-title {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study.rooms-dialog-pane .rooms-modal-subtitle {
+    -fx-text-fill: #b9c4e8;
+}
+
+.theme-night-study.rooms-dialog-pane .rooms-modal-field {
+    -fx-background-color: rgba(255,255,255,0.08);
+    -fx-border-color: rgba(190,205,255,0.22);
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #aab4cf;
+}
+
+.theme-night-study.rooms-dialog-pane .rooms-modal-field:focused {
+    -fx-background-color: rgba(255,255,255,0.10);
+    -fx-border-color: #8ea7ff;
+    -fx-effect: dropshadow(gaussian, rgba(124,109,255,0.24), 10, 0.16, 0, 0);
+}
+
+.theme-night-study.rooms-dialog-pane .rooms-dialog-primary-button {
+    -fx-background-color: rgba(124,109,255,0.30);
+    -fx-border-color: #8ea7ff;
+    -fx-text-fill: #ffffff;
+}
+
+.theme-night-study.rooms-dialog-pane .rooms-dialog-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.16);
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study.rooms-dialog-pane .rooms-dialog-danger-button {
+    -fx-background-color: rgba(255,110,140,0.18);
+    -fx-border-color: rgba(255,110,140,0.36);
+    -fx-text-fill: #ffb4c4;
+}
+
+.theme-night-study.rooms-dialog-pane .rooms-dialog-primary-button:hover,
+.theme-night-study.rooms-dialog-pane .rooms-dialog-secondary-button:hover {
+    -fx-background-color: rgba(124,109,255,0.18);
+    -fx-border-color: rgba(142,167,255,0.40);
+}
+
+.theme-night-study.rooms-dialog-pane .rooms-dialog-danger-button:hover {
+    -fx-background-color: rgba(255,110,140,0.26);
+    -fx-border-color: rgba(255,179,196,0.50);
+}
+
+.theme-night-study.rooms-dialog-pane .rooms-dialog-primary-button:disabled {
+    -fx-background-color: rgba(124,109,255,0.18);
+    -fx-border-color: rgba(142,167,255,0.22);
+    -fx-text-fill: rgba(255,255,255,0.72);
+    -fx-opacity: 1;
+}

@@ -1,0 +1,31 @@
+/* =========================================================
+   APP BASE
+   ========================================================= */
+
+.app-root {
+    -fx-font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.main,
+.content-area {
+    -fx-background-color: transparent;
+}
+
+/* botones generales */
+.primary-button {
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-font-size: 13px;
+    -fx-font-weight: 800;
+    -fx-padding: 10 16 10 16;
+    -fx-cursor: hand;
+}
+
+.secondary-button {
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+    -fx-padding: 10 16 10 16;
+    -fx-cursor: hand;
+}

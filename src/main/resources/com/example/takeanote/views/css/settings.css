@@ -1,0 +1,807 @@
+/* =========================================================
+   SETTINGS / AJUSTES - TAKE A NOTE
+   Compatible con:
+   - theme-classic-pastel
+   - theme-soft-academic
+   - theme-night-study
+   ========================================================= */
+
+
+/* =========================================================
+   01. BASE
+   ========================================================= */
+
+.settings-scroll,
+.settings-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+}
+
+.settings-scroll .corner {
+    -fx-background-color: transparent;
+}
+
+.settings-scroll .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 8;
+    -fx-padding: 6 2 6 0;
+}
+
+.settings-scroll .scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+.settings-scroll .scroll-bar:vertical .thumb {
+    -fx-background-color: rgba(88,108,160,0.30);
+    -fx-background-radius: 999;
+}
+
+.settings-scroll .scroll-bar:horizontal {
+    -fx-opacity: 0;
+    -fx-pref-height: 0;
+    -fx-max-height: 0;
+}
+
+.settings-root {
+    -fx-background-color: transparent;
+    -fx-spacing: 18;
+    -fx-alignment: top-center;
+    -fx-fill-width: false;
+    -fx-font-family: "Segoe UI";
+
+    -fx-pref-width: 920;
+    -fx-max-width: 920;
+}
+
+
+/* =========================================================
+   02. CABECERA
+   ========================================================= */
+
+.settings-title {
+    -fx-font-size: 34px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+    -fx-padding: 0 0 4 0;
+}
+
+
+/* =========================================================
+   03. TARJETAS
+   ========================================================= */
+
+.settings-card {
+    -fx-background-color: rgba(255,253,248,0.74);
+    -fx-background-radius: 22;
+
+    -fx-border-color: rgba(255,255,255,0.86);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 22;
+
+    -fx-padding: 20;
+    -fx-spacing: 12;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.13), 16, 0.14, 0, 4);
+
+    -fx-pref-width: 760;
+    -fx-max-width: 760;
+}
+
+.settings-card:hover {
+    -fx-background-color: rgba(255,255,255,0.82);
+}
+
+.settings-section-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+    -fx-padding: 0 0 6 0;
+}
+
+
+/* =========================================================
+   04. CAMPOS
+   Reutiliza modern-field y modern-combo porque ya están en el FXML
+   ========================================================= */
+
+.settings-card .modern-field,
+.settings-card .modern-combo {
+    -fx-min-height: 40;
+    -fx-pref-height: 40;
+
+    -fx-background-color: rgba(255,255,255,0.82);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(210,205,220,0.65);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+
+    -fx-padding: 0 12 0 12;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+
+    -fx-text-fill: #1d2a57;
+    -fx-prompt-text-fill: #8b94aa;
+}
+
+.settings-card .modern-field:focused,
+.settings-card .modern-combo:focused {
+    -fx-background-color: rgba(255,255,255,0.96);
+    -fx-border-color: #6d66a3;
+    -fx-effect: dropshadow(gaussian, rgba(109,102,163,0.18), 8, 0.16, 0, 0);
+}
+
+.settings-card .modern-combo > .list-cell {
+    -fx-text-fill: #1d2a57;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+}
+
+.settings-card .modern-combo > .arrow-button > .arrow {
+    -fx-background-color: #5f56b3;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: rgba(255,253,248,0.98);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(210,205,220,0.65);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+
+    -fx-padding: 4;
+}
+
+.combo-box-popup .list-cell {
+    -fx-background-color: transparent;
+    -fx-background-radius: 9;
+
+    -fx-padding: 8 10 8 10;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #1d2a57;
+}
+
+.combo-box-popup .list-cell:hover,
+.combo-box-popup .list-cell:filled:selected {
+    -fx-background-color: rgba(224,238,255,0.92);
+    -fx-text-fill: #2477c8;
+}
+
+
+/* =========================================================
+   05. BOTONES
+   Reutiliza primary-button porque ya está en el FXML
+   ========================================================= */
+
+.settings-card .primary-button {
+    -fx-min-height: 38;
+    -fx-pref-height: 38;
+    -fx-max-height: 38;
+
+    -fx-background-color: rgba(186,210,248,0.92);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(255,255,255,0.88);
+    -fx-border-width: 1.1;
+    -fx-border-radius: 12;
+
+    -fx-padding: 0 18 0 18;
+
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+
+    -fx-cursor: hand;
+}
+
+.settings-card .primary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.86);
+    -fx-border-color: #6fc7ff;
+}
+
+.settings-card .primary-button:pressed {
+    -fx-opacity: 0.88;
+    -fx-translate-y: 1;
+}
+
+
+/* =========================================================
+   06. CLASSIC PASTEL
+   ========================================================= */
+
+.theme-classic-pastel .settings-title,
+.theme-classic-pastel .settings-section-title {
+    -fx-text-fill: #1d2a57;
+}
+
+.theme-classic-pastel .settings-card {
+    -fx-background-color: rgba(255,253,248,0.74);
+    -fx-border-color: rgba(255,255,255,0.86);
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.13), 16, 0.14, 0, 4);
+}
+
+.theme-classic-pastel .settings-card .modern-field,
+.theme-classic-pastel .settings-card .modern-combo {
+    -fx-background-color: rgba(255,255,255,0.82);
+    -fx-border-color: rgba(210,205,220,0.65);
+    -fx-text-fill: #1d2a57;
+    -fx-prompt-text-fill: #8b94aa;
+}
+
+.theme-classic-pastel .settings-card .modern-combo > .arrow-button > .arrow {
+    -fx-background-color: #5f56b3;
+}
+
+.theme-classic-pastel .settings-card .primary-button {
+    -fx-background-color: rgba(186,210,248,0.92);
+    -fx-border-color: rgba(255,255,255,0.88);
+    -fx-text-fill: #1d2a57;
+}
+
+
+/* =========================================================
+   07. SOFT ACADEMIC
+   ========================================================= */
+
+.theme-soft-academic .settings-title,
+.theme-soft-academic .settings-section-title {
+    -fx-text-fill: #2b3047;
+}
+
+.theme-soft-academic .settings-card {
+    -fx-background-color: rgba(255,250,239,0.76);
+    -fx-border-color: rgba(255,255,255,0.88);
+    -fx-effect: dropshadow(gaussian, rgba(80,80,120,0.13), 16, 0.14, 0, 4);
+}
+
+.theme-soft-academic .settings-card:hover {
+    -fx-background-color: rgba(255,250,239,0.88);
+}
+
+.theme-soft-academic .settings-card .modern-field,
+.theme-soft-academic .settings-card .modern-combo {
+    -fx-background-color: rgba(255,255,255,0.72);
+    -fx-border-color: rgba(210,205,220,0.65);
+    -fx-text-fill: #2b3047;
+    -fx-prompt-text-fill: #7d7890;
+}
+
+.theme-soft-academic .settings-card .modern-field:focused,
+.theme-soft-academic .settings-card .modern-combo:focused {
+    -fx-border-color: #6d66a3;
+}
+
+.theme-soft-academic .settings-card .modern-combo > .list-cell {
+    -fx-text-fill: #2b3047;
+}
+
+.theme-soft-academic .settings-card .modern-combo > .arrow-button > .arrow {
+    -fx-background-color: #6d66a3;
+}
+
+.theme-soft-academic .settings-card .primary-button {
+    -fx-background-color: rgba(240,236,255,0.92);
+    -fx-border-color: #6d66a3;
+    -fx-text-fill: #2f3b59;
+}
+
+.theme-soft-academic .settings-card .primary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.86);
+}
+
+
+/* =========================================================
+   08. NIGHT STUDY
+   ========================================================= */
+
+.theme-night-study .settings-title,
+.theme-night-study .settings-section-title {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .settings-card {
+    -fx-background-color: rgba(10,18,38,0.72);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.32), 24, 0.18, 0, 6);
+}
+
+.theme-night-study .settings-card:hover {
+    -fx-background-color: rgba(10,18,38,0.82);
+}
+
+.theme-night-study .settings-card .modern-field,
+.theme-night-study .settings-card .modern-combo {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.14);
+    -fx-text-fill: #f7f2ff;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+.theme-night-study .settings-card .modern-field:focused,
+.theme-night-study .settings-card .modern-combo:focused {
+    -fx-border-color: #8ea7ff;
+    -fx-effect: dropshadow(gaussian, rgba(142,167,255,0.18), 8, 0.16, 0, 0);
+}
+
+.theme-night-study .settings-card .modern-combo > .list-cell {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .settings-card .modern-combo > .arrow-button > .arrow {
+    -fx-background-color: #dfe7ff;
+}
+
+.theme-night-study .combo-box-popup .list-view {
+    -fx-background-color: #111a33;
+    -fx-border-color: rgba(190,205,255,0.18);
+}
+
+.theme-night-study .combo-box-popup .list-cell {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .combo-box-popup .list-cell:hover,
+.theme-night-study .combo-box-popup .list-cell:filled:selected {
+    -fx-background-color: rgba(124,109,255,0.24);
+    -fx-text-fill: #ffffff;
+}
+
+.theme-night-study .settings-card .primary-button {
+    -fx-background-color: rgba(124,109,255,0.24);
+    -fx-border-color: #8ea7ff;
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study .settings-card .primary-button:hover {
+    -fx-background-color: rgba(124,109,255,0.34);
+}
+
+/* =========================================================
+   SETTINGS - DESCRIPCIÓN Y BOTÓN ELIMINAR USUARIO
+   Debe ir al final del archivo
+   ========================================================= */
+
+.settings-description {
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #5f6b8b;
+    -fx-line-spacing: 2;
+}
+
+.settings-card .danger-button {
+    -fx-min-height: 40;
+    -fx-pref-height: 40;
+    -fx-max-height: 40;
+
+    -fx-background-color: rgba(255,219,230,0.90);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(200,67,93,0.26);
+    -fx-border-width: 1.1;
+    -fx-border-radius: 12;
+
+    -fx-padding: 0 18 0 18;
+
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #c8435d;
+
+    -fx-cursor: hand;
+}
+
+.settings-card .danger-button:hover {
+    -fx-background-color: rgba(255,200,215,0.98);
+    -fx-border-color: rgba(200,67,93,0.42);
+}
+
+.settings-card .danger-button:pressed {
+    -fx-opacity: 0.88;
+    -fx-translate-y: 1;
+}
+
+.settings-card .danger-button:disabled {
+    -fx-opacity: 0.55;
+}
+
+
+/* =========================================================
+   CLASSIC PASTEL - DELETE USER
+   ========================================================= */
+
+.theme-classic-pastel .settings-description {
+    -fx-text-fill: #5f6b8b;
+}
+
+.theme-classic-pastel .settings-card .danger-button {
+    -fx-background-color: rgba(255,219,230,0.92);
+    -fx-border-color: rgba(200,67,93,0.26);
+    -fx-text-fill: #c8435d;
+}
+
+.theme-classic-pastel .settings-card .danger-button:hover {
+    -fx-background-color: rgba(255,200,215,0.98);
+    -fx-border-color: rgba(200,67,93,0.42);
+}
+
+
+/* =========================================================
+   SOFT ACADEMIC - DELETE USER
+   ========================================================= */
+
+.theme-soft-academic .settings-description {
+    -fx-text-fill: #6b6258;
+}
+
+.theme-soft-academic .settings-card .danger-button {
+    -fx-background-color: rgba(242,214,214,0.92);
+    -fx-border-color: rgba(159,52,52,0.28);
+    -fx-text-fill: #9f3434;
+}
+
+.theme-soft-academic .settings-card .danger-button:hover {
+    -fx-background-color: rgba(247,224,224,0.98);
+    -fx-border-color: rgba(159,52,52,0.42);
+}
+
+
+/* =========================================================
+   NIGHT STUDY - DELETE USER
+   ========================================================= */
+
+.theme-night-study .settings-description {
+    -fx-text-fill: #b9c4e8;
+}
+
+.theme-night-study .settings-card .danger-button {
+    -fx-background-color: rgba(255,110,140,0.16);
+    -fx-border-color: rgba(255,110,140,0.34);
+    -fx-text-fill: #ffb4c4;
+}
+
+.theme-night-study .settings-card .danger-button:hover {
+    -fx-background-color: rgba(255,110,140,0.24);
+    -fx-border-color: rgba(255,179,196,0.52);
+}
+
+.theme-night-study .settings-card .danger-button:pressed {
+    -fx-background-color: rgba(255,110,140,0.30);
+}
+
+/* =========================================================
+   SETTINGS - DIÁLOGOS / ALERTAS
+   ========================================================= */
+
+.settings-dialog-pane {
+    -fx-background-color: rgba(255,253,248,0.98);
+    -fx-background-radius: 22;
+
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 22;
+
+    -fx-padding: 18;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.20), 22, 0.18, 0, 7);
+    -fx-font-family: "Segoe UI";
+}
+
+.settings-dialog-pane > .header-panel {
+    -fx-background-color: transparent;
+    -fx-padding: 14 18 8 18;
+}
+
+.settings-dialog-pane > .header-panel .label {
+    -fx-font-size: 17px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.settings-dialog-pane > .content.label {
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #2f3b59;
+    -fx-padding: 12 18 12 18;
+}
+
+.settings-dialog-pane .content {
+    -fx-padding: 12 18 12 18;
+}
+
+.settings-dialog-pane .label {
+    -fx-text-fill: #1d2a57;
+}
+
+.settings-dialog-pane .text-field {
+    -fx-min-height: 40;
+    -fx-pref-height: 40;
+
+    -fx-background-color: rgba(255,255,255,0.92);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1.1;
+    -fx-border-radius: 12;
+
+    -fx-padding: 0 12 0 12;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #1d2a57;
+    -fx-prompt-text-fill: #8b94aa;
+}
+
+.settings-dialog-pane .text-field:focused {
+    -fx-background-color: rgba(255,255,255,0.98);
+    -fx-border-color: #6fc7ff;
+    -fx-effect: dropshadow(gaussian, rgba(111,199,255,0.24), 10, 0.16, 0, 0);
+}
+
+.settings-dialog-pane > .button-bar > .container {
+    -fx-padding: 12 18 16 18;
+}
+
+.settings-dialog-pane .button {
+    -fx-min-height: 38;
+    -fx-pref-height: 38;
+
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+
+    -fx-padding: 0 20 0 20;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.settings-dialog-primary-button {
+    -fx-background-color: rgba(186,210,248,0.92);
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-text-fill: #1d2a57;
+}
+
+.settings-dialog-primary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.96);
+    -fx-border-color: #6fc7ff;
+}
+
+.settings-dialog-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.72);
+    -fx-border-color: rgba(210,205,220,0.70);
+    -fx-text-fill: #2d4274;
+}
+
+.settings-dialog-secondary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.94);
+    -fx-border-color: #6fc7ff;
+}
+
+.settings-dialog-danger-button {
+    -fx-background-color: rgba(255,219,230,0.95);
+    -fx-border-color: rgba(255,128,160,0.72);
+    -fx-text-fill: #c8435d;
+}
+
+.settings-dialog-danger-button:hover {
+    -fx-background-color: rgba(255,200,218,0.98);
+    -fx-border-color: #ff6b8f;
+}
+
+/* =========================================================
+   SETTINGS - DIÁLOGOS NIGHT STUDY
+   ========================================================= */
+
+.theme-night-study.settings-dialog-pane,
+.theme-night-study .settings-dialog-pane {
+    -fx-background-color: rgba(10,18,38,0.98);
+    -fx-border-color: rgba(190,205,255,0.22);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.38), 24, 0.18, 0, 8);
+}
+
+.theme-night-study.settings-dialog-pane > .header-panel,
+.theme-night-study .settings-dialog-pane > .header-panel {
+    -fx-background-color: transparent;
+}
+
+.theme-night-study.settings-dialog-pane > .header-panel .label,
+.theme-night-study .settings-dialog-pane > .header-panel .label,
+.theme-night-study.settings-dialog-pane > .content.label,
+.theme-night-study .settings-dialog-pane > .content.label,
+.theme-night-study.settings-dialog-pane .label,
+.theme-night-study .settings-dialog-pane .label {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study.settings-dialog-pane .text-field,
+.theme-night-study .settings-dialog-pane .text-field {
+    -fx-background-color: rgba(255,255,255,0.08);
+    -fx-border-color: rgba(190,205,255,0.22);
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+.theme-night-study.settings-dialog-pane .text-field:focused,
+.theme-night-study .settings-dialog-pane .text-field:focused {
+    -fx-background-color: rgba(255,255,255,0.11);
+    -fx-border-color: #8ea7ff;
+    -fx-effect: dropshadow(gaussian, rgba(142,167,255,0.24), 10, 0.16, 0, 0);
+}
+
+.theme-night-study .settings-dialog-primary-button,
+.theme-night-study.settings-dialog-pane .settings-dialog-primary-button {
+    -fx-background-color: rgba(124,109,255,0.28);
+    -fx-border-color: #8ea7ff;
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .settings-dialog-primary-button:hover,
+.theme-night-study.settings-dialog-pane .settings-dialog-primary-button:hover {
+    -fx-background-color: rgba(124,109,255,0.40);
+}
+
+.theme-night-study .settings-dialog-secondary-button,
+.theme-night-study.settings-dialog-pane .settings-dialog-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study .settings-dialog-secondary-button:hover,
+.theme-night-study.settings-dialog-pane .settings-dialog-secondary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.12);
+    -fx-border-color: rgba(142,167,255,0.40);
+}
+
+.theme-night-study .settings-dialog-danger-button,
+.theme-night-study.settings-dialog-pane .settings-dialog-danger-button {
+    -fx-background-color: rgba(255,110,140,0.18);
+    -fx-border-color: rgba(255,110,140,0.42);
+    -fx-text-fill: #ffb3c4;
+}
+
+.theme-night-study .settings-dialog-danger-button:hover,
+.theme-night-study.settings-dialog-pane .settings-dialog-danger-button:hover {
+    -fx-background-color: rgba(255,110,140,0.26);
+    -fx-border-color: rgba(255,150,175,0.72);
+}
+
+/* =========================================================
+   SETTINGS - DIÁLOGOS / ALERTAS
+   ========================================================= */
+
+.settings-dialog-pane {
+    -fx-background-color: rgba(255,253,248,0.98);
+    -fx-background-radius: 22;
+
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 22;
+
+    -fx-padding: 20;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.22), 24, 0.18, 0, 8);
+    -fx-font-family: "Segoe UI";
+}
+
+.settings-dialog-pane > .content.label {
+    -fx-font-size: 14px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #1d2a57;
+    -fx-padding: 18 20 10 20;
+}
+
+.settings-dialog-pane .header-panel {
+    -fx-background-color: transparent;
+}
+
+.settings-dialog-pane .header-panel .label {
+    -fx-font-size: 17px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.settings-dialog-pane > .button-bar > .container {
+    -fx-padding: 12 20 18 20;
+}
+
+.settings-dialog-primary-button,
+.settings-dialog-secondary-button,
+.settings-dialog-danger-button {
+    -fx-min-height: 38;
+    -fx-pref-height: 38;
+
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+
+    -fx-padding: 0 22 0 22;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.settings-dialog-primary-button {
+    -fx-background-color: rgba(186,210,248,0.96);
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-text-fill: #1d2a57;
+}
+
+.settings-dialog-primary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.96);
+    -fx-border-color: #6fc7ff;
+}
+
+.settings-dialog-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.78);
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-text-fill: #2d4274;
+}
+
+.settings-dialog-secondary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.96);
+    -fx-border-color: #6fc7ff;
+}
+
+.settings-dialog-danger-button {
+    -fx-background-color: rgba(255,219,230,0.90);
+    -fx-border-color: rgba(255,120,150,0.35);
+    -fx-text-fill: #b4233f;
+}
+
+.settings-dialog-danger-button:hover {
+    -fx-background-color: rgba(255,200,216,0.96);
+    -fx-border-color: rgba(255,120,150,0.65);
+}
+
+/* NIGHT STUDY */
+.theme-night-study.settings-dialog-pane {
+    -fx-background-color: rgba(10,18,38,0.98);
+    -fx-border-color: rgba(190,205,255,0.22);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.36), 24, 0.18, 0, 8);
+}
+
+.theme-night-study.settings-dialog-pane > .content.label,
+.theme-night-study.settings-dialog-pane .header-panel .label {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .settings-dialog-primary-button,
+.theme-night-study.settings-dialog-pane .settings-dialog-primary-button {
+    -fx-background-color: rgba(124,109,255,0.30);
+    -fx-border-color: #8ea7ff;
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .settings-dialog-primary-button:hover,
+.theme-night-study.settings-dialog-pane .settings-dialog-primary-button:hover {
+    -fx-background-color: rgba(124,109,255,0.42);
+    -fx-border-color: rgba(142,167,255,0.70);
+}
+
+.theme-night-study .settings-dialog-secondary-button,
+.theme-night-study.settings-dialog-pane .settings-dialog-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study .settings-dialog-secondary-button:hover,
+.theme-night-study.settings-dialog-pane .settings-dialog-secondary-button:hover {
+    -fx-background-color: rgba(124,109,255,0.18);
+    -fx-border-color: rgba(142,167,255,0.40);
+}
+
+.theme-night-study .settings-dialog-danger-button,
+.theme-night-study.settings-dialog-pane .settings-dialog-danger-button {
+    -fx-background-color: rgba(255,110,140,0.18);
+    -fx-border-color: rgba(255,110,140,0.36);
+    -fx-text-fill: #ffb4b4;
+}

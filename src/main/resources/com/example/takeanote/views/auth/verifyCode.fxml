@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.example.takeanote.controller.login.VerifyCodeController"
+           fx:id="root"
+           stylesheets="@login.css"
+           styleClass="app-root auth-root">
+
+    <children>
+        <ImageView fx:id="backgroundImage"
+                   preserveRatio="false"
+                   smooth="true"
+                   fitWidth="1280"
+                   fitHeight="720"/>
+
+        <Pane fx:id="overlay" styleClass="auth-overlay"/>
+
+        <StackPane styleClass="auth-circle">
+            <children>
+                <VBox fx:id="authCard"
+                      alignment="CENTER"
+                      spacing="12"
+                      maxWidth="340"
+                      styleClass="auth-card">
+
+                    <padding>
+                        <Insets top="26" right="28" bottom="26" left="28"/>
+                    </padding>
+
+                    <Label text="%verify.title" styleClass="auth-title"/>
+
+                    <Label fx:id="infoLabel"
+                           text="%verify.info"
+                           styleClass="auth-info"
+                           wrapText="true"
+                           maxWidth="280"/>
+
+                    <TextField fx:id="verificationCodeField"
+                               promptText="%verify.code"
+                               styleClass="auth-input"
+                               maxWidth="280"/>
+
+                    <Button fx:id="verifyButton"
+                            text="%verify.button"
+                            onAction="#onVerifyCode"
+                            styleClass="auth-primary-button"
+                            maxWidth="280"/>
+
+                    <Button fx:id="resendCodeButton"
+                            text="%verify.resend"
+                            onAction="#onResendCode"
+                            styleClass="auth-link-button"/>
+
+                    <Button text="%verify.backToLogin"
+                            onAction="#goLogin"
+                            styleClass="auth-link-button"
+                            maxWidth="220"/>
+
+                    <Label fx:id="messageLabel"
+                           styleClass="auth-error"
+                           wrapText="true"
+                           maxWidth="280"/>
+                </VBox>
+            </children>
+        </StackPane>
+    </children>
+</StackPane>

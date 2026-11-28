@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.Tooltip?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.web.WebView?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.takeanote.controller.chat.SalaChatController"
+            fx:id="mainContainer"
+            stylesheets="@../css/chat.css">
+
+    <styleClass>
+        <String fx:value="app-root"/>
+    </styleClass>
+
+    <top>
+        <HBox spacing="20" alignment="CENTER_LEFT">
+
+            <styleClass>
+                <String fx:value="rooms-toolbar"/>
+            </styleClass>
+
+            <Button text="←"
+                    onAction="#onBack">
+                <styleClass>
+                    <String fx:value="calendar-nav-btn"/>
+                </styleClass>
+            </Button>
+
+            <VBox spacing="5">
+                <HBox spacing="6" alignment="CENTER_LEFT">
+                    <Label fx:id="roomTitle"
+                           text="%chat.room.defaultTitle">
+                        <styleClass>
+                            <String fx:value="rooms-title"/>
+                        </styleClass>
+                    </Label>
+
+                    <Label text="›">
+                        <styleClass>
+                            <String fx:value="room-title-arrow"/>
+                        </styleClass>
+                    </Label>
+                </HBox>
+
+                <Label fx:id="roomTopicLabel"
+                       text="%chat.topic.defaultLabel">
+                    <styleClass>
+                        <String fx:value="rooms-subtitle"/>
+                    </styleClass>
+                </Label>
+            </VBox>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <VBox alignment="CENTER_RIGHT" spacing="4">
+                <Label fx:id="onlineCountLabel"
+                       text="%chat.online.initial">
+                    <styleClass>
+                        <String fx:value="rooms-subtitle"/>
+                    </styleClass>
+                </Label>
+
+                <Label text="%chat.online.status">
+                    <styleClass>
+                        <String fx:value="room-online-label"/>
+                    </styleClass>
+                </Label>
+            </VBox>
+
+            <BorderPane.margin>
+                <Insets top="10" right="25" bottom="10" left="25"/>
+            </BorderPane.margin>
+        </HBox>
+    </top>
+
+    <left>
+        <VBox prefWidth="360"
+              spacing="15">
+
+            <styleClass>
+                <String fx:value="room-card"/>
+            </styleClass>
+
+            <HBox alignment="CENTER_LEFT" spacing="15">
+                <Label text="%chat.files.title"
+                       style="-fx-font-size: 18px;">
+                    <styleClass>
+                        <String fx:value="rooms-title"/>
+                    </styleClass>
+                </Label>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <Button text="+"
+                        onAction="#onUploadFile">
+                    <styleClass>
+                        <String fx:value="glass-btn-round"/>
+                    </styleClass>
+
+                    <tooltip>
+                        <Tooltip text="%chat.files.uploadTooltip"/>
+                    </tooltip>
+                </Button>
+            </HBox>
+
+            <Separator opacity="0.2"/>
+
+            <ScrollPane fitToWidth="true"
+                        VBox.vgrow="ALWAYS"
+                        style="-fx-background-color: transparent; -fx-background: transparent;">
+
+                <content>
+                    <FlowPane fx:id="fileContainer"
+                              hgap="15"
+                              vgap="15"
+                              prefWrapLength="300">
+
+                        <padding>
+                            <Insets top="10" right="10" bottom="10" left="10"/>
+                        </padding>
+                    </FlowPane>
+                </content>
+            </ScrollPane>
+
+            <BorderPane.margin>
+                <Insets top="0" right="10" bottom="25" left="25"/>
+            </BorderPane.margin>
+        </VBox>
+    </left>
+
+    <center>
+        <VBox spacing="14">
+
+            <styleClass>
+                <String fx:value="room-card"/>
+                <String fx:value="chat-main-card"/>
+            </styleClass>
+
+            <HBox alignment="CENTER_LEFT" spacing="12">
+
+                <styleClass>
+                    <String fx:value="chat-header"/>
+                </styleClass>
+
+                <VBox spacing="2">
+                    <Label text="%chat.chat.title">
+                        <styleClass>
+                            <String fx:value="chat-title"/>
+                        </styleClass>
+                    </Label>
+
+                    <Label text="%chat.chat.subtitle">
+                        <styleClass>
+                            <String fx:value="chat-subtitle"/>
+                        </styleClass>
+                    </Label>
+                </VBox>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <Button text="📹"
+                        onAction="#onVideoCall">
+                    <styleClass>
+                        <String fx:value="chat-video-btn"/>
+                    </styleClass>
+
+                    <tooltip>
+                        <Tooltip text="%chat.video.tooltip"/>
+                    </tooltip>
+                </Button>
+            </HBox>
+
+            <StackPane VBox.vgrow="ALWAYS">
+
+                <styleClass>
+                    <String fx:value="chat-list-wrap"/>
+                </styleClass>
+
+                <ListView fx:id="messagesList"
+                          VBox.vgrow="ALWAYS">
+                    <styleClass>
+                        <String fx:value="chat-list"/>
+                    </styleClass>
+                </ListView>
+            </StackPane>
+
+            <HBox spacing="10" alignment="CENTER">
+
+                <styleClass>
+                    <String fx:value="chat-input-wrap"/>
+                </styleClass>
+
+                <TextField fx:id="messageField"
+                           HBox.hgrow="ALWAYS"
+                           promptText="%chat.message.placeholder">
+                    <styleClass>
+                        <String fx:value="chat-input"/>
+                    </styleClass>
+                </TextField>
+
+                <Button text="%chat.message.send"
+                        onAction="#onSend">
+                    <styleClass>
+                        <String fx:value="chat-send-btn"/>
+                    </styleClass>
+                </Button>
+            </HBox>
+
+            <BorderPane.margin>
+                <Insets top="0" right="10" bottom="25" left="10"/>
+            </BorderPane.margin>
+        </VBox>
+    </center>
+
+    <right>
+        <VBox prefWidth="320"
+              spacing="15">
+
+            <styleClass>
+                <String fx:value="room-card"/>
+            </styleClass>
+
+            <WebView fx:id="pomodoroWebView"
+                     VBox.vgrow="ALWAYS">
+                <styleClass>
+                    <String fx:value="spotify-webview"/>
+                </styleClass>
+            </WebView>
+
+            <BorderPane.margin>
+                <Insets top="0" right="25" bottom="25" left="10"/>
+            </BorderPane.margin>
+        </VBox>
+    </right>
+
+</BorderPane>

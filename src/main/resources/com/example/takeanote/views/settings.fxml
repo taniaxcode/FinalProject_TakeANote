@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import java.net.URL?>
+<ScrollPane xmlns:fx="http://javafx.com/fxml"
+            fx:id="settingsScroll"
+            fx:controller="com.example.takeanote.controller.SettingsController"
+            fitToWidth="true"
+            hbarPolicy="NEVER"
+            vbarPolicy="AS_NEEDED"
+            styleClass="settings-scroll"
+            style="-fx-background: transparent; -fx-background-color: transparent;">
+    <stylesheets>
+        <URL value="@css/settings.css"/>
+    </stylesheets>
+
+    <content>
+        <VBox spacing="20"
+              alignment="TOP_LEFT"
+              styleClass="settings-root">
+
+            <padding>
+                <Insets top="24" right="24" bottom="24" left="24"/>
+            </padding>
+
+            <Label text="%settings.title" styleClass="settings-title"/>
+
+            <VBox spacing="10" styleClass="settings-card">
+                <Label text="%settings.changePassword" styleClass="settings-section-title"/>
+
+                <PasswordField fx:id="currentPasswordField"
+                               promptText="%settings.currentPassword"
+                               styleClass="modern-field"/>
+
+                <PasswordField fx:id="newPasswordField"
+                               promptText="%settings.newPassword"
+                               styleClass="modern-field"/>
+
+                <PasswordField fx:id="confirmPasswordField"
+                               promptText="%settings.confirmPassword"
+                               styleClass="modern-field"/>
+
+                <Button text="%settings.savePassword"
+                        onAction="#handleChangePassword"
+                        styleClass="primary-button"/>
+            </VBox>
+
+            <VBox spacing="10" styleClass="settings-card">
+                <Label text="%settings.changeTheme" styleClass="settings-section-title"/>
+
+                <ComboBox fx:id="themeComboBox"
+                          promptText="%settings.selectTheme"
+                          styleClass="modern-combo"/>
+
+                <Button text="%settings.applyTheme"
+                        onAction="#handleApplyTheme"
+                        styleClass="primary-button"/>
+            </VBox>
+
+            <VBox spacing="10" styleClass="settings-card">
+                <Label text="%settings.language" styleClass="settings-section-title"/>
+
+                <ComboBox fx:id="languageComboBox"
+                          promptText="%settings.selectLanguage"
+                          styleClass="modern-combo"/>
+
+                <Button text="%settings.applyLanguage"
+                        onAction="#handleApplyLanguage"
+                        styleClass="primary-button"/>
+            </VBox>
+
+            <VBox spacing="10" styleClass="settings-card">
+                <Label text="%settings.deleteUser.title"
+                       styleClass="settings-section-title"/>
+
+                <Label text="%settings.deleteUser.content"
+                       wrapText="true"
+                       styleClass="settings-description"/>
+
+                <Button
+                        text="%settings.deleteUser.button"
+                        onAction="#handleDeleteCurrentUser"
+                        styleClass="danger-button"/>
+            </VBox>
+
+
+        </VBox>
+    </content>
+</ScrollPane>

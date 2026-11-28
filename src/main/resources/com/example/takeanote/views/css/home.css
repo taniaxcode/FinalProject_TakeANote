@@ -1,0 +1,1793 @@
+/* =========================================================
+   HOME / DASHBOARD - LAYOUT CSS
+   Solo estructura, tamaños y espaciados.
+   Los colores van en themes.css
+   ========================================================= */
+
+
+/* =========================================================
+   01. BASE / LAYOUT GENERAL
+   ========================================================= */
+
+.home-scroll,
+.home-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.home-scroll {
+    -fx-fit-to-width: true;
+    -fx-hbar-policy: never;
+}
+
+.home-scroll .scroll-bar:horizontal {
+    -fx-opacity: 0;
+    -fx-pref-height: 0;
+    -fx-max-height: 0;
+}
+
+.home-scroll .corner {
+    -fx-background-color: transparent;
+}
+
+.home-root {
+    -fx-background-color: transparent;
+    -fx-alignment: top-center;
+    -fx-fill-width: true;
+    -fx-font-family: "Segoe UI";
+}
+
+.home-shell {
+    -fx-spacing: 10;
+    -fx-alignment: top-center;
+    -fx-fill-width: false;
+
+    -fx-pref-width: 1360;
+    -fx-max-width: 1360;
+}
+
+.dashboard-grid {
+    -fx-hgap: 10;
+    -fx-vgap: 10;
+    -fx-alignment: center;
+
+    -fx-pref-width: 1360;
+    -fx-max-width: 1360;
+}
+
+
+/* =========================================================
+   02. HERO / CABECERA
+   ========================================================= */
+
+.dashboard-hero {
+    -fx-min-height: 82;
+    -fx-pref-height: 82;
+    -fx-max-height: 82;
+
+    -fx-pref-width: 1360;
+    -fx-max-width: 1360;
+
+    -fx-background-radius: 18;
+    -fx-border-radius: 18;
+    -fx-border-width: 1.2;
+
+    -fx-padding: 14 22 14 22;
+}
+
+.dashboard-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: 900;
+}
+
+.dashboard-subtitle {
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 600;
+}
+
+.dashboard-card-subtitle,
+.dashboard-date-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: 500;
+}
+
+.dashboard-hero-chip {
+    -fx-padding: 7 13 7 13;
+
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+
+    -fx-font-size: 12px;
+    -fx-font-weight: 800;
+}
+
+
+/* =========================================================
+   03. TARJETAS GENERALES
+   ========================================================= */
+
+.section-card,
+.section-card-compact {
+    -fx-background-radius: 18;
+    -fx-border-radius: 18;
+    -fx-border-width: 1.2;
+
+    -fx-padding: 14;
+    -fx-spacing: 10;
+}
+
+.section-card-compact {
+    -fx-padding: 12;
+    -fx-spacing: 8;
+}
+
+.section-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: 900;
+    -fx-padding: 0 0 1 0;
+}
+
+
+/* =========================================================
+   04. ALTURAS DE BLOQUES
+   ========================================================= */
+
+.schedule-card,
+.daily-reminders-card {
+    -fx-min-height: 385;
+    -fx-pref-height: 385;
+    -fx-max-height: 385;
+}
+
+.messages-card,
+.quick-access-card,
+.resources-card,
+.library-card {
+    -fx-min-height: 260;
+    -fx-pref-height: 260;
+    -fx-max-height: 260;
+}
+
+.summary-card {
+    -fx-min-height: 430;
+    -fx-pref-height: 430;
+    -fx-max-height: 430;
+}
+
+.spotify-card {
+    -fx-min-height: 160;
+    -fx-pref-height: 160;
+    -fx-max-height: 160;
+}
+
+.tasks-card,
+.progress-card {
+    -fx-min-height: 260;
+    -fx-pref-height: 260;
+    -fx-max-height: 260;
+}
+
+
+/* =========================================================
+   05. HORARIO
+   ========================================================= */
+
+.schedule-card {
+    -fx-padding: 14;
+    -fx-spacing: 10;
+}
+
+.schedule-wrap {
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+    -fx-border-width: 1.1;
+
+    -fx-padding: 0;
+
+    -fx-min-height: 300;
+    -fx-pref-height: 300;
+    -fx-max-height: 300;
+}
+
+.schedule-wrap > .viewport {
+    -fx-background-color: transparent;
+    -fx-background-radius: 14;
+}
+
+.schedule-wrap > .corner {
+    -fx-background-color: transparent;
+}
+
+.schedule-scroll-content {
+    -fx-background-color: transparent;
+    -fx-padding: 12 10 12 10;
+    -fx-alignment: top-center;
+    -fx-fill-width: false;
+}
+
+.schedule-grid {
+    -fx-background-color: transparent;
+    -fx-hgap: 6;
+    -fx-vgap: 6;
+    -fx-padding: 0;
+    -fx-alignment: center;
+
+    -fx-pref-width: 940;
+    -fx-max-width: 940;
+}
+
+.schedule-wrap .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 7;
+    -fx-padding: 5 2 5 0;
+}
+
+.schedule-wrap .scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+.schedule-wrap .scroll-bar:vertical .thumb {
+    -fx-background-radius: 999;
+}
+
+.schedule-wrap .scroll-bar:horizontal {
+    -fx-pref-height: 0;
+    -fx-opacity: 0;
+}
+
+.schedule-header-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 2 4 5 4;
+
+    -fx-font-size: 11px;
+    -fx-font-weight: 900;
+
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+}
+
+.schedule-hours-header-cell {
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 900;
+}
+
+.schedule-time-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 2 5 2 5;
+
+    -fx-font-size: 11px;
+    -fx-font-weight: 800;
+
+    -fx-alignment: center-left;
+    -fx-text-alignment: left;
+    -fx-wrap-text: false;
+    -fx-text-overrun: clip;
+
+    -fx-min-width: 82;
+    -fx-pref-width: 82;
+    -fx-max-width: 82;
+
+    -fx-cursor: hand;
+}
+
+.schedule-subject-cell {
+    -fx-background-radius: 9;
+    -fx-border-radius: 9;
+    -fx-border-width: 1;
+
+    -fx-min-width: 108;
+    -fx-pref-width: 108;
+    -fx-max-width: 108;
+
+    -fx-min-height: 44;
+    -fx-pref-height: 44;
+    -fx-max-height: 44;
+
+    -fx-cursor: hand;
+}
+
+.schedule-subject-box {
+    -fx-background-radius: 9;
+    -fx-border-radius: 9;
+    -fx-border-width: 1;
+
+    -fx-padding: 2 5 2 5;
+
+    -fx-min-width: 108;
+    -fx-pref-width: 108;
+    -fx-max-width: 108;
+
+    -fx-min-height: 44;
+    -fx-pref-height: 44;
+    -fx-max-height: 44;
+
+    -fx-cursor: hand;
+}
+
+.schedule-subject-text {
+    -fx-font-size: 10px;
+    -fx-font-weight: 900;
+    -fx-wrap-text: true;
+    -fx-text-alignment: center;
+    -fx-alignment: center;
+}
+
+.schedule-subject-cell:hover,
+.schedule-subject-box:hover,
+.schedule-time-cell:hover {
+    -fx-opacity: 0.94;
+}
+
+
+/* =========================================================
+   06. RECORDATORIOS
+   ========================================================= */
+
+.daily-reminders-card {
+    -fx-padding: 14;
+    -fx-spacing: 10;
+}
+
+.daily-reminder-item {
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+
+    -fx-padding: 9 12 9 12;
+}
+
+.daily-reminder-item:hover {
+    -fx-opacity: 0.96;
+}
+
+.daily-reminder-title {
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 900;
+}
+
+.daily-reminder-meta {
+    -fx-font-size: 11.5px;
+    -fx-font-weight: 600;
+}
+
+.daily-reminder-status {
+    -fx-background-radius: 999;
+    -fx-border-radius: 999;
+    -fx-padding: 4 9 4 9;
+    -fx-font-size: 10.5px;
+    -fx-font-weight: 900;
+}
+
+
+/* =========================================================
+   07. PROGRESO / TAREAS
+   ========================================================= */
+
+.progress-card,
+.tasks-card {
+    -fx-padding: 14;
+    -fx-spacing: 10;
+}
+
+.progress-title-main {
+    -fx-font-size: 16px;
+    -fx-font-weight: 900;
+}
+
+.progress-main-row {
+    -fx-alignment: center;
+}
+
+.progress-side-box {
+    -fx-alignment: center-left;
+}
+
+.progress-ring-wrapper {
+    -fx-min-width: 130;
+    -fx-pref-width: 130;
+    -fx-max-width: 130;
+
+    -fx-min-height: 130;
+    -fx-pref-height: 130;
+    -fx-max-height: 130;
+
+    -fx-alignment: center;
+}
+
+.progress-ring,
+.tasks-progress-circle {
+    -fx-min-width: 124;
+    -fx-pref-width: 124;
+    -fx-max-width: 124;
+
+    -fx-min-height: 124;
+    -fx-pref-height: 124;
+    -fx-max-height: 124;
+}
+
+.progress-ring > .percentage,
+.progress-ring > .text,
+.tasks-progress-circle > .percentage,
+.tasks-progress-circle > .text {
+    -fx-fill: transparent;
+}
+
+.progress-ring-hole {
+    -fx-background-radius: 999;
+
+    -fx-min-width: 78;
+    -fx-pref-width: 78;
+    -fx-max-width: 78;
+
+    -fx-min-height: 78;
+    -fx-pref-height: 78;
+    -fx-max-height: 78;
+}
+
+.progress-ring-value,
+.tasks-progress-value {
+    -fx-font-size: 22px;
+    -fx-font-weight: 900;
+}
+
+.progress-ring-caption,
+.tasks-progress-caption {
+    -fx-font-size: 10.5px;
+    -fx-font-weight: 700;
+}
+
+.tasks-progress-detail {
+    -fx-font-size: 12px;
+    -fx-font-weight: 700;
+    -fx-text-alignment: center;
+}
+
+.progress-info-card {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+
+    -fx-padding: 8 10 8 10;
+
+    -fx-min-height: 48;
+    -fx-pref-height: 48;
+    -fx-max-height: 48;
+
+    -fx-min-width: 180;
+    -fx-pref-width: 180;
+    -fx-max-width: 180;
+
+    -fx-alignment: center-left;
+}
+
+.progress-info-icon-wrap {
+    -fx-min-width: 34;
+    -fx-min-height: 34;
+    -fx-pref-width: 34;
+    -fx-pref-height: 34;
+    -fx-max-width: 34;
+    -fx-max-height: 34;
+
+    -fx-background-radius: 999;
+    -fx-alignment: center;
+}
+
+.progress-info-icon {
+    -fx-font-size: 14px;
+    -fx-font-weight: 900;
+}
+
+.progress-info-title {
+    -fx-font-size: 10.5px;
+    -fx-font-weight: 800;
+}
+
+.progress-info-number {
+    -fx-font-size: 17px;
+    -fx-font-weight: 900;
+}
+
+
+/* =========================================================
+   08. ACCESO RÁPIDO
+   ========================================================= */
+
+.quick-access-card,
+.resources-card {
+    -fx-padding: 14;
+    -fx-spacing: 12;
+}
+
+.quick-chip {
+    -fx-background-radius: 11;
+    -fx-border-radius: 11;
+    -fx-border-width: 1;
+
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 900;
+
+    -fx-padding: 10 16 10 16;
+
+    -fx-min-height: 38;
+    -fx-pref-height: 38;
+
+    -fx-cursor: hand;
+}
+
+.quick-chip:hover {
+    -fx-opacity: 0.94;
+}
+
+.quick-chip:pressed {
+    -fx-opacity: 0.88;
+}
+
+
+/* =========================================================
+   09. RESUMEN SEMANAL
+   ========================================================= */
+
+.summary-card {
+    -fx-padding: 14;
+    -fx-spacing: 12;
+}
+
+.summary-kpi,
+.next-deliveries-box {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+
+    -fx-padding: 12;
+}
+
+.kpi-label {
+    -fx-font-size: 10.5px;
+    -fx-font-weight: 800;
+}
+
+.kpi-value {
+    -fx-font-size: 18px;
+    -fx-font-weight: 900;
+}
+
+.progress-title {
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 900;
+}
+
+.next-delivery-title {
+    -fx-font-size: 11.5px;
+    -fx-font-weight: 800;
+}
+
+.summary-card .primary-button {
+    -fx-min-height: 36;
+    -fx-pref-height: 36;
+    -fx-max-height: 36;
+}
+
+
+/* =========================================================
+   10. MENSAJES
+   ========================================================= */
+
+.messages-card {
+    -fx-padding: 14;
+    -fx-spacing: 10;
+}
+
+.notif-badge,
+.message-small-badge {
+    -fx-min-width: 26;
+    -fx-min-height: 26;
+    -fx-pref-width: 26;
+    -fx-pref-height: 26;
+    -fx-max-width: 26;
+    -fx-max-height: 26;
+
+    -fx-alignment: center;
+    -fx-background-radius: 999;
+
+    -fx-font-size: 11px;
+    -fx-font-weight: 900;
+}
+
+.message-counter {
+    -fx-font-size: 11.5px;
+    -fx-font-weight: 700;
+}
+
+.message-item {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+
+    -fx-padding: 10 12 10 12;
+}
+
+.message-item:hover {
+    -fx-opacity: 0.96;
+}
+
+.message-avatar {
+    -fx-min-width: 34;
+    -fx-min-height: 34;
+    -fx-pref-width: 34;
+    -fx-pref-height: 34;
+    -fx-max-width: 34;
+    -fx-max-height: 34;
+
+    -fx-background-radius: 999;
+}
+
+.message-avatar-text {
+    -fx-font-size: 11px;
+    -fx-font-weight: 900;
+}
+
+.message-title {
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 900;
+}
+
+.message-preview {
+    -fx-font-size: 11.5px;
+    -fx-font-weight: 600;
+}
+
+.messages-card .secondary-button {
+    -fx-min-height: 34;
+    -fx-pref-height: 34;
+    -fx-max-height: 34;
+}
+
+
+/* =========================================================
+   11. BIBLIOTECA DIGITAL
+   ========================================================= */
+
+.library-card {
+    -fx-padding: 14;
+    -fx-spacing: 12;
+}
+
+.library-grid {
+    -fx-hgap: 10;
+    -fx-vgap: 10;
+}
+
+.library-tile {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+
+    -fx-padding: 12;
+
+    -fx-min-height: 72;
+    -fx-pref-height: 72;
+    -fx-max-height: 72;
+
+    -fx-cursor: hand;
+}
+
+.library-tile:hover {
+    -fx-opacity: 0.96;
+}
+
+.library-icon {
+    -fx-font-size: 22px;
+    -fx-opacity: 0.95;
+}
+
+.library-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: 900;
+    -fx-text-alignment: center;
+}
+
+
+/* =========================================================
+   12. SPOTIFY / MODO CONCENTRACIÓN
+   ========================================================= */
+
+.spotify-card {
+    -fx-padding: 14;
+    -fx-spacing: 10;
+    -fx-alignment: top-center;
+}
+
+.spotify-card .hbox,
+.spotify-card .vbox {
+    -fx-alignment: center;
+}
+
+.spotify-player-wrap {
+    -fx-alignment: center;
+    -fx-padding: 4 0 0 0;
+    -fx-max-width: Infinity;
+}
+
+.spotify-webview {
+    -fx-background-color: transparent;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+
+    -fx-min-width: 620;
+    -fx-pref-width: 620;
+    -fx-max-width: 620;
+
+    -fx-min-height: 90;
+    -fx-pref-height: 90;
+    -fx-max-height: 90;
+}
+
+
+/* =========================================================
+   13. BOTONES
+   ========================================================= */
+
+.primary-button,
+.secondary-button {
+    -fx-min-height: 36;
+    -fx-pref-height: 36;
+    -fx-max-height: 36;
+
+    -fx-background-radius: 9;
+    -fx-border-radius: 9;
+    -fx-border-width: 1;
+
+    -fx-font-size: 12px;
+    -fx-font-weight: 800;
+
+    -fx-cursor: hand;
+}
+
+
+/* =========================================================
+   14. DIÁLOGOS
+   ========================================================= */
+
+.dialog-pane-custom {
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+    -fx-border-width: 1;
+
+    -fx-padding: 18;
+}
+
+.dialog-pane-custom > .content.label {
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+}
+
+.dialog-pane-custom .header-panel {
+    -fx-background-color: transparent;
+}
+
+.dialog-pane-custom .header-panel .label {
+    -fx-font-size: 16px;
+    -fx-font-weight: 900;
+}
+
+.dialog-pane-custom .content {
+    -fx-padding: 12 0 8 0;
+}
+
+.dialog-pane-custom .text-field,
+.dialog-pane-custom .combo-box,
+.dialog-pane-custom .date-picker {
+    -fx-background-radius: 9;
+    -fx-border-radius: 9;
+    -fx-border-width: 1;
+
+    -fx-padding: 6 10 6 10;
+
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 600;
+}
+
+.dialog-pane-custom .text-field:focused,
+.dialog-pane-custom .combo-box:focused,
+.dialog-pane-custom .date-picker:focused {
+    -fx-effect: dropshadow(gaussian, rgba(109,102,163,0.18), 8, 0.16, 0, 0);
+}
+
+.dialog-pane-custom .button-bar {
+    -fx-padding: 12 0 0 0;
+}
+
+.dialog-pane-custom .button {
+    -fx-min-height: 34;
+    -fx-pref-height: 34;
+
+    -fx-background-radius: 9;
+    -fx-border-radius: 9;
+    -fx-border-width: 1;
+
+    -fx-font-size: 12px;
+    -fx-font-weight: 800;
+
+    -fx-cursor: hand;
+}
+
+/* =========================================================
+   FORMULARIOS RÁPIDOS HOME
+   Crear tarea / Crear evento
+   ========================================================= */
+
+.home-modal-root {
+    -fx-background-color: rgba(255,253,248,0.98);
+    -fx-background-radius: 24;
+
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 24;
+
+    -fx-padding: 24;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.20), 24, 0.18, 0, 8);
+    -fx-font-family: "Segoe UI";
+}
+
+.home-modal-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.home-modal-subtitle {
+    -fx-font-size: 13.5px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #5f6b8b;
+}
+
+.home-modal-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+}
+
+.home-modal-field,
+.home-modal-combo,
+.home-modal-date,
+.home-modal-area {
+    -fx-background-color: rgba(255,255,255,0.92);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1.1;
+    -fx-border-radius: 12;
+
+    -fx-padding: 8 12 8 12;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #1d2a57;
+    -fx-prompt-text-fill: #9aa3b8;
+
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.home-modal-field:focused,
+.home-modal-combo:focused,
+.home-modal-date:focused,
+.home-modal-area:focused {
+    -fx-background-color: rgba(255,255,255,0.98);
+    -fx-border-color: #6fc7ff;
+    -fx-effect: dropshadow(gaussian, rgba(111,199,255,0.24), 10, 0.16, 0, 0);
+}
+
+/* ComboBox */
+.home-modal-combo > .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #1d2a57;
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+}
+
+.home-modal-combo > .arrow-button > .arrow {
+    -fx-background-color: #5f56b3;
+}
+
+/* DatePicker */
+.home-modal-date > .text-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: #1d2a57;
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+    -fx-prompt-text-fill: #9aa3b8;
+}
+
+.home-modal-date > .arrow-button {
+    -fx-background-color: transparent;
+    -fx-background-radius: 10;
+}
+
+.home-modal-date > .arrow-button > .arrow {
+    -fx-background-color: #5f56b3;
+}
+
+/* TextArea */
+.home-modal-area {
+    -fx-min-height: 105;
+    -fx-pref-height: 105;
+}
+
+.home-modal-area .content {
+    -fx-background-color: transparent;
+    -fx-background-radius: 12;
+}
+
+/* Botonera */
+.home-modal-buttons {
+    -fx-padding: 8 0 0 0;
+}
+
+.home-modal-primary-button,
+.home-modal-secondary-button {
+    -fx-min-height: 40;
+    -fx-pref-height: 40;
+
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+
+    -fx-padding: 0 20 0 20;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.home-modal-primary-button {
+    -fx-background-color: rgba(186,210,248,0.92);
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-text-fill: #1d2a57;
+}
+
+.home-modal-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.72);
+    -fx-border-color: rgba(210,205,220,0.70);
+    -fx-text-fill: #2d4274;
+}
+
+.home-modal-primary-button:hover,
+.home-modal-secondary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.96);
+    -fx-border-color: #6fc7ff;
+}
+
+/* Popup ComboBox */
+.combo-box-popup .list-view {
+    -fx-background-color: rgba(255,253,248,0.98);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(210,205,220,0.70);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+
+    -fx-padding: 4;
+}
+
+.combo-box-popup .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #1d2a57;
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+    -fx-padding: 8 12 8 12;
+}
+
+.combo-box-popup .list-cell:hover,
+.combo-box-popup .list-cell:filled:selected,
+.combo-box-popup .list-cell:filled:selected:hover {
+    -fx-background-color: rgba(238,232,255,0.92);
+    -fx-background-radius: 9;
+    -fx-text-fill: #1d2a57;
+}
+
+/* DatePicker popup */
+.date-picker-popup {
+    -fx-background-color: rgba(255,253,248,0.98);
+    -fx-background-radius: 14;
+
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1;
+    -fx-border-radius: 14;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.18), 16, 0.16, 0, 4);
+}
+
+.date-picker-popup .month-year-pane {
+    -fx-background-color: rgba(238,232,255,0.90);
+    -fx-background-radius: 12 12 0 0;
+}
+
+.date-picker-popup .month-year-pane .label {
+    -fx-text-fill: #1d2a57;
+    -fx-font-weight: 900;
+}
+
+.date-picker-popup .day-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #1d2a57;
+    -fx-font-weight: 700;
+}
+
+.date-picker-popup .day-cell:hover {
+    -fx-background-color: rgba(223,244,255,0.78);
+    -fx-background-radius: 8;
+}
+
+.date-picker-popup .day-cell:selected {
+    -fx-background-color: rgba(186,210,248,0.95);
+    -fx-background-radius: 8;
+    -fx-text-fill: #1d2a57;
+    -fx-font-weight: 900;
+}
+
+/* =========================================================
+   FORMULARIOS HOME - NIGHT STUDY
+   ========================================================= */
+
+.theme-night-study .home-modal-root {
+    -fx-background-color: rgba(10,18,38,0.98);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.36), 24, 0.18, 0, 8);
+}
+
+.theme-night-study .home-modal-title,
+.theme-night-study .home-modal-label {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .home-modal-subtitle {
+    -fx-text-fill: #b9c4e8;
+}
+
+.theme-night-study .home-modal-field,
+.theme-night-study .home-modal-combo,
+.theme-night-study .home-modal-date,
+.theme-night-study .home-modal-area {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.16);
+    -fx-text-fill: #f7f2ff;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+.theme-night-study .home-modal-field:focused,
+.theme-night-study .home-modal-combo:focused,
+.theme-night-study .home-modal-date:focused,
+.theme-night-study .home-modal-area:focused {
+    -fx-background-color: rgba(255,255,255,0.10);
+    -fx-border-color: #8ea7ff;
+    -fx-effect: dropshadow(gaussian, rgba(124,109,255,0.24), 10, 0.16, 0, 0);
+}
+
+.theme-night-study .home-modal-combo > .list-cell,
+.theme-night-study .home-modal-date > .text-field {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .home-modal-combo > .arrow-button > .arrow,
+.theme-night-study .home-modal-date > .arrow-button > .arrow {
+    -fx-background-color: #dfe7ff;
+}
+
+.theme-night-study .home-modal-primary-button {
+    -fx-background-color: rgba(124,109,255,0.26);
+    -fx-border-color: #8ea7ff;
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .home-modal-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.16);
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study .home-modal-primary-button:hover,
+.theme-night-study .home-modal-secondary-button:hover {
+    -fx-background-color: rgba(124,109,255,0.18);
+    -fx-border-color: rgba(142,167,255,0.40);
+}
+
+.theme-night-study .combo-box-popup .list-view {
+    -fx-background-color: #101a33;
+    -fx-border-color: rgba(190,205,255,0.18);
+}
+
+.theme-night-study .combo-box-popup .list-cell {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .combo-box-popup .list-cell:hover,
+.theme-night-study .combo-box-popup .list-cell:filled:selected,
+.theme-night-study .combo-box-popup .list-cell:filled:selected:hover {
+    -fx-background-color: rgba(124,109,255,0.24);
+    -fx-text-fill: #ffffff;
+}
+
+.theme-night-study .date-picker-popup {
+    -fx-background-color: #101a33;
+    -fx-border-color: rgba(190,205,255,0.18);
+}
+
+.theme-night-study .date-picker-popup .month-year-pane {
+    -fx-background-color: rgba(124,109,255,0.22);
+}
+
+.theme-night-study .date-picker-popup .month-year-pane .label {
+    -fx-text-fill: #ffffff;
+}
+
+.theme-night-study .date-picker-popup .day-cell:hover {
+    -fx-background-color: rgba(124,109,255,0.20);
+}
+
+.theme-night-study .date-picker-popup .day-cell:selected {
+    -fx-background-color: rgba(142,167,255,0.36);
+    -fx-text-fill: #ffffff;
+}
+
+/* =========================================================
+   FIX FORMULARIOS HOME - TEMA EN EL MISMO ROOT
+   ========================================================= */
+
+/* Cuando el propio root del modal tiene theme-night-study + home-modal-root */
+.theme-night-study.home-modal-root {
+    -fx-background-color: rgba(10,18,38,0.98);
+    -fx-background-radius: 24;
+
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 24;
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.36), 24, 0.18, 0, 8);
+}
+
+/* Título y textos dentro del modal oscuro */
+.theme-night-study.home-modal-root .home-modal-title,
+.theme-night-study .home-modal-title {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study.home-modal-root .home-modal-subtitle,
+.theme-night-study .home-modal-subtitle {
+    -fx-text-fill: #b9c4e8;
+}
+
+.theme-night-study.home-modal-root .home-modal-label,
+.theme-night-study .home-modal-label {
+    -fx-text-fill: #f7f2ff;
+}
+
+/* Campos dentro del modal oscuro */
+.theme-night-study.home-modal-root .home-modal-field,
+.theme-night-study.home-modal-root .home-modal-combo,
+.theme-night-study.home-modal-root .home-modal-date,
+.theme-night-study.home-modal-root .home-modal-area,
+.theme-night-study .home-modal-field,
+.theme-night-study .home-modal-combo,
+.theme-night-study .home-modal-date,
+.theme-night-study .home-modal-area {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(190,205,255,0.16);
+    -fx-border-width: 1.1;
+    -fx-border-radius: 12;
+
+    -fx-text-fill: #f7f2ff;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+/* Campo interno del DatePicker */
+.theme-night-study.home-modal-root .home-modal-date > .text-field,
+.theme-night-study .home-modal-date > .text-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f7f2ff;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+/* ComboBox texto seleccionado */
+.theme-night-study.home-modal-root .home-modal-combo > .list-cell,
+.theme-night-study .home-modal-combo > .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f7f2ff;
+}
+
+/* Flechas */
+.theme-night-study.home-modal-root .home-modal-combo > .arrow-button > .arrow,
+.theme-night-study.home-modal-root .home-modal-date > .arrow-button > .arrow,
+.theme-night-study .home-modal-combo > .arrow-button > .arrow,
+.theme-night-study .home-modal-date > .arrow-button > .arrow {
+    -fx-background-color: #dfe7ff;
+}
+
+/* TextArea por dentro */
+.theme-night-study.home-modal-root .home-modal-area .content,
+.theme-night-study .home-modal-area .content {
+    -fx-background-color: transparent;
+}
+
+/* Botones */
+.theme-night-study.home-modal-root .home-modal-primary-button,
+.theme-night-study .home-modal-primary-button {
+    -fx-background-color: rgba(124,109,255,0.28);
+    -fx-border-color: #8ea7ff;
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study.home-modal-root .home-modal-secondary-button,
+.theme-night-study .home-modal-secondary-button {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.16);
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study.home-modal-root .home-modal-primary-button:hover,
+.theme-night-study.home-modal-root .home-modal-secondary-button:hover,
+.theme-night-study .home-modal-primary-button:hover,
+.theme-night-study .home-modal-secondary-button:hover {
+    -fx-background-color: rgba(124,109,255,0.18);
+    -fx-border-color: rgba(142,167,255,0.40);
+}
+
+/* =========================================================
+   ALERTAS / MENSAJES HOME
+   ========================================================= */
+
+.dialog-pane-custom {
+    -fx-background-color: rgba(255,253,248,0.98);
+    -fx-background-radius: 20;
+
+    -fx-border-color: rgba(210,205,220,0.72);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 20;
+
+    -fx-padding: 18;
+
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.18), 20, 0.18, 0, 6);
+    -fx-font-family: "Segoe UI";
+}
+
+.dialog-pane-custom > .content.label {
+    -fx-font-size: 14px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #1d2a57;
+    -fx-padding: 18 20 10 20;
+}
+
+.dialog-pane-custom > .button-bar > .container {
+    -fx-padding: 12 20 18 20;
+}
+
+.dialog-pane-custom .button {
+    -fx-min-height: 38;
+    -fx-pref-height: 38;
+
+    -fx-background-color: rgba(186,210,248,0.92);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+
+    -fx-padding: 0 20 0 20;
+
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #1d2a57;
+
+    -fx-cursor: hand;
+}
+
+.dialog-pane-custom .button:hover {
+    -fx-background-color: rgba(255,255,255,0.96);
+    -fx-border-color: #6fc7ff;
+}
+
+/* =========================================================
+   ALERTAS HOME - NIGHT STUDY
+   ========================================================= */
+
+.theme-night-study.dialog-pane-custom,
+.theme-night-study .dialog-pane-custom {
+    -fx-background-color: rgba(10,18,38,0.98);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.36), 22, 0.18, 0, 8);
+}
+
+.theme-night-study.dialog-pane-custom > .content.label,
+.theme-night-study .dialog-pane-custom > .content.label {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study.dialog-pane-custom .button,
+.theme-night-study .dialog-pane-custom .button {
+    -fx-background-color: rgba(124,109,255,0.28);
+    -fx-border-color: #8ea7ff;
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study.dialog-pane-custom .button:hover,
+.theme-night-study .dialog-pane-custom .button:hover {
+    -fx-background-color: rgba(124,109,255,0.18);
+    -fx-border-color: rgba(142,167,255,0.40);
+}
+
+/* =========================================================
+   BIBLIOTECA DIGITAL - MODAL Y LISTA
+   ========================================================= */
+
+.library-list-box {
+    -fx-background-color: transparent;
+    -fx-spacing: 10;
+}
+
+.library-modal-scroll,
+.library-modal-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+}
+
+.library-row {
+    -fx-background-color: rgba(255,255,255,0.68);
+    -fx-background-radius: 16;
+
+    -fx-border-color: rgba(255,255,255,0.82);
+    -fx-border-width: 1.1;
+    -fx-border-radius: 16;
+
+    -fx-padding: 14 16 14 16;
+
+    -fx-effect: dropshadow(gaussian, rgba(70,85,130,0.10), 12, 0.12, 0, 3);
+}
+
+.library-row:hover {
+    -fx-background-color: rgba(255,255,255,0.88);
+    -fx-border-color: rgba(109,174,234,0.62);
+    -fx-translate-y: -1;
+}
+
+.library-row-icon {
+    -fx-min-width: 42;
+    -fx-pref-width: 42;
+    -fx-max-width: 42;
+
+    -fx-min-height: 42;
+    -fx-pref-height: 42;
+    -fx-max-height: 42;
+
+    -fx-alignment: center;
+    -fx-font-size: 24px;
+
+    -fx-background-color: rgba(223,244,255,0.70);
+    -fx-background-radius: 14;
+}
+
+.library-row-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #111827;
+}
+
+.library-row-meta {
+    -fx-font-size: 12px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #64748b;
+}
+
+.theme-night-study .library-row {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.16);
+}
+
+.theme-night-study .library-row:hover {
+    -fx-background-color: rgba(255,255,255,0.11);
+    -fx-border-color: rgba(142,167,255,0.40);
+}
+
+.theme-night-study .library-row-icon {
+    -fx-background-color: rgba(124,109,255,0.18);
+}
+
+.theme-night-study .library-row-title {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .library-row-meta {
+    -fx-text-fill: #b9c4e8;
+}
+
+/* =========================================================
+   MENSAJES - SCROLL INTERNO
+   ========================================================= */
+
+.messages-scroll,
+.messages-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+}
+
+.messages-scroll .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 6;
+}
+
+.messages-scroll .scroll-bar:vertical .thumb {
+    -fx-background-color: rgba(142,167,255,0.35);
+    -fx-background-radius: 999;
+}
+
+.messages-scroll .scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+.messages-scroll {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-padding: 0;
+}
+
+.messages-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.messages-scroll .scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+
+.messages-list {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.message-item {
+    -fx-max-width: Infinity;
+}
+/* =========================================================
+   HOME FIX - NIGHT STUDY ONLY
+   Textos blancos en modales oscuros y calendario legible
+   ========================================================= */
+
+/* Modal root oscuro */
+.theme-night-study.home-modal-root,
+.theme-night-study .home-modal-root {
+    -fx-background-color: rgba(10,18,38,0.98);
+    -fx-border-color: rgba(190,205,255,0.22);
+}
+
+/* Textos generales dentro de modales oscuros */
+.theme-night-study.home-modal-root .label,
+.theme-night-study .home-modal-root .label,
+.theme-night-study.home-modal-root .text,
+.theme-night-study .home-modal-root .text {
+    -fx-text-fill: #f7f2ff;
+    -fx-fill: #f7f2ff;
+}
+
+/* Títulos y subtítulos */
+.theme-night-study.home-modal-root .home-modal-title,
+.theme-night-study .home-modal-root .home-modal-title {
+    -fx-text-fill: #ffffff;
+    -fx-fill: #ffffff;
+}
+
+.theme-night-study.home-modal-root .home-modal-subtitle,
+.theme-night-study .home-modal-root .home-modal-subtitle {
+    -fx-text-fill: #d7def8;
+    -fx-fill: #d7def8;
+}
+
+.theme-night-study.home-modal-root .home-modal-label,
+.theme-night-study .home-modal-root .home-modal-label {
+    -fx-text-fill: #ffffff;
+    -fx-fill: #ffffff;
+}
+
+/* Campos oscuros */
+.theme-night-study.home-modal-root .home-modal-field,
+.theme-night-study.home-modal-root .home-modal-combo,
+.theme-night-study.home-modal-root .home-modal-date,
+.theme-night-study.home-modal-root .home-modal-area,
+.theme-night-study .home-modal-root .home-modal-field,
+.theme-night-study .home-modal-root .home-modal-combo,
+.theme-night-study .home-modal-root .home-modal-date,
+.theme-night-study .home-modal-root .home-modal-area {
+    -fx-background-color: rgba(255,255,255,0.08);
+    -fx-border-color: rgba(190,205,255,0.22);
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #aab4cf;
+}
+
+/* TextField interno del DatePicker */
+.theme-night-study.home-modal-root .home-modal-date > .text-field,
+.theme-night-study .home-modal-root .home-modal-date > .text-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ffffff;
+    -fx-prompt-text-fill: #aab4cf;
+}
+
+/* ComboBox texto seleccionado */
+.theme-night-study.home-modal-root .home-modal-combo > .list-cell,
+.theme-night-study .home-modal-root .home-modal-combo > .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ffffff;
+}
+
+/* TextArea oscuro por dentro */
+.theme-night-study.home-modal-root .home-modal-area .content,
+.theme-night-study .home-modal-root .home-modal-area .content {
+    -fx-background-color: rgba(255,255,255,0.08);
+    -fx-background-radius: 12;
+}
+
+.theme-night-study.home-modal-root .home-modal-area .text,
+.theme-night-study .home-modal-root .home-modal-area .text {
+    -fx-fill: #ffffff;
+}
+
+/* Diálogos tipo TextInputDialog / Alert en tema oscuro */
+.theme-night-study.dialog-pane-custom,
+.theme-night-study .dialog-pane-custom {
+    -fx-background-color: rgba(10,18,38,0.98);
+    -fx-border-color: rgba(190,205,255,0.22);
+}
+
+.theme-night-study.dialog-pane-custom .header-panel,
+.theme-night-study .dialog-pane-custom .header-panel {
+    -fx-background-color: transparent;
+}
+
+.theme-night-study.dialog-pane-custom .header-panel .label,
+.theme-night-study .dialog-pane-custom .header-panel .label,
+.theme-night-study.dialog-pane-custom > .content.label,
+.theme-night-study .dialog-pane-custom > .content.label,
+.theme-night-study.dialog-pane-custom .content .label,
+.theme-night-study .dialog-pane-custom .content .label {
+    -fx-text-fill: #ffffff;
+    -fx-fill: #ffffff;
+}
+
+.theme-night-study.dialog-pane-custom .text-field,
+.theme-night-study .dialog-pane-custom .text-field {
+    -fx-background-color: rgba(255,255,255,0.94);
+    -fx-border-color: #6fc7ff;
+    -fx-text-fill: #111827;
+    -fx-prompt-text-fill: #6b7280;
+}
+
+.theme-night-study.dialog-pane-custom .button,
+.theme-night-study .dialog-pane-custom .button {
+    -fx-background-color: rgba(124,109,255,0.30);
+    -fx-border-color: #8ea7ff;
+    -fx-text-fill: #ffffff;
+}
+
+.theme-night-study.dialog-pane-custom .button:hover,
+.theme-night-study .dialog-pane-custom .button:hover {
+    -fx-background-color: rgba(124,109,255,0.42);
+}
+
+/* =========================================================
+   DatePicker popup
+   En el calendario desplegable queremos los días en negro.
+   Esto no cambia visualmente los temas claros porque ya usan fondo claro.
+   ========================================================= */
+
+.date-picker-popup .day-cell,
+.date-picker-popup .day-name-cell {
+    -fx-text-fill: #111827;
+    -fx-font-weight: 800;
+}
+
+.date-picker-popup .day-cell.previous-month,
+.date-picker-popup .day-cell.next-month {
+    -fx-text-fill: #9ca3af;
+}
+
+.date-picker-popup .day-cell:hover {
+    -fx-background-color: rgba(223,244,255,0.90);
+    -fx-text-fill: #111827;
+}
+
+.date-picker-popup .day-cell:selected {
+    -fx-background-color: rgba(186,210,248,0.95);
+    -fx-text-fill: #111827;
+    -fx-font-weight: 900;
+}
+
+.date-picker-popup .today {
+    -fx-text-fill: #0f75bc;
+    -fx-font-weight: 900;
+}
+
+/* Header del calendario oscuro, pero días negros abajo */
+.theme-night-study .date-picker-popup .month-year-pane {
+    -fx-background-color: rgba(49,55,124,0.96);
+}
+
+.theme-night-study .date-picker-popup .month-year-pane .label {
+    -fx-text-fill: #ffffff;
+}
+
+/* =========================================================
+   FIX REAL DATEPICKER NIGHT STUDY - DÍAS EN NEGRO
+   Pegar al FINAL de home.css
+   ========================================================= */
+
+.theme-night-study .date-picker-popup {
+    -fx-background-color: #f4f4f5;
+    -fx-border-color: rgba(190,205,255,0.22);
+}
+
+.theme-night-study .date-picker-popup .calendar-grid {
+    -fx-background-color: #f4f4f5;
+}
+
+/* Cabecera Lun, Mar, Mié... */
+.theme-night-study .date-picker-popup .day-name-cell {
+    -fx-background-color: #f4f4f5;
+    -fx-text-fill: #111827;
+    -fx-font-weight: 900;
+}
+
+/* Números del calendario */
+.theme-night-study .date-picker-popup .day-cell {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #111827;
+    -fx-font-weight: 800;
+}
+
+/* Días de otros meses */
+.theme-night-study .date-picker-popup .day-cell.previous-month,
+.theme-night-study .date-picker-popup .day-cell.next-month {
+    -fx-background-color: #f4f4f5;
+    -fx-text-fill: #9ca3af;
+}
+
+/* Hover */
+.theme-night-study .date-picker-popup .day-cell:hover {
+    -fx-background-color: #dbeafe;
+    -fx-text-fill: #111827;
+}
+
+/* Seleccionado */
+.theme-night-study .date-picker-popup .day-cell:selected {
+    -fx-background-color: #c7d2fe;
+    -fx-text-fill: #111827;
+    -fx-font-weight: 900;
+}
+
+/* Hoy */
+.theme-night-study .date-picker-popup .today {
+    -fx-text-fill: #0f75bc;
+    -fx-font-weight: 900;
+}
+
+/* Foco */
+.theme-night-study .date-picker-popup .day-cell:focused {
+    -fx-background-color: #dbeafe;
+    -fx-text-fill: #111827;
+}
+
+/* Mantener cabecera superior oscura */
+.theme-night-study .date-picker-popup .month-year-pane {
+    -fx-background-color: rgba(49,55,124,0.96);
+}
+
+.theme-night-study .date-picker-popup .month-year-pane .label {
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: 900;
+}
+
+/* =========================================================
+   SCROLLS INTERNOS HOME
+   Para que las listas largas no rompan las tarjetas
+   ========================================================= */
+
+.daily-reminders-scroll,
+.quick-access-scroll,
+.library-scroll,
+.weekly-summary-scroll,
+.daily-reminders-scroll > .viewport,
+.quick-access-scroll > .viewport,
+.library-scroll > .viewport,
+.weekly-summary-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+}
+
+.daily-reminders-scroll,
+.quick-access-scroll,
+.library-scroll,
+.weekly-summary-scroll {
+    -fx-padding: 0;
+    -fx-fit-to-width: true;
+}
+
+.daily-reminders-scroll .scroll-bar:horizontal,
+.quick-access-scroll .scroll-bar:horizontal,
+.library-scroll .scroll-bar:horizontal,
+.weekly-summary-scroll .scroll-bar:horizontal {
+    -fx-opacity: 0;
+    -fx-pref-height: 0;
+    -fx-max-height: 0;
+}
+
+.daily-reminders-scroll .scroll-bar:vertical,
+.quick-access-scroll .scroll-bar:vertical,
+.library-scroll .scroll-bar:vertical,
+.weekly-summary-scroll .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 6;
+}
+
+.daily-reminders-scroll .scroll-bar:vertical .track,
+.quick-access-scroll .scroll-bar:vertical .track,
+.library-scroll .scroll-bar:vertical .track,
+.weekly-summary-scroll .scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+.daily-reminders-scroll .scroll-bar:vertical .thumb,
+.quick-access-scroll .scroll-bar:vertical .thumb,
+.library-scroll .scroll-bar:vertical .thumb,
+.weekly-summary-scroll .scroll-bar:vertical .thumb {
+    -fx-background-color: rgba(142,167,255,0.35);
+    -fx-background-radius: 999;
+}
+
+.daily-reminders-scroll .corner,
+.quick-access-scroll .corner,
+.library-scroll .corner,
+.weekly-summary-scroll .corner {
+    -fx-background-color: transparent;
+}
+
+.date-picker-popup .spinner .button,
+.date-picker-popup .spinner .left-button,
+.date-picker-popup .spinner .right-button {
+    -fx-background-color: transparent;
+}
+
+.date-picker-popup .spinner .button .left-arrow,
+.date-picker-popup .spinner .button .right-arrow,
+.date-picker-popup .spinner .left-button .left-arrow,
+.date-picker-popup .spinner .right-button .right-arrow {
+    -fx-background-color: #ffffff;
+}
+
+.schedule-dialog-danger-button {
+    -fx-background-color: rgba(255,224,232,0.96);
+    -fx-background-radius: 12;
+
+    -fx-border-color: rgba(220,80,110,0.45);
+    -fx-border-width: 1.2;
+    -fx-border-radius: 12;
+
+    -fx-text-fill: #b42345;
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+
+    -fx-cursor: hand;
+}
+
+.schedule-dialog-danger-button:hover {
+    -fx-background-color: rgba(255,205,218,1);
+}
+
+.theme-night-study .schedule-dialog-danger-button,
+.schedule-dialog-danger-button.theme-night-study {
+    -fx-background-color: rgba(255,110,140,0.18);
+    -fx-border-color: rgba(255,110,140,0.42);
+    -fx-text-fill: #ffb4b4;
+}

@@ -1,0 +1,917 @@
+/* =========================================================
+   THEMES V3
+   Soft Academic Warm / Classic Pastel Refined / Night Study Cozy
+   Compatible con ThemeManager actual:
+   - theme-classic-pastel
+   - theme-night-study
+   - theme-soft-academic
+   ========================================================= */
+
+
+/* =========================================================
+   01. CLASSIC PASTEL REFINED
+   Pastel suave, bonito, pero menos candy
+   ========================================================= */
+
+.theme-classic-pastel,
+.theme-classic-pastel .home-root,
+.theme-classic-pastel .home-scroll,
+.theme-classic-pastel .home-scroll > .viewport {
+    -fx-background-color: linear-gradient(
+        to bottom right,
+        #dce9ff 0%,
+        #f3effb 42%,
+        #fff7ef 100%
+    );
+    -fx-background: transparent;
+}
+
+/* Sidebar */
+.theme-classic-pastel .sidebar {
+    -fx-background-color: rgba(186, 210, 248, 0.72);
+    -fx-border-color: rgba(255,255,255,0.72);
+}
+
+.theme-classic-pastel .sidebar-title {
+    -fx-text-fill: #1d2a57;
+}
+
+.theme-classic-pastel .nav-btn-wide {
+    -fx-background-color: rgba(255,255,255,0.42);
+    -fx-border-color: rgba(255,255,255,0.78);
+    -fx-text-fill: #213164;
+}
+
+.theme-classic-pastel .nav-btn-wide:hover {
+    -fx-background-color: rgba(255,255,255,0.64);
+    -fx-border-color: rgba(255,255,255,0.95);
+}
+
+.theme-classic-pastel .nav-btn-wide.active,
+.theme-classic-pastel .nav-btn-wide:selected,
+.theme-classic-pastel .nav-btn-wide:armed {
+    -fx-background-color: rgba(255,255,255,0.88);
+    -fx-border-color: #6fc7ff;
+    -fx-effect: dropshadow(gaussian, rgba(111,199,255,0.22), 12, 0.18, 0, 2);
+}
+
+.theme-classic-pastel .nav-ico {
+    -fx-icon-color: #1d2a57;
+}
+
+.theme-classic-pastel .logout-btn {
+    -fx-background-color: rgba(255,255,255,0.38);
+    -fx-border-color: rgba(255,255,255,0.74);
+}
+
+.theme-classic-pastel .logout-btn:hover {
+    -fx-background-color: rgba(255,240,244,0.88);
+}
+
+.theme-classic-pastel .sidebar-toggle {
+    -fx-background-color: rgba(255,255,255,0.76);
+    -fx-border-color: rgba(255,255,255,0.88);
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.14), 10, 0.14, 0, 2);
+}
+
+.theme-classic-pastel .sidebar-toggle-ico {
+    -fx-icon-color: #2d4274;
+}
+
+/* Hero */
+.theme-classic-pastel .dashboard-hero {
+    -fx-background-color: rgba(186, 210, 248, 0.82);
+    -fx-border-color: rgba(255,255,255,0.82);
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.16), 18, 0.16, 0, 4);
+}
+
+.theme-classic-pastel .dashboard-title {
+    -fx-text-fill: #1d2a57;
+}
+
+.theme-classic-pastel .dashboard-subtitle {
+    -fx-text-fill: #2f3b68;
+}
+
+.theme-classic-pastel .dashboard-hero-chip {
+    -fx-background-color: rgba(255,255,255,0.76);
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-text-fill: #2d4274;
+}
+
+/* Cards */
+.theme-classic-pastel .section-card,
+.theme-classic-pastel .section-card-compact,
+.theme-classic-pastel .dashboard-card {
+    -fx-background-color: rgba(255,253,248,0.92);
+    -fx-border-color: rgba(255,255,255,0.86);
+    -fx-effect: dropshadow(gaussian, rgba(88,108,160,0.13), 14, 0.14, 0, 4);
+}
+
+.theme-classic-pastel .schedule-wrap,
+.theme-classic-pastel .daily-reminder-item,
+.theme-classic-pastel .message-item,
+.theme-classic-pastel .library-tile,
+.theme-classic-pastel .summary-kpi,
+.theme-classic-pastel .next-deliveries-box,
+.theme-classic-pastel .progress-info-card {
+    -fx-background-color: rgba(255,255,255,0.72);
+    -fx-border-color: rgba(210,205,220,0.58);
+}
+
+/* Textos */
+.theme-classic-pastel .section-title,
+.theme-classic-pastel .schedule-hours-header-cell,
+.theme-classic-pastel .daily-reminder-title,
+.theme-classic-pastel .message-title,
+.theme-classic-pastel .library-label,
+.theme-classic-pastel .progress-title,
+.theme-classic-pastel .next-delivery-title,
+.theme-classic-pastel .kpi-value,
+.theme-classic-pastel .progress-title-main,
+.theme-classic-pastel .progress-ring-value,
+.theme-classic-pastel .progress-info-number,
+.theme-classic-pastel .tasks-progress-value {
+    -fx-text-fill: #1d2a57;
+}
+
+.theme-classic-pastel .dashboard-card-subtitle,
+.theme-classic-pastel .dashboard-date-label,
+.theme-classic-pastel .body-text,
+.theme-classic-pastel .muted-text,
+.theme-classic-pastel .daily-reminder-meta,
+.theme-classic-pastel .message-preview,
+.theme-classic-pastel .message-counter,
+.theme-classic-pastel .schedule-time-cell,
+.theme-classic-pastel .schedule-header-cell,
+.theme-classic-pastel .kpi-label,
+.theme-classic-pastel .progress-ring-caption,
+.theme-classic-pastel .progress-info-title,
+.theme-classic-pastel .tasks-progress-caption,
+.theme-classic-pastel .tasks-progress-detail {
+    -fx-text-fill: #5f6b8b;
+}
+
+/* Botones */
+.theme-classic-pastel .primary-button {
+    -fx-background-color: rgba(186, 210, 248, 0.92);
+    -fx-border-color: rgba(255,255,255,0.90);
+    -fx-text-fill: #1d2a57;
+}
+
+.theme-classic-pastel .primary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.88);
+    -fx-border-color: #6fc7ff;
+}
+
+.theme-classic-pastel .primary-button:pressed {
+    -fx-background-color: rgba(230,238,255,0.94);
+}
+
+.theme-classic-pastel .secondary-button {
+    -fx-background-color: rgba(255,255,255,0.52);
+    -fx-border-color: rgba(210,205,220,0.58);
+    -fx-text-fill: #2f3b59;
+}
+
+.theme-classic-pastel .secondary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.78);
+}
+
+/* Horario asignaturas */
+.theme-classic-pastel .schedule-subject-cell,
+.theme-classic-pastel .schedule-subject-box {
+    -fx-background-color: rgba(255,255,255,0.86);
+    -fx-border-color: #d8dcea;
+}
+
+.theme-classic-pastel .schedule-subject-text {
+    -fx-text-fill: #1d2a57;
+}
+
+.theme-classic-pastel .schedule-subject-soft-1 {
+    -fx-background-color: rgba(216, 244, 255, 0.96);
+    -fx-border-color: #9bdcf6;
+}
+
+.theme-classic-pastel .schedule-subject-soft-2 {
+    -fx-background-color: rgba(238, 232, 255, 0.96);
+    -fx-border-color: #b9a8f4;
+}
+
+.theme-classic-pastel .schedule-subject-soft-3 {
+    -fx-background-color: rgba(222, 247, 232, 0.96);
+    -fx-border-color: #9eddb7;
+}
+
+.theme-classic-pastel .schedule-subject-soft-4 {
+    -fx-background-color: rgba(255, 235, 209, 0.96);
+    -fx-border-color: #efbd7f;
+}
+
+/* Chips */
+.theme-classic-pastel .quick-chip-blue {
+    -fx-background-color: rgba(226, 232, 255, 0.98);
+    -fx-border-color: #aebcff;
+    -fx-text-fill: #3e50d4;
+}
+
+.theme-classic-pastel .quick-chip-orange {
+    -fx-background-color: rgba(255, 235, 209, 0.98);
+    -fx-border-color: #efbd7f;
+    -fx-text-fill: #b85e0d;
+}
+
+.theme-classic-pastel .quick-chip-cyan {
+    -fx-background-color: rgba(216, 244, 255, 0.98);
+    -fx-border-color: #9bdcf6;
+    -fx-text-fill: #1273b7;
+}
+
+.theme-classic-pastel .quick-chip-green {
+    -fx-background-color: rgba(222, 247, 232, 0.98);
+    -fx-border-color: #9eddb7;
+    -fx-text-fill: #21824d;
+}
+
+.theme-classic-pastel .quick-chip-pink {
+    -fx-background-color: rgba(255, 224, 239, 0.98);
+    -fx-border-color: #eda8ca;
+    -fx-text-fill: #c43b78;
+}
+
+/* Estados */
+.theme-classic-pastel .reminder-priority-high {
+    -fx-background-color: rgba(255, 219, 230, 0.92);
+    -fx-text-fill: #c8435d;
+}
+
+.theme-classic-pastel .reminder-priority-medium {
+    -fx-background-color: rgba(255, 240, 210, 0.92);
+    -fx-text-fill: #b86a1a;
+}
+
+.theme-classic-pastel .reminder-priority-progress {
+    -fx-background-color: rgba(224, 238, 255, 0.92);
+    -fx-text-fill: #2f6fd1;
+}
+
+.theme-classic-pastel .notif-badge,
+.theme-classic-pastel .message-small-badge {
+    -fx-background-color: #5f56b3;
+    -fx-text-fill: white;
+}
+
+.theme-classic-pastel .message-avatar {
+    -fx-background-color: rgba(238, 232, 255, 0.96);
+}
+
+.theme-classic-pastel .message-avatar-text,
+.theme-classic-pastel .library-icon,
+.theme-classic-pastel .progress-info-icon {
+    -fx-text-fill: #5f56b3;
+}
+
+.theme-classic-pastel .progress-ring,
+.theme-classic-pastel .tasks-progress-circle {
+    -fx-progress-color: #5f56b3;
+}
+
+/* Formularios */
+.theme-classic-pastel .modern-field,
+.theme-classic-pastel .modern-combo {
+    -fx-background-color: rgba(255,255,255,0.92);
+    -fx-border-color: #d7e3f6;
+    -fx-text-fill: #111111;
+    -fx-prompt-text-fill: #777777;
+}
+
+.theme-classic-pastel .modern-field:focused,
+.theme-classic-pastel .modern-combo:focused {
+    -fx-background-color: white;
+    -fx-border-color: #73b4ff;
+}
+
+
+/* =========================================================
+   02. SOFT ACADEMIC WARM
+   Claro, cálido, adulto y académico
+   ========================================================= */
+
+.theme-soft-academic,
+.theme-soft-academic .home-root,
+.theme-soft-academic .home-scroll,
+.theme-soft-academic .home-scroll > .viewport {
+    -fx-background-color: linear-gradient(
+        to bottom right,
+        #f8f5ee 0%,
+        #f4ecdf 45%,
+        #edf1f7 100%
+    );
+    -fx-background: transparent;
+}
+
+/* Sidebar */
+.theme-soft-academic .sidebar {
+    -fx-background-color: rgba(255, 250, 239, 0.76);
+    -fx-border-color: rgba(255,255,255,0.88);
+    -fx-effect: dropshadow(gaussian, rgba(80,80,120,0.13), 18, 0.14, 0, 4);
+}
+
+.theme-soft-academic .sidebar-title {
+    -fx-text-fill: #2b3047;
+}
+
+.theme-soft-academic .nav-btn-wide {
+    -fx-background-color: rgba(255,255,255,0.52);
+    -fx-border-color: rgba(210,205,220,0.55);
+    -fx-text-fill: #2f3b59;
+}
+
+.theme-soft-academic .nav-btn-wide:hover {
+    -fx-background-color: rgba(255,255,255,0.78);
+    -fx-border-color: rgba(109,102,163,0.34);
+}
+
+.theme-soft-academic .nav-btn-wide.active,
+.theme-soft-academic .nav-btn-wide:selected,
+.theme-soft-academic .nav-btn-wide:armed {
+    -fx-background-color: rgba(240,236,255,0.92);
+    -fx-border-color: #6d66a3;
+    -fx-effect: dropshadow(gaussian, rgba(109,102,163,0.16), 12, 0.16, 0, 2);
+}
+
+.theme-soft-academic .nav-ico {
+    -fx-icon-color: #2f3b59;
+}
+
+.theme-soft-academic .logout-btn {
+    -fx-background-color: rgba(255,255,255,0.48);
+    -fx-border-color: rgba(210,205,220,0.58);
+}
+
+.theme-soft-academic .logout-btn:hover {
+    -fx-background-color: rgba(255,235,238,0.92);
+}
+
+.theme-soft-academic .sidebar-toggle {
+    -fx-background-color: rgba(255,250,239,0.88);
+    -fx-border-color: rgba(210,205,220,0.65);
+}
+
+.theme-soft-academic .sidebar-toggle-ico {
+    -fx-icon-color: #2f3b59;
+}
+
+/* Hero */
+.theme-soft-academic .dashboard-hero {
+    -fx-background-color: linear-gradient(to right, #7e97b8, #a9b9d1);
+    -fx-border-color: rgba(255,255,255,0.74);
+    -fx-effect: dropshadow(gaussian, rgba(86, 99, 135, 0.18), 18, 0.16, 0, 4);
+}
+
+.theme-soft-academic .dashboard-title {
+    -fx-text-fill: #ffffff;
+}
+
+.theme-soft-academic .dashboard-subtitle {
+    -fx-text-fill: rgba(255,255,255,0.92);
+}
+
+.theme-soft-academic .dashboard-hero-chip {
+    -fx-background-color: rgba(255,255,255,0.22);
+    -fx-border-color: rgba(255,255,255,0.55);
+    -fx-text-fill: white;
+}
+
+/* Cards */
+.theme-soft-academic .section-card,
+.theme-soft-academic .section-card-compact,
+.theme-soft-academic .dashboard-card {
+    -fx-background-color: rgba(255,253,249,0.92);
+    -fx-border-color: rgba(216,204,187,0.84);
+    -fx-effect: dropshadow(gaussian, rgba(87, 76, 62, 0.10), 14, 0.12, 0, 4);
+}
+
+.theme-soft-academic .schedule-wrap,
+.theme-soft-academic .daily-reminder-item,
+.theme-soft-academic .message-item,
+.theme-soft-academic .library-tile,
+.theme-soft-academic .summary-kpi,
+.theme-soft-academic .next-deliveries-box,
+.theme-soft-academic .progress-info-card {
+    -fx-background-color: rgba(255,255,255,0.72);
+    -fx-border-color: rgba(216,204,187,0.86);
+}
+
+/* Textos */
+.theme-soft-academic .section-title,
+.theme-soft-academic .schedule-hours-header-cell,
+.theme-soft-academic .daily-reminder-title,
+.theme-soft-academic .message-title,
+.theme-soft-academic .library-label,
+.theme-soft-academic .progress-title,
+.theme-soft-academic .next-delivery-title,
+.theme-soft-academic .kpi-value,
+.theme-soft-academic .progress-title-main,
+.theme-soft-academic .progress-ring-value,
+.theme-soft-academic .progress-info-number,
+.theme-soft-academic .tasks-progress-value {
+    -fx-text-fill: #2f3441;
+}
+
+.theme-soft-academic .dashboard-card-subtitle,
+.theme-soft-academic .dashboard-date-label,
+.theme-soft-academic .body-text,
+.theme-soft-academic .muted-text,
+.theme-soft-academic .daily-reminder-meta,
+.theme-soft-academic .message-preview,
+.theme-soft-academic .message-counter,
+.theme-soft-academic .schedule-time-cell,
+.theme-soft-academic .schedule-header-cell,
+.theme-soft-academic .kpi-label,
+.theme-soft-academic .progress-ring-caption,
+.theme-soft-academic .progress-info-title,
+.theme-soft-academic .tasks-progress-caption,
+.theme-soft-academic .tasks-progress-detail {
+    -fx-text-fill: #6e6a63;
+}
+
+/* Botones */
+.theme-soft-academic .primary-button {
+    -fx-background-color: #7e97b8;
+    -fx-border-color: rgba(255,255,255,0.88);
+    -fx-text-fill: white;
+}
+
+.theme-soft-academic .primary-button:hover {
+    -fx-background-color: #6f88aa;
+}
+
+.theme-soft-academic .primary-button:pressed {
+    -fx-background-color: #627b9c;
+}
+
+.theme-soft-academic .secondary-button {
+    -fx-background-color: rgba(255,250,239,0.90);
+    -fx-text-fill: #2f3b59;
+    -fx-border-color: rgba(210,205,220,0.72);
+}
+
+.theme-soft-academic .secondary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.94);
+}
+
+/* Horario */
+.theme-soft-academic .schedule-subject-cell,
+.theme-soft-academic .schedule-subject-box {
+    -fx-background-color: rgba(255,255,255,0.86);
+    -fx-border-color: rgba(216,204,187,0.86);
+}
+
+.theme-soft-academic .schedule-subject-text {
+    -fx-text-fill: #2f3441;
+}
+
+.theme-soft-academic .schedule-subject-soft-1 {
+    -fx-background-color: #d7e6f4;
+    -fx-border-color: #a9c5de;
+}
+
+.theme-soft-academic .schedule-subject-soft-2 {
+    -fx-background-color: #ddd6f3;
+    -fx-border-color: #beb0e6;
+}
+
+.theme-soft-academic .schedule-subject-soft-3 {
+    -fx-background-color: #cfe3d2;
+    -fx-border-color: #a9cbaa;
+}
+
+.theme-soft-academic .schedule-subject-soft-4 {
+    -fx-background-color: #f2d7c4;
+    -fx-border-color: #ddb497;
+}
+
+/* Chips */
+.theme-soft-academic .quick-chip-blue {
+    -fx-background-color: #d7e6f4;
+    -fx-border-color: #a9c5de;
+    -fx-text-fill: #2f4f6f;
+}
+
+.theme-soft-academic .quick-chip-orange {
+    -fx-background-color: #f2d7c4;
+    -fx-border-color: #ddb497;
+    -fx-text-fill: #8a5a1f;
+}
+
+.theme-soft-academic .quick-chip-cyan {
+    -fx-background-color: #e1eef5;
+    -fx-border-color: #b8d6e4;
+    -fx-text-fill: #27627c;
+}
+
+.theme-soft-academic .quick-chip-green {
+    -fx-background-color: #cfe3d2;
+    -fx-border-color: #a9cbaa;
+    -fx-text-fill: #416b45;
+}
+
+.theme-soft-academic .quick-chip-pink {
+    -fx-background-color: #ebd5d9;
+    -fx-border-color: #d8adb6;
+    -fx-text-fill: #86505d;
+}
+
+/* Estados */
+.theme-soft-academic .reminder-priority-high {
+    -fx-background-color: #f2d6d6;
+    -fx-text-fill: #9f3434;
+}
+
+.theme-soft-academic .reminder-priority-medium {
+    -fx-background-color: #f2dcc0;
+    -fx-text-fill: #8a5a1f;
+}
+
+.theme-soft-academic .reminder-priority-progress {
+    -fx-background-color: #d7e6f4;
+    -fx-text-fill: #2f4f6f;
+}
+
+.theme-soft-academic .notif-badge,
+.theme-soft-academic .message-small-badge {
+    -fx-background-color: #7e97b8;
+    -fx-text-fill: white;
+}
+
+.theme-soft-academic .message-avatar {
+    -fx-background-color: #ddd6f3;
+}
+
+.theme-soft-academic .message-avatar-text,
+.theme-soft-academic .library-icon,
+.theme-soft-academic .progress-info-icon {
+    -fx-text-fill: #6d66a3;
+}
+
+.theme-soft-academic .progress-ring,
+.theme-soft-academic .tasks-progress-circle {
+    -fx-progress-color: #7e97b8;
+}
+
+/* Formularios */
+.theme-soft-academic .modern-field,
+.theme-soft-academic .modern-combo {
+    -fx-background-color: rgba(255,250,239,0.96);
+    -fx-border-color: rgba(210,205,220,0.82);
+    -fx-text-fill: #1f2437;
+    -fx-prompt-text-fill: #7d7890;
+}
+
+.theme-soft-academic .modern-field:focused,
+.theme-soft-academic .modern-combo:focused {
+    -fx-background-color: white;
+    -fx-border-color: #6d66a3;
+}
+
+
+/* =========================================================
+   03. NIGHT STUDY COZY
+   Estudio nocturno, elegante, cálido y legible
+   ========================================================= */
+
+.theme-night-study,
+.theme-night-study .home-root,
+.theme-night-study .home-scroll,
+.theme-night-study .home-scroll > .viewport {
+    -fx-background-color: linear-gradient(
+        to bottom right,
+        #1d2433 0%,
+        #222b3d 48%,
+        #121827 100%
+    );
+    -fx-background: transparent;
+}
+
+/* Sidebar */
+.theme-night-study .sidebar {
+    -fx-background-color: rgba(10, 18, 38, 0.72);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.32), 24, 0.18, 0, 6);
+}
+
+.theme-night-study .sidebar-title {
+    -fx-text-fill: #f7f2ff;
+}
+
+.theme-night-study .nav-btn-wide {
+    -fx-background-color: rgba(255,255,255,0.07);
+    -fx-border-color: rgba(190,205,255,0.14);
+    -fx-text-fill: #e5edff;
+}
+
+.theme-night-study .nav-btn-wide:hover {
+    -fx-background-color: rgba(124,109,255,0.16);
+    -fx-border-color: rgba(142,167,255,0.40);
+}
+
+.theme-night-study .nav-btn-wide.active,
+.theme-night-study .nav-btn-wide:selected,
+.theme-night-study .nav-btn-wide:armed {
+    -fx-background-color: rgba(124,109,255,0.24);
+    -fx-border-color: #8ea7ff;
+    -fx-effect: dropshadow(gaussian, rgba(124,109,255,0.22), 14, 0.20, 0, 2);
+}
+
+.theme-night-study .nav-ico {
+    -fx-icon-color: #dfe7ff;
+}
+
+.theme-night-study .logout-btn {
+    -fx-background-color: rgba(255,255,255,0.06);
+    -fx-border-color: rgba(190,205,255,0.14);
+}
+
+.theme-night-study .logout-btn:hover {
+    -fx-background-color: rgba(255,110,140,0.16);
+}
+
+.theme-night-study .sidebar-toggle {
+    -fx-background-color: rgba(20,30,55,0.88);
+    -fx-border-color: rgba(190,205,255,0.18);
+}
+
+.theme-night-study .sidebar-toggle-ico {
+    -fx-icon-color: #dfe7ff;
+}
+
+/* Hero */
+.theme-night-study .dashboard-hero {
+    -fx-background-color: rgba(14, 35, 64, 0.88);
+    -fx-border-color: rgba(190,205,255,0.22);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.34), 22, 0.20, 0, 5);
+}
+
+.theme-night-study .dashboard-title {
+    -fx-text-fill: #f5f1e8;
+}
+
+.theme-night-study .dashboard-subtitle {
+    -fx-text-fill: #c7c3bb;
+}
+
+.theme-night-study .dashboard-hero-chip {
+    -fx-background-color: rgba(255,255,255,0.10);
+    -fx-border-color: rgba(242,213,162,0.32);
+    -fx-text-fill: #f5f1e8;
+}
+
+/* Cards */
+.theme-night-study .section-card,
+.theme-night-study .section-card-compact,
+.theme-night-study .dashboard-card {
+    -fx-background-color: rgba(42, 52, 72, 0.84);
+    -fx-border-color: rgba(68, 80, 106, 0.88);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.34), 22, 0.18, 0, 5);
+}
+
+.theme-night-study .schedule-wrap,
+.theme-night-study .daily-reminder-item,
+.theme-night-study .message-item,
+.theme-night-study .library-tile,
+.theme-night-study .summary-kpi,
+.theme-night-study .next-deliveries-box,
+.theme-night-study .progress-info-card {
+    -fx-background-color: rgba(255,255,255,0.06);
+    -fx-border-color: rgba(190,205,255,0.16);
+}
+
+/* Textos */
+.theme-night-study .section-title,
+.theme-night-study .schedule-hours-header-cell,
+.theme-night-study .daily-reminder-title,
+.theme-night-study .message-title,
+.theme-night-study .library-label,
+.theme-night-study .progress-title,
+.theme-night-study .next-delivery-title,
+.theme-night-study .kpi-value,
+.theme-night-study .progress-title-main,
+.theme-night-study .progress-ring-value,
+.theme-night-study .progress-info-number,
+.theme-night-study .tasks-progress-value {
+    -fx-text-fill: #f5f1e8;
+}
+
+.theme-night-study .dashboard-card-subtitle,
+.theme-night-study .dashboard-date-label,
+.theme-night-study .body-text,
+.theme-night-study .muted-text,
+.theme-night-study .daily-reminder-meta,
+.theme-night-study .message-preview,
+.theme-night-study .message-counter,
+.theme-night-study .schedule-time-cell,
+.theme-night-study .schedule-header-cell,
+.theme-night-study .kpi-label,
+.theme-night-study .progress-ring-caption,
+.theme-night-study .progress-info-title,
+.theme-night-study .tasks-progress-caption,
+.theme-night-study .tasks-progress-detail {
+    -fx-text-fill: #c7c3bb;
+}
+
+/* Botones */
+.theme-night-study .primary-button {
+    -fx-background-color: #48658d;
+    -fx-border-color: rgba(242,213,162,0.22);
+    -fx-text-fill: #f5f1e8;
+}
+
+.theme-night-study .primary-button:hover {
+    -fx-background-color: #57759e;
+}
+
+.theme-night-study .primary-button:pressed {
+    -fx-background-color: #395473;
+}
+
+.theme-night-study .secondary-button {
+    -fx-background-color: rgba(255,255,255,0.08);
+    -fx-text-fill: #e5edff;
+    -fx-border-color: rgba(148,163,184,0.18);
+}
+
+.theme-night-study .secondary-button:hover {
+    -fx-background-color: rgba(255,255,255,0.12);
+}
+
+/* Horario */
+.theme-night-study .schedule-subject-cell,
+.theme-night-study .schedule-subject-box {
+    -fx-background-color: rgba(255,255,255,0.05);
+    -fx-border-color: rgba(190,205,255,0.16);
+}
+
+.theme-night-study .schedule-subject-text {
+    -fx-text-fill: #f5f1e8;
+}
+
+.theme-night-study .schedule-subject-soft-1 {
+    -fx-background-color: rgba(49, 74, 107, 0.70);
+    -fx-border-color: rgba(175, 198, 233, 0.35);
+}
+
+.theme-night-study .schedule-subject-soft-2 {
+    -fx-background-color: rgba(95, 85, 135, 0.58);
+    -fx-border-color: rgba(185, 178, 217, 0.34);
+}
+
+.theme-night-study .schedule-subject-soft-3 {
+    -fx-background-color: rgba(72, 101, 87, 0.58);
+    -fx-border-color: rgba(145, 169, 155, 0.38);
+}
+
+.theme-night-study .schedule-subject-soft-4 {
+    -fx-background-color: rgba(112, 88, 50, 0.54);
+    -fx-border-color: rgba(242, 213, 162, 0.36);
+}
+
+/* Chips */
+.theme-night-study .quick-chip-blue {
+    -fx-background-color: rgba(49, 74, 107, 0.70);
+    -fx-border-color: rgba(175, 198, 233, 0.35);
+    -fx-text-fill: #dfe7ff;
+}
+
+.theme-night-study .quick-chip-orange {
+    -fx-background-color: rgba(112, 88, 50, 0.54);
+    -fx-border-color: rgba(242, 213, 162, 0.36);
+    -fx-text-fill: #f2d5a2;
+}
+
+.theme-night-study .quick-chip-cyan {
+    -fx-background-color: rgba(40, 86, 104, 0.56);
+    -fx-border-color: rgba(141, 213, 239, 0.34);
+    -fx-text-fill: #c9f0ff;
+}
+
+.theme-night-study .quick-chip-green {
+    -fx-background-color: rgba(72, 101, 87, 0.58);
+    -fx-border-color: rgba(145, 169, 155, 0.38);
+    -fx-text-fill: #d5eadc;
+}
+
+.theme-night-study .quick-chip-pink {
+    -fx-background-color: rgba(104, 68, 92, 0.52);
+    -fx-border-color: rgba(226, 172, 203, 0.30);
+    -fx-text-fill: #ffd9eb;
+}
+
+/* Estados */
+.theme-night-study .reminder-priority-high {
+    -fx-background-color: rgba(255,110,140,0.18);
+    -fx-text-fill: #ffb3c4;
+}
+
+.theme-night-study .reminder-priority-medium {
+    -fx-background-color: rgba(242,213,162,0.18);
+    -fx-text-fill: #f2d5a2;
+}
+
+.theme-night-study .reminder-priority-progress {
+    -fx-background-color: rgba(175,198,233,0.18);
+    -fx-text-fill: #afc6e9;
+}
+
+.theme-night-study .notif-badge,
+.theme-night-study .message-small-badge {
+    -fx-background-color: #48658d;
+    -fx-text-fill: #f5f1e8;
+}
+
+.theme-night-study .message-avatar {
+    -fx-background-color: rgba(185, 178, 217, 0.20);
+}
+
+.theme-night-study .message-avatar-text,
+.theme-night-study .library-icon,
+.theme-night-study .progress-info-icon {
+    -fx-text-fill: #b9b2d9;
+}
+
+.theme-night-study .progress-ring,
+.theme-night-study .tasks-progress-circle {
+    -fx-progress-color: #afc6e9;
+}
+
+/* Formularios */
+.theme-night-study .modern-field,
+.theme-night-study .modern-combo {
+    -fx-background-color: rgba(20,30,55,0.88);
+    -fx-border-color: rgba(190,205,255,0.18);
+    -fx-text-fill: #f5f7ff;
+    -fx-prompt-text-fill: #9ca8c8;
+}
+
+.theme-night-study .modern-field:focused,
+.theme-night-study .modern-combo:focused {
+    -fx-background-color: rgba(25,38,70,0.96);
+    -fx-border-color: #8ea7ff;
+}
+
+
+/* =========================================================
+   04. COMBOBOX POPUPS POR TEMA
+   ========================================================= */
+
+.theme-classic-pastel .modern-combo > .list-cell,
+.theme-soft-academic .modern-combo > .list-cell {
+    -fx-text-fill: #1f2437;
+}
+
+.theme-night-study .modern-combo > .list-cell {
+    -fx-text-fill: #f5f7ff;
+}
+
+.theme-classic-pastel .modern-combo > .arrow-button > .arrow {
+    -fx-background-color: #6077a8;
+}
+
+.theme-soft-academic .modern-combo > .arrow-button > .arrow {
+    -fx-background-color: #5b5f7e;
+}
+
+.theme-night-study .modern-combo > .arrow-button > .arrow {
+    -fx-background-color: #dfe7ff;
+}
+
+.theme-classic-pastel .combo-box-popup .list-view,
+.theme-classic-pastel .combo-box-popup .list-cell {
+    -fx-background-color: white;
+    -fx-text-fill: #111111;
+}
+
+.theme-soft-academic .combo-box-popup .list-view,
+.theme-soft-academic .combo-box-popup .list-cell {
+    -fx-background-color: #fffaf0;
+    -fx-text-fill: #1f2437;
+}
+
+.theme-night-study .combo-box-popup .list-view,
+.theme-night-study .combo-box-popup .list-cell {
+    -fx-background-color: #111a33;
+    -fx-text-fill: #f5f7ff;
+}
+
+.theme-classic-pastel .combo-box-popup .list-cell:hover {
+    -fx-background-color: #eef5ff;
+}
+
+.theme-soft-academic .combo-box-popup .list-cell:hover {
+    -fx-background-color: #f0ecff;
+}
+
+.theme-night-study .combo-box-popup .list-cell:hover {
+    -fx-background-color: #1d2a4d;
+}

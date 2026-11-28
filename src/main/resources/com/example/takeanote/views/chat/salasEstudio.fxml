@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:id="mainContainer"
+            fx:controller="com.example.takeanote.controller.chat.SalasEstudioController"
+            stylesheets="@../css/chat.css">
+
+    <styleClass>
+        <String fx:value="app-root"/>
+        <String fx:value="rooms-root"/>
+    </styleClass>
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <top>
+        <VBox spacing="18" styleClass="rooms-header">
+            <VBox spacing="6">
+                <Label text="%rooms.title"
+                       styleClass="rooms-title"/>
+
+                <Label text="%rooms.subtitle"
+                       styleClass="rooms-subtitle"
+                       wrapText="true"/>
+            </VBox>
+
+            <HBox spacing="12"
+                  alignment="CENTER_LEFT"
+                  styleClass="rooms-toolbar">
+
+                <TextField fx:id="searchField"
+                           promptText="%rooms.search.placeholder"
+                           styleClass="rooms-search"
+                           HBox.hgrow="ALWAYS"/>
+
+                <ChoiceBox fx:id="filterChoice"
+                           prefWidth="170"
+                           styleClass="rooms-filter"/>
+
+                <Button text="%rooms.createButton"
+                        onAction="#onCreateRoom"
+                        styleClass="rooms-create-btn"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true"
+                    hbarPolicy="NEVER"
+                    vbarPolicy="AS_NEEDED"
+                    styleClass="rooms-scroll"
+                    pannable="true">
+
+            <BorderPane.margin>
+                <Insets top="18" right="0" bottom="0" left="0"/>
+            </BorderPane.margin>
+
+            <content>
+                <VBox fx:id="roomsContainer"
+                      spacing="20"
+                      styleClass="rooms-container"/>
+            </content>
+        </ScrollPane>
+    </center>
+
+</BorderPane>

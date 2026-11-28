@@ -1,0 +1,57 @@
+target/
+out/
+build/
+.kotlin
+
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+.idea/
+jcef-bundle/
+documentos/
+
+# Local credentials and configuration
+/src/main/resources/db.properties
+/src/main/resources/secrets.properties
+.env
+.env.*
+!.env.example
+*.local.properties
+
+# Personal data, diagnostics, and generated upgrade reports
+/apuntes/
+/debug.log
+/hs_err_pid*.log
+*.log
+/.github/modernize/

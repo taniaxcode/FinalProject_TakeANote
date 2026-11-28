@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<?import javafx.scene.control.CheckBox?>
+<StackPane xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.example.takeanote.controller.login.LoginController"
+           fx:id="root"
+           stylesheets="@login.css"
+           styleClass="app-root auth-root">
+
+    <children>
+        <ImageView fx:id="backgroundImage"
+                   preserveRatio="false"
+                   fitWidth="1280"
+                   fitHeight="720" />
+
+        <StackPane fx:id="overlay" styleClass="auth-overlay" />
+
+        <StackPane styleClass="auth-circle" />
+
+        <VBox fx:id="authCard"
+              alignment="CENTER"
+              spacing="12"
+              maxWidth="500"
+              maxHeight="500"
+              styleClass="auth-card">
+
+            <padding>
+                <Insets top="48" right="50" bottom="48" left="50"/>
+            </padding>
+
+            <Label text="%login.title" styleClass="auth-title"/>
+
+            <TextField fx:id="emailField"
+                       promptText="%login.email"
+                       styleClass="auth-input"/>
+
+            <PasswordField fx:id="passwordField"
+                           promptText="%login.password"
+                           styleClass="auth-input"/>
+
+            <Hyperlink fx:id="forgotPasswordLink"
+                       text="%login.forgot"
+                       onAction="#goForgotPassword"
+                       styleClass="auth-forgot-link" />
+
+            <CheckBox fx:id="rememberMeCheckBox"
+                      text="%login.rememberMe"
+                      styleClass="auth-remember-check" />
+
+            <Button text="%login.button"
+                    onAction="#onLogin"
+                    styleClass="auth-primary-button"/>
+
+                <Button fx:id="demoButton"
+                    text="%login.demoButton"
+                    onAction="#onDemoLogin"
+                    styleClass="auth-primary-button"
+                    managed="false"
+                    visible="false"/>
+
+                <Label fx:id="demoCredentialsLabel"
+                   text="%login.demoCredentials"
+                   wrapText="true"
+                   styleClass="auth-footer-text"
+                   managed="false"
+                   visible="false"/>
+
+            <Label fx:id="errorLabel"
+                   text=""
+                   managed="false"
+                   visible="false"
+                   wrapText="true"
+                   styleClass="auth-error"/>
+
+                 <Label fx:id="noAccountLabel"
+                     text="%login.noAccount"
+                   styleClass="auth-footer-text"/>
+
+                 <Button fx:id="createAccountButton"
+                      text="%login.createAccount"
+                    onAction="#goRegister"
+                    styleClass="auth-link-button"/>
+        </VBox>
+    </children>
+</StackPane>

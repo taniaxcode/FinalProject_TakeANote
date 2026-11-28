@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.takeanote.controller.CustomAlertController"
+      fx:id="alertContainer"
+      alignment="CENTER" spacing="15">
+
+    <padding>
+        <Insets top="30" right="30" bottom="30" left="30"/>
+    </padding>
+
+    <Label fx:id="titleLabel" text="¡ÉXITO!" styleClass="alert-title"/>
+    <Label fx:id="messageLabel" text="La sala se ha creado correctamente"
+           wrapText="true" textAlignment="CENTER" styleClass="alert-message"/>
+
+    <Button text="Entendido" onAction="#closeAlert" styleClass="alert-button"/>
+</VBox>

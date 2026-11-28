@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane fx:id="rootPane"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.takeanote.controller.calendario.CalendarController">
+
+    <stylesheets>
+        <URL value="@css/calen.css"/>
+    </stylesheets>
+
+    <styleClass>
+        <String fx:value="app-root"/>
+        <String fx:value="calendar-root"/>
+    </styleClass>
+
+    <padding>
+        <Insets top="18" right="18" bottom="18" left="18"/>
+    </padding>
+
+    <top>
+        <HBox spacing="12" alignment="CENTER_LEFT" styleClass="calendar-header">
+
+            <Button text="◀"
+                    onAction="#prevMonth"
+                    styleClass="calendar-nav-btn"/>
+
+            <Label fx:id="monthLabel"
+                   text="Mes Año"
+                   styleClass="calendar-title"/>
+
+            <Button text="▶"
+                    onAction="#nextMonth"
+                    styleClass="calendar-nav-btn"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Button fx:id="todayBtn"
+                    text="Hoy"
+                    onAction="#goToday"
+                    styleClass="calendar-today-btn"/>
+
+            <Button fx:id="viewToggleBtn"
+                    text="Agenda"
+                    onAction="#toggleCalendarView"
+                    styleClass="calendar-view-toggle-btn"/>
+        </HBox>
+    </top>
+
+    <center>
+        <StackPane fx:id="calendarContentStack"
+                   BorderPane.alignment="CENTER">
+
+            <BorderPane.margin>
+                <Insets top="16" right="0" bottom="0" left="0"/>
+            </BorderPane.margin>
+
+            <VBox fx:id="monthView"
+                  spacing="18"
+                  styleClass="calendar-month-view">
+
+                <GridPane fx:id="weekHeader"
+                          styleClass="calendar-week-header"
+                          maxWidth="Infinity"/>
+
+                <GridPane fx:id="calendarGrid"
+                          styleClass="calendar-grid"
+                          VBox.vgrow="ALWAYS"
+                          maxWidth="Infinity"
+                          maxHeight="Infinity"/>
+            </VBox>
+
+            <ScrollPane fx:id="agendaScroll"
+                        visible="false"
+                        managed="false"
+                        fitToWidth="true"
+                        hbarPolicy="NEVER"
+                        vbarPolicy="AS_NEEDED"
+                        styleClass="calendar-agenda-scroll">
+
+                <content>
+                    <VBox fx:id="agendaList"
+                          spacing="12"
+                          styleClass="calendar-agenda-list"/>
+                </content>
+            </ScrollPane>
+
+        </StackPane>
+    </center>
+
+</BorderPane>
